@@ -1,0 +1,59 @@
+{
+  "name": "Monstro",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/monstro.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Para cada luz, deve haver trevas. Você é a sombra, escolhida pelas deidades para sera besta que instiga o mal. Você foi cortado de quaisquer conexões que você tinha com sua Empatia (ou pelo menos você acredita nisso), portanto porque tentar agir com compaixão?</p><p>As trevas vêem de diversas maneiras. Sua maldade pode ser tão sutil quanto uma intriga malévola ou tão poderosa quanto o martelo</p><p>de Ramanor. Sempre que seus instintos bondosos - e eles realmeme ainda existem - vierem à tona, lute contra eles ou os outros irão</p><p>explorar sua fraqueza.</p><p>A certeza do fogo do inferium no final da sua vida o conduz a acessos de terror ocasionais, mas na visão dos seus companheiros, você é o monstro que destrói, o remador que uai, o servo de Maranaka.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Feitos malignos recuperam sua Inspiração, desde que para você eles se encaixem nos planos das deidades. Se você se considera um Tentador, recuperará Inspiração se seduzir uma pessoa fraca para o caminho da maldade. Você é um destruidor de sonhos? Então recuperará inspiração quando desafiar a esperança de outra pessoa. Escolha um destino, então aja de acordo com este papel.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "monstro"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Monstro",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bfeb8f2edf49351b",
+  "sort": 1700000,
+  "_key": "!items!bfeb8f2edf49351b"
+}

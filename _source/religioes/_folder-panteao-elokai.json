@@ -1,0 +1,25 @@
+{
+  "name": "Elokai",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 300000,
+  "color": "#35634f",
+  "description": "Divindades do panteão Elokai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "f969dcd5e2289acd",
+  "_key": "!folders!f969dcd5e2289acd"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Capitalista",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/capitalista.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você é o mercenário final, percebendo que sempre há um mercado a ser desenvolvido — qualquer coisa pode ser uma mercadoria. Você tem um profundo conhecimento de como manipular tanto vacas como pessoas em pensar que eles precisam de bens ou serviços específicos. Aparência e</p><p>influência são tudo quando se trata da grande venda, mas você vai usar qualquer coisa para obter vantagem. Homens de negócios, soldados da fortuna, e bajuladores todos aderem ao arquétipo Capitalista.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto Inspiração sempre que você fizer uma &quot;venda&quot; de sucesso de qualquer produto. O produto de consumo não precisam ser itens físicos, pois eles podem ser pedaços de informação, favores, ou outros intangíveis.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "capitalista"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Capitalista",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3e89473f549ddafe",
+  "sort": 600000,
+  "_key": "!items!3e89473f549ddafe"
+}

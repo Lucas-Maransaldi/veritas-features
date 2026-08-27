@@ -1,0 +1,59 @@
+{
+  "name": "Solitário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/solitario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você está sempre só, mesmo no meio de uma multidão. Você é um peregrino, um caçador, um lobo solitário; talvez você viaje de cidade em cidade como um guerreiro de aluguel ou jogador viajante, ou talvez se esconda até que os eventos exteriores tornem-se importantes demais para serem ignorados.</p><p>A solidão não é seu destino, é seu prazer. Embora os outros possam considerá-lo solitário, desamparado ou distante, você simplesmente</p><p>prefere a sua própria companhia à dos outros. Existem muitas razões diferentes para que isso seja assim: você não compreende as pessoas,</p><p>compreende as pessoas bem demais, as pessoas não gostam muito de você, as pessoas gostam demais de você ou você simplesmente vive</p><p>perdido em seus próprios pensamentos. Suas razões são assunto pessoal.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Quando você consegue realizar alguma tarefa significativa sozinho ou sem a ajuda dos outros, mas que ajude ogrupo de alguma forma, readquira Inspiração com base no significado da realisanção.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "solitario"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Solitário",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e67874798437d8e7",
+  "sort": 1600000,
+  "_key": "!items!e67874798437d8e7"
+}

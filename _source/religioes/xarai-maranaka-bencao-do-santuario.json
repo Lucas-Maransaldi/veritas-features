@@ -1,0 +1,60 @@
+{
+  "name": "Maranaka — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-maranaka-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Olho do Furacão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate quem estiver no seu caminho. Aprisione almas em meu nome. Viva no caminho da destruição. Profane os Santuário dos meus inimigos. Obliteres os pilares da existência. Aqueles habilidosos com o espectro Vermelho são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Potêncial Destrutivo: Suas magias e efeitos do espectro vermelho são aumentadas.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Maranaka",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-maranaka-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "b8a244eaf0992e46",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Maranaka",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7ca0d58ad68ddbe5",
+  "sort": 6100000,
+  "_key": "!items!7ca0d58ad68ddbe5"
+}

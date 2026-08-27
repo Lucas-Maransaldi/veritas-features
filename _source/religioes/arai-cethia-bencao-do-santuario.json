@@ -1,0 +1,60 @@
+{
+  "name": "Cethia — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-cethia-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Celestiais</strong></p><p class=\"vf-dogmas\">Dógmas: “Pratique magia com sucesso enquanto reza. Proteja e colete artefatos mágicos. Crie itens encantados.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Absorção de Feitiços: 10% de chance de absorver um feitiço hostil e recarregar sua essência.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Cethia",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-cethia-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "2de259d486db1b8a",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Cethia",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bbef1152c8b54c45",
+  "sort": 2500000,
+  "_key": "!items!bbef1152c8b54c45"
+}

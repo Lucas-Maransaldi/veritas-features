@@ -1,0 +1,59 @@
+{
+  "name": "Conformista",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/conformista.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Conformista é um seguidor, tendo seu líder e encontrado segurança nas decisões de outros. Ele prefere não assumir a responsabilidade, em vez de tentar jogar com o resto do grupo e dar sua própria única ajuda. O Conformista é atraído pela personalidade mais dinâmica</p><p>ou o indivíduo que ele percebe ser o &quot;melhor&quot;. Ser um Conformista não é necessariamente uma coisa ruim — Todo grupo precisa de seguidores para dar estabilidade às suas causas. Tietes, votantes do conselho, e as &quot;massas&quot; são do Arquétipo Conformista. O personagem Conformista</p><p>pode tomar muitas formas, desde o membro ardente de uma seita a Maranaka, até Membros da alta corte que seguem a risca as etiquetas em primeiro lugar, os defensores de confiança de um Rei consagrado ou uma estrela em ascensão.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que o grupo ou seu líder alcançar um objetivo, devido ao seu apoio.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "conformista"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Conformista",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "57aef7379927630b",
+  "sort": 2400000,
+  "_key": "!items!57aef7379927630b"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Penitente",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/penitente.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você sabe que pecou; todos o acusam, e todo sonho revela a profundidade da depravação que sente por dentro. Não importa quão inofensivas ou inocentes sejam suas ações, você sabe que é alguem que fez um insulto as Deidades. Sabendo disso, você tenta remediar seus pecados sempre que puder.</p><p>Um personagem com esta Natureza é um caso múito interessante; ele conhece o seu papel no destino, mas se arrepende de suas ações,</p><p>especialmente as escolhas que fez para si. Predestinação e vontade própria são tópicos polêmicos para serem discutidos nessa área; por</p><p>um lado, os seres pensantes são muitas das vezes vistos como sendo intrinsecamente pecaminosos e impuros, condenados sem a graça das deidades. Por outro lado, Mordred disse que basearia seu julgamento final nas escolhas feitas pelas pessoas durante suas vidas. Como um Penitente, você sabe que ambos os lados são verdadeiros, e decide remediar sua condição de pecador através de caridade, autopunição ou até mesmo auxiliando os templos.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que tiver remediado seus pecados mais recentes. No entanto, qualquer ato que você realize deve se equivaler à magnitude do crime - quanto pior o pecado, maior deve ser compensação. Naturalmente, você terá diversas oportunidades para pecar outra vez, e esta é uma fonte conscance de tormento para você.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "penitente"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Penitente",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f45a175cff6829f3",
+  "sort": 1800000,
+  "_key": "!items!f45a175cff6829f3"
+}

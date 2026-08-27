@@ -1,0 +1,62 @@
+{
+  "name": "Amigo de General II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-amigo-de-general-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Por alguma razão (talvez seu sorriso encantador ou suas soberbas técnicas de humilhação), um General local encarregado da ordem gosta de você. Ele está inclinado a esquecer as vossas menores ofensas e informá-lo de coisas que você não deveria saber. Ele ainda lhe dá avisos sobre repressão ocasional e horários em que os superiores estão generosos. É claro, abusar dessa conexão pode muito bem transformar um amigo em um inimigo — e que a mudança não é aparente até que seja tarde demais.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-amigo-de-general-ii"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Amigo de General",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5c47e28978e22ae1",
+  "sort": 100000,
+  "_key": "!items!5c47e28978e22ae1"
+}

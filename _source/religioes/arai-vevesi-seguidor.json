@@ -1,0 +1,60 @@
+{
+  "name": "Vevesi — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-vevesi-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Nefasto</strong></p><p class=\"vf-dogmas\">Dogmas: “Seja do contra ao momento e local que está inserido”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Peça e NÃO receberás: Com uma ação diga o nome de Vevesi e algo aleatório pode acontecer bom ou ruim baseado no d%.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Vevesi",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-vevesi-seguidor"
+  },
+  "effects": [],
+  "folder": "51f57b4c0ca7aa03",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Vevesi",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "33a3daacfa4062e2",
+  "sort": 3200000,
+  "_key": "!items!33a3daacfa4062e2"
+}

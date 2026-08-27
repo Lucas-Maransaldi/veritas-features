@@ -1,0 +1,59 @@
+{
+  "name": "Contatos II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/contatos-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Você conhece pessoas de muitos estilos de vida diferentes, que constituem um sistema de informações e cujo auxílio pode ser muito útil algum dia.</p><p>Os seus contatos não são apenas as pessoas que você pode manipular ou subornar para obter informação, mas amigos com os quais você pode realmente contar (contatos importantes) para oferecer-lhe informações precisas (em suas especialidades).</p><p>Você deve descrever os seus contatos importantes como personagens completos, tanto à medida que a crônica progredir quanto de antemão. Você também tem um determinado número de contatos secundários espalhados pela cidade.</p><p>Quando você quiser se comunicar com um deles, faça um teste usando seu nível de Contatos contra um grau de dificuldade de 16. Cada sucesso significa que você se comunicou com um de seus contatos secundários; obviamente, irá precisar suborná-lo ou convencê-lo para que ele lhe</p><p>forneça as informações de que precisa.</p><p class=\"vf-intensity\"><strong>Intensidade II.</strong> Dois Contatos Importantes</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade II",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "contatos-ii"
+  },
+  "effects": [],
+  "folder": "73748d7ef82b7fd7",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Contatos",
+      "intensity": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4ebee43a74b53e45",
+  "sort": 700000,
+  "_key": "!items!4ebee43a74b53e45"
+}

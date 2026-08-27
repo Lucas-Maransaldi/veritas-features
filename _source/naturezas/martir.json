@@ -1,0 +1,59 @@
+{
+  "name": "Mártir",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/martir.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Mártir sofre por sua causa, suportando as provações com a crença de que seu desconforto irá finalmente melhorar muito dos outros. Alguns Mártires simplesmente querem a atenção ou simpatia de gerar provas, enquanto outros são sinceros em sua causa, saudando sua oposição com inabalável fé.</p><p>Muitos revolucionários e firmes idealistas, e desterrados pertencem ao Arquétipo Mártir.</p><p>Personagens Mártires são frequentemente associados com os movimentos de reforma entre a sociedade Veritiana, mas raramente como figuras — e eles não necessariamente precisam ser no lado pró-reforma do problema.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração quando você sofrer uma certa quantidade de dano ou perda de um recurso definível por seus ideais ou de outro ganho imediato.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "martir"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Mártir",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "281c18a67288581c",
+  "sort": 3400000,
+  "_key": "!items!281c18a67288581c"
+}

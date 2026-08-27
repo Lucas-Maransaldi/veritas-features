@@ -1,0 +1,59 @@
+{
+  "name": "Malandro (Variação 2)",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/malandro-variacao-2.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Malandro encontra o absurdo em tudo. Não importa o quão triste a vida pode se tornar, o Malandro sempre descobre um grão de humor dentro dele.</p><p>Malandros não podem suportar a tristeza ou dor, e assim eles se esforçam para iluminar os espíritos daqueles que os cercam. Alguns Malandros têm ideais ainda maiores, desafiando o dogma estático expondo suas falhas na forma humorística. Comediantes, satíricos e críticos sociais são exemplos do Arquétipo Malandro.</p><p>Personagens Malandros podem chamar a atenção para as falhas na política de um líder, eles podem ser advogados do diabo de língua afiada</p><p>que questionam as Tradições ou ritos, ou podem simplesmente ter um agudo senso das ironias de um mundo que faz vampiros predadores e mortais, presas quase indistinguíveis fisicamente.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração toda vez que você conseguir levantar a moral dos outros, especialmente se você for capaz de amenizar a sua dor no processo.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malandro-variacao-2"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Malandro",
+      "variation": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "9e615898370c40f9",
+  "sort": 4700000,
+  "_key": "!items!9e615898370c40f9"
+}

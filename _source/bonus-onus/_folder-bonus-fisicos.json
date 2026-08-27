@@ -1,0 +1,26 @@
+{
+  "name": "Físicos",
+  "type": "Item",
+  "folder": "d4eeb35c8a94eb28",
+  "sorting": "a",
+  "sort": 500000,
+  "color": "#7b4038",
+  "description": "Bônus físicos do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Físicos"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "6c17303d6c8bebd2",
+  "_key": "!folders!6c17303d6c8bebd2"
+}

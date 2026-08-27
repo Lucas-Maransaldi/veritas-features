@@ -1,0 +1,26 @@
+{
+  "name": "Galailel",
+  "type": "Item",
+  "folder": "e29c4f572b77ef41",
+  "sorting": "m",
+  "sort": 3800000,
+  "color": "#642f3e",
+  "description": "Galailel, divindade do panteão Malakai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Galailel"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "4f313cb4f4b0843c",
+  "_key": "!folders!4f313cb4f4b0843c"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Diog’Lang",
+  "type": "Item",
+  "folder": "f969dcd5e2289acd",
+  "sorting": "m",
+  "sort": 2400000,
+  "color": "#35634f",
+  "description": "Diog’Lang, divindade do panteão Elokai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Diog’Lang"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "bbe0d5bf244b96e7",
+  "_key": "!folders!bbe0d5bf244b96e7"
+}

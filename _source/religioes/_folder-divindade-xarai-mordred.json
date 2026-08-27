@@ -1,0 +1,26 @@
+{
+  "name": "Mordred",
+  "type": "Item",
+  "folder": "02af837a5745731c",
+  "sorting": "m",
+  "sort": 1400000,
+  "color": "#344e73",
+  "description": "Mordred, divindade do panteão Xarai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Mordred"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "13b3d7f2ae541a8e",
+  "_key": "!folders!13b3d7f2ae541a8e"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Soldado",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/soldado.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O soldado não é um seguidor cegamente leal. Enquanto ele existe para as ordens, não adere a elas, sem questionamentos. Mais independente do que um conformista, mas muito ligado à ideia de comando para ser um solitário, o soldado aplica suas próprias técnicas aos objetivos dos outros.</p><p>Enquanto ele pode buscar comando se algum dia, as suas ambições se encontram dentro da hierarquia e estrutura estabelecida. O soldado não tem escrúpulo em usar todos os meios necessários para fazer o que precisa ser feito, desde que as ordens para fazê-lo venha ao lugar certo.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração quando você alcançar seus objetivos de ordens. Quanto mais difíceis as ordens são à cumprir, melhor se sente ao realizá-las. A critério Narrador, tirando um sucesso espetacular ou ao cumprir uma missão prolongada pode muito bem valer a pena os pontos de Inspiração adicionais.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "soldado"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Soldado",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "18be67b9ed79531c",
+  "sort": 4300000,
+  "_key": "!items!18be67b9ed79531c"
+}

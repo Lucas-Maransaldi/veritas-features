@@ -1,0 +1,60 @@
+{
+  "name": "Moreai — Devoto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-moreai-devoto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Sereianos, Laicos</strong></p><p class=\"vf-dogmas\">Dogmas: “Tenha a maior educação e etiqueta. Reze somente em contato com água corrente rio, córrego, mar, cachoeira. Explore localizações submersas. Aqueles com Aparência 2+ são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Devoto</h3><p>Afinidade Marinha: Ao se submergir, pode se comunicar telepaticamente em uma área de 200m com a maioria das criaturas e monstros marinhos não hostis para torná-las amigos e seguidores em potencial. Custa 20 de favor.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Moreai",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-moreai-devoto"
+  },
+  "effects": [],
+  "folder": "34f12d0993a641e7",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Moreai",
+      "tier": "Devoto"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "84055c9bbcc5885e",
+  "sort": 4800000,
+  "_key": "!items!84055c9bbcc5885e"
+}

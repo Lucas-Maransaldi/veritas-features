@@ -1,0 +1,62 @@
+{
+  "name": "Presente Especial II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-presente-especial-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>O seu Tutor lhe deu um presente valioso. O Narrador deve criar alguma coisa adequada. Sinta-se livre para dar sugestões, mas a escolha final do item (assim como o seu valor em pontos) está nas mãos do Narrador.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-presente-especial-ii"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Presente Especial",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "278795c2a30b8d6e",
+  "sort": 2800000,
+  "_key": "!items!278795c2a30b8d6e"
+}

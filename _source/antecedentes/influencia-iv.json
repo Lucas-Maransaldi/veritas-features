@@ -1,0 +1,59 @@
+{
+  "name": "Influência IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/influencia-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Você tem influência dentro da sociedade, seja através da riqueza, prestígio, cargo político, chantagem ou manipulação sobrenatural. Personagens com alta Influência podem manipular, e em raros casos até mesmo controlar, o processo político e social de uma sociedade.</p><p>A Influência representa a soma do seu poder político dentro da sociedade, sobretudo entre os guardas e os burocratas.</p><p>Algumas jogadas podem exigir que você use sua Influência ao invés de uma Habilidade, especialmente em tentativas de manipulação de pequenos burocratas. Obviamente, é sempre mais fácil instituir mudanças em nível local do que em escala mundial (exemplo: demolir uma casa &quot;abandonada&quot; é relativamente fácil, ao passo que começar uma guerra é um pouco mais difícil).</p><p class=\"vf-intensity\"><strong>Intensidade IV.</strong> Amplo poder pessoal; você pode influenciar parcialmente um Condado ou diocese.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade IV",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "influencia-iv"
+  },
+  "effects": [],
+  "folder": "f331ac90be0db197",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Influência",
+      "intensity": 4
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4d5d319e409d1238",
+  "sort": 2900000,
+  "_key": "!items!4d5d319e409d1238"
+}

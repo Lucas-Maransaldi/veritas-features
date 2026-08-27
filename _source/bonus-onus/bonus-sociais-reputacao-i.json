@@ -1,0 +1,62 @@
+{
+  "name": "Reputação I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-reputacao-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Sua fama ultrapassou os limites de seu reino. Todo mundo sabe quem você é, o que você fez e o que dizem ter feito (o que pode não ser a mesma coisa). A publicidade pode ser boa ou ruim, o que importa é que todo mundo sabe seu nome. As pessoas de fora do seu círculo social imediato talvez não sejam capazes de associar sua aparência ao seu nome.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-reputacao-i"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Reputação",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "9780fda954930f48",
+  "sort": 3200000,
+  "_key": "!items!9780fda954930f48"
+}

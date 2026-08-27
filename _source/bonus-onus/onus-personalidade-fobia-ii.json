@@ -1,0 +1,62 @@
+{
+  "name": "Fobia II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-fobia-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você sente um medo incontrolável e irracional de alguma coisa. Ilógica e instintivamente, você foge ou vira do objeto de seu temor. Os objetos mais comuns de fobia incluem certos animais, insetos, multidões, espaços abertos, espaços confinados e alturas. Você precisa fazer um teste Inteligência sempre que se deparar com o objeto de seu temor. A dificuldade deste teste é determinada pelo Narrador, e depende das circunstâncias. A consequência do fracasso depende da gravidade do Ônus. Se você pegou a Fobia de l ponto, precisará recuar do objeto se fracassar. Se o medo vale 3 pontos, você não poderá se aproximar do objeto com menos de 15 (mesmo que o teste seja bem-sucedido). Se você fracassar no teste, fugirá aterrorizado. O Narrador tem a palavra final sobre quais fobias irá permitir numa crônica.</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-fobia-ii"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Fobia",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bb0b9763b49c095b",
+  "sort": 12800000,
+  "_key": "!items!bb0b9763b49c095b"
+}

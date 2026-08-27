@@ -1,0 +1,25 @@
+{
+  "name": "Malakai",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 400000,
+  "color": "#642f3e",
+  "description": "Divindades do panteão Malakai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "e29c4f572b77ef41",
+  "_key": "!folders!e29c4f572b77ef41"
+}

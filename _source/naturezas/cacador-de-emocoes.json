@@ -1,0 +1,59 @@
+{
+  "name": "Caçador de Emoções",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/cacador-de-emocoes.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Caçador de Emoções vive para correr perigo. Ao contrário daqueles de disposição indiscutivelmente mais saudável, o Caçador de Emoções participa das situações perigosas e possivelmente mortais.</p><p>O Caçador de Emoções não é conscientemente suicida ou autodestrutivo — ele simplesmente procura a estimulação de um desastre iminente. Gangues, pequenos ladrões, e exibicionistas são todos exemplos do Arquétipo Caçador de Emoções.</p><p>Personagens aventureiros podem habitualmente profanar templos só para ver se serão pegos, eles podem manter contatos em um clã rival ou seita, ou podem traçar ativamente derrubar um Príncipado só para ver se podem retirá-la.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração toda vez que tiver êxito em uma tarefa perigosa que você realizar deliberadamente. Os Caçadores de Emoções não são estúpidos, no entanto, o Narrador pode optar por não premiar um jogador que imprudentemente envia seu personagem ao perigo para a única intenção de colheita de Inspiração.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "cacador-de-emocoes"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Caçador de Emoções",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4cc8f9a6f0584da6",
+  "sort": 4500000,
+  "_key": "!items!4cc8f9a6f0584da6"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Ex Serviçal I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-ex-servical-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você foi introduzido no mundo dos nobres muito antes de ser apadrinhado um por seu tutor. Sua longa experiência como um serviçal lhe dá introspecção e conforto com a sociedade da corte. A dificuldade será de -1 em todos os testes Sociais quando na presença de outros servos (particularmente aqueles que não foram educados por seus Tutores), e têm uma dificuldade de -1 em todos os testes relativos ao conhecimento corte.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-ex-servical-i"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Ex Serviçal",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "922409e000b8e4a4",
+  "sort": 1100000,
+  "_key": "!items!922409e000b8e4a4"
+}

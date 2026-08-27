@@ -1,0 +1,60 @@
+{
+  "name": "Luneleith — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-luneleith-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Celestiais</strong></p><p class=\"vf-dogmas\">Dógmas: “Aprisione almas em meu nome. Explore locais nexus. Pesquise, adquira e crie magias. Reze apenas a noite, de preferência ao ar livre. Celestiais e aqueles habilidosos no espectro Índigo são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Manto do Crepúsculo: Inimigos a até x metros sofrem vulnerabilidade mágica (1m/1favor) e não podem absorver feitiços.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Luneleith",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-luneleith-seguidor"
+  },
+  "effects": [],
+  "folder": "20f8467a5ff8e707",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Luneleith",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "144f363a4e262a7b",
+  "sort": 3800000,
+  "_key": "!items!144f363a4e262a7b"
+}

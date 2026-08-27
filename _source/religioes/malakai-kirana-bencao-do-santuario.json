@@ -1,0 +1,60 @@
+{
+  "name": "Kirana — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-kirana-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Troca-Peles, &quot;Brigão&quot;, &quot;Confusão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Entre em Frenesi. Deixe a besta assumir o controle. Desprenda-se de todo pensamento racional e raciocínio. Seja movido unicamente pela raiva, fome ou medo. Os membros do Bando Frenesi e aqueles que possuem a Licantropia são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Resistência da Ira – Enquanto estiver irado, em Frenesi ou em forma bestial, ganha +1 em CA e em testes de resistência para efeitos de controle mental.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Kirana",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-kirana-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "7d1dacdf8eb4419d",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Kirana",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f90d90e2dd66c9ab",
+  "sort": 10300000,
+  "_key": "!items!f90d90e2dd66c9ab"
+}

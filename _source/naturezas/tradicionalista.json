@@ -1,0 +1,59 @@
+{
+  "name": "Tradicionalista",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/tradicionalista.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>As formas ortodoxas satisfazem o Tradicionalista, que prefere realizar seus objetivos com métodos testados pelo tempo. Por que mudar o seu curso quando o que funcionou no passado, é bom o suficiente? O Tradicionalista acha o status quo aceitável, até mesmo preferível, a uma mudança que pode produzir resultados imprevisíveis.</p><p>Conservadores, juízes e figuras de autoridade são todos exemplos do Arquétipo Tradicionalista. Personagens Tradicionalistas previsivelmente olham para as tradições como um modelo de comportamento, embora alguns poucos possam abraçar o &quot;tradicionalismo&quot;</p><p>que antecede o Grande Advento.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração toda vez que os meios comprovados vierem a ser o melhor. Além disso, recupere um ponto toda vez que você seguir uma de suas posições anteriormente defendidas e provar ser um sábio no curso da ação.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "tradicionalista"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Tradicionalista",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bc629616a7f550cf",
+  "sort": 4600000,
+  "_key": "!items!bc629616a7f550cf"
+}

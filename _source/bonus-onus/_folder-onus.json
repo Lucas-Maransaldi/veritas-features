@@ -1,0 +1,25 @@
+{
+  "name": "Ônus",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 200000,
+  "color": "#8a3945",
+  "description": "Ônus do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "417eb08ea75d0bcb",
+  "_key": "!folders!417eb08ea75d0bcb"
+}

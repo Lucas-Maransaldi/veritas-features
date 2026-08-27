@@ -1,0 +1,59 @@
+{
+  "name": "Galante",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/galante.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>A vida não é nada sem estilo. Deixe que os outros afundem na lama da miséria -sua existência será algo elegante, lembrada por poetas e aclamada pelas histórias de sua vivacidade requintada. O romance é seu pão de cada dia, você é o trovador, o menestrel, a dama de companhia ou o ladrão de estradas arrojado.</p><p>A realidade pode não viver à altura de suas expectativas, mas você se esforçar para satisfazer seus ideais com o maior prazer. Os outros podem não apreciar seu jeito irresponsável - você pode abandonar corações partidos ao amanhecer e parecer mais frívolo do que gostaria, mas você não pode ser perturbado pelos infortunios dos outros. Se eles não podem encarar os riscos que acompanham uma vida bem vivida, para o inferium com eles.</p><p>Quando você encontrar o Maranaka (e os outros dizem que você irá), você o fará com estilo e apertará a sua mão.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração quando obtiver alguma grande vitória - uma sedução, um agradecimento, uma batalha bem sucedida - com estilo e elegância, ou quando ouvir suas façanhas recontadas com todo o talento que lhe é devido.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "galante"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Galante",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "faf370cecbbc309d",
+  "sort": 1200000,
+  "_key": "!items!faf370cecbbc309d"
+}

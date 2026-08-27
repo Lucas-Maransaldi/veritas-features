@@ -1,0 +1,62 @@
+{
+  "name": "Santidade II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-santidade-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Este Bônus às vezes chamada de efeito auréola, todo mundo o considera puro e inocente, embora não necessariamente ingênuo. Você tem uma qualidade quase santificada difícil de ser definida, mas não pode ser negada. Você é confiável, mesmo se você não seja digno de confiança. A critério do Narrador, você tende a receber punições menores para os delitos, e é admirado pela maioria.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-santidade-ii"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Santidade",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4750a8f048fb5555",
+  "sort": 3300000,
+  "_key": "!items!4750a8f048fb5555"
+}

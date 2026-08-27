@@ -1,0 +1,59 @@
+{
+  "name": "Sobrevivente (Variação 1)",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/sobrevivente-variacao-1.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Não importa como, você sempre consegue sobreviver. Você pode resistir, recuperar-se, atravessar e sobrevivera quase qualquer tipo de</p><p>circunstância. Não importa se você viaje em grupo ou ande sozinho, preservar a si mesmo é sua principal motivação. Quando as coisas ficam</p><p>difíceis, você toca em frente. Nunca se entrega, e nunca desiste - jamais. Nada o irrita mais do que uma pessoa que não se esforça para</p><p>melhorar as coisas, ou que se rende frente ao destino ou contratempos.</p><p>É sua maneira de se preservar, Não importa quais sejam as probabilidades, você sempre sai de pé, se não sair ganhando. Quantos guerreiros podem dizer o mesmo?</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que sobreviver a uma situação diffcil através de sua própria esperteza e perseverança ou seja bem sucedido em ensinar outra pessoa a fazer o mesmo.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "sobrevivente-variacao-1"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Sobrevivente",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "aaefd7d38942d299",
+  "sort": 2100000,
+  "_key": "!items!aaefd7d38942d299"
+}

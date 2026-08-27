@@ -1,0 +1,59 @@
+{
+  "name": "Tirano",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/tirano.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Ninguém pode fazer nada certo exceto você. Sempre que você deixa alguma coisa aos cuidados de outra pessoa, ela estraga tudo.</p><p>Portanto, você precisa vigiar aqueles de quem você gosta, e cuidar pessoalmente dos problemas sempre que possível.</p><p>Talvez você vigie e comande seus servos de sua casa de maneira grosseira. Não importa o que faça, certifique-se de que ninguém irá</p><p>atrapalhá-lo. As pessoas podem não gostar disso, mas pelo menos as coisas serão feitas corretamente, dessa vez.</p><p>- Sua liderança áspera recupera Inspiração sempre que for bem sucedido através da obstinação, eficácia e atenção aos detalhes.</p><p>Camaleão Independente e autoconfiante, você estuda cuidadosamente o comportamento e maneirismos de todos que entrarem em contato com o que você pode se passar por fora como esse alguém mais tarde. Você gasta muito tempo alterando seus maneirismos e aparência até que só seus pais</p><p>possam reconhecê-lo. Espiões, vigaristas e impostores são o que melhor representam o Camaleão.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você enganar alguém que pensa que você é outra pessoa para seu próprio (ou o seu bando ou do círculo social) benefício.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "tirano"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Tirano",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c76f0b681878580f",
+  "sort": 2200000,
+  "_key": "!items!c76f0b681878580f"
+}

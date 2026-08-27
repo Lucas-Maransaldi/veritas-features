@@ -1,0 +1,59 @@
+{
+  "name": "Bárbaro",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/barbaro.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>A civilização é para os fracos. As intrigas são para os covardes. Você sabe que a única coisa que importa é a força, a honra e a bravura</p><p>pessoal, e você vive sua vida de acordo com um código rígido. Ninguém ganha seu respeito a não ser que seja poderoso o suficiente</p><p>para sedar bem numa competição franca. Os fracos servem apenas para servir aos fortes.</p><p>Isso não significa que você respeite apenas a violência física; você pode ser muito inteligente, caridoso e piedoso. Entretanto, você não</p><p>consegue tolerar os fracos ou covardes que se escondem atrás de palavras bonitas ou do corpo de outros. Um titulo não significa nada a não ser que tenha sido obtido através de valor ou sabedoria pessoal, e um juramento não significa nada a não ser que a pessoa que o tenha feito esteja disposta a morrer para mantê-lo.</p><p>Quanto às armadilhas da civilização, você as considera uma perda de tempo. Afinal de contas, a dimensão de uma pessoa é sua resistência às</p><p>dificuldades e sua honra em face das adversidades.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você ou seu código de honra triunfarem claramente sobre algum situação ou oponente evidentemente &quot;civilizados.&quot;</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "barbaro"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Bárbaro",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "9a94e98e7a8132be",
+  "sort": 500000,
+  "_key": "!items!9a94e98e7a8132be"
+}

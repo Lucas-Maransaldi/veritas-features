@@ -1,0 +1,62 @@
+{
+  "name": "Peregrino II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-peregrino-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Ao contrário de muitos, você gosta de viajar. Você tem um sólido conhecimento de rotas de viagem seguras e metodologias, para não mencionar o lugar do refúgio disponível em qualquer número de destinos. A menos que alguém lá fora saiba a sua rota exata e está procurando especificamente por você, você pode mover-se entre as cidades sem ser impedido por encontros aleatórios como assassinos, polícia estadual excessivamente zelosos, e similares.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-peregrino-ii"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Peregrino",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d8395a34cd2846a7",
+  "sort": 2600000,
+  "_key": "!items!d8395a34cd2846a7"
+}

@@ -1,0 +1,16 @@
+{
+  "VF": {
+    "Log": {
+      "Initializing": "Inicializando Veritas Features."
+    },
+    "Notifications": {
+      "WrongSystem": "Veritas Features requer o sistema D&D5e."
+    },
+    "Settings": {
+      "Debug": {
+        "Name": "Modo de depuração",
+        "Hint": "Exibe informações técnicas do módulo no console do navegador."
+      }
+    }
+  }
+}

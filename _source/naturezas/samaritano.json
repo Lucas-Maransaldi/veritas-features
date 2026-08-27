@@ -1,0 +1,59 @@
+{
+  "name": "Samaritano",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/samaritano.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Todo mundo precisa de um ombro para chorar. Um Samaritano leva conforto em consolo aos outros, e as pessoas muitas vezes vêm a eles com os seus problemas. Personagens com arquétipo Samaritano, muitas vezes tentam, da melhor forma possível, proteger os outros de quem eles</p><p>sentem compaixão. Enfermeiros, médicos são exemplos de potenciais Samaritanos.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração sempre que proteger com sucesso pessoas desconhecidas.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "samaritano"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Samaritano",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "619a4a1df76cd397",
+  "sort": 700000,
+  "_key": "!items!619a4a1df76cd397"
+}

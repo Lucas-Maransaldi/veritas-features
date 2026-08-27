@@ -1,0 +1,62 @@
+{
+  "name": "Fisionomia Amigável I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-fisicos-fisionomia-amigavel-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você tem um rosto que faz todos recordarem de alguém, a ponto de estranhos tenderem a favorece-lo por conta disso. O efeito não desaparece, mesmo se você explicar o &quot;mal-entendido&quot;, deixando-o com dificuldade -1 em todos os testes baseados no social adequado (por exemplo para Sedução, não para Intimidação), quando um estranho está envolvido. Esta Qualidade só funciona no primeiro encontro.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Físicos — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-fisicos-fisionomia-amigavel-i"
+  },
+  "effects": [],
+  "folder": "6c17303d6c8bebd2",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Físicos",
+      "baseName": "Fisionomia Amigável",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4f34a6c68b14fa7c",
+  "sort": 8800000,
+  "_key": "!items!4f34a6c68b14fa7c"
+}

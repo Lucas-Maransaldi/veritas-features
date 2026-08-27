@@ -1,0 +1,125 @@
+{
+  "id": "veritas-features",
+  "title": "Veritas Features",
+  "description": "Recursos customizados e automações para o sistema Veritas em D&D5e.",
+  "version": "0.4.0",
+  "url": "https://github.com/Lucas-Maransaldi/veritas-features",
+  "manifest": "https://raw.githubusercontent.com/Lucas-Maransaldi/veritas-features/main/module.json",
+  "download": "https://github.com/Lucas-Maransaldi/veritas-features/releases/download/v0.4.0/veritas-features-v0.4.0.zip",
+  "authors": [
+    {
+      "name": "Lucas",
+      "url": "https://github.com/Lucas-Maransaldi"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13.351",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.2.4",
+          "verified": "5.3.3",
+          "maximum": "5.3.3"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/veritas-features.css"
+  ],
+  "packs": [
+    {
+      "name": "naturezas",
+      "label": "Veritas: Naturezas Psicológicas",
+      "path": "packs/naturezas",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "antecedentes",
+      "label": "Veritas: Antecedentes",
+      "path": "packs/antecedentes",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "bonus-onus",
+      "label": "Veritas: Bônus e Ônus",
+      "path": "packs/bonus-onus",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "religioes",
+      "label": "Veritas: Religiões",
+      "path": "packs/religioes",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "feat"
+          ]
+        }
+      }
+    }
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Pedagogo",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/pedagogo.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Pedagogo sabe de tudo, e quer desesperadamente informar os outros. Seja através de um senso de propósito ou um desejo genuíno de ajudar os outros, por fim, o Pedagogo garante que sua mensagem seja ouvida — se necessário. Arquétipo Pedagogo pode variar de mentores bem intencionados até verborrágicos fanfarrões que gostam de ouvir suas vozes. Os instrutores, os &quot;veteranos de seu campo&quot; e educados, são todos exemplos do Arquétipo Pedagogo. Membros Pedagogos incluem cães de guarda das tradições, Malakoistas ideológicos, e talvez até mesmo os que têm a alma em busca da Profecia com quem quer que seja companhia na viagem.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração sempre que você ver ou saber de alguém que tenha se beneficiado da sabedoria que você compartilhou com eles.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "pedagogo"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Pedagogo",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c83b20c1a3c97a11",
+  "sort": 3600000,
+  "_key": "!items!c83b20c1a3c97a11"
+}

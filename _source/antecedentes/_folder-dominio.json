@@ -1,0 +1,24 @@
+{
+  "name": "Domínio",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 400000,
+  "color": "#486447",
+  "description": "Intensidades do antecedente Domínio.",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "dc5486060152f254",
+  "_key": "!folders!dc5486060152f254"
+}

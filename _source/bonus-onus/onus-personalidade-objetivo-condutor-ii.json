@@ -1,0 +1,62 @@
+{
+  "name": "Objetivo Condutor II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-objetivo-condutor-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você tem um objetivo pessoal, que às vezes o compele e o conduz por caminhos surpreendentes. O objetivo é sempre ilimitado em profundidade e você jamais conseguirá alcançá-lo verdadeiramente.</p><p>Pode ser algo como derrubar uma Igreja ou alcançar a iluminação total. Como você precisa se esforçar durante toda a crônica para levar seu objetivo a cabo (embora possa evitá-lo durante períodos curtos mediante o dispêndio de Inspiração), isto irá colocá-lo em apuros ou poderá prejudicar outras ações. Escolha com cuidado o seu objetivo, pois ele irá orientar e concentrar tudo o que o seu personagem fizer.</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-objetivo-condutor-ii"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Objetivo Condutor",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "fd2742616ef6d203",
+  "sort": 13400000,
+  "_key": "!items!fd2742616ef6d203"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Lamensur",
+  "type": "Item",
+  "folder": "e29c4f572b77ef41",
+  "sorting": "m",
+  "sort": 3600000,
+  "color": "#642f3e",
+  "description": "Lamensur, divindade do panteão Malakai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Lamensur"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "8271b90a6c4f6731",
+  "_key": "!folders!8271b90a6c4f6731"
+}

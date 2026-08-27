@@ -1,0 +1,62 @@
+{
+  "name": "Dívida II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-divida-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Uma pessoa influente lhe deve um favor por causa de alguma coisa que você ou o seu tutor fez por ele. A extensão da dívida a você depende de quantos pontos você gastar. Um ponto indicaria uma dívida relativamente pequena, enquanto três pontos indicariam que provavelmente lhe devem a sua vida.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-divida-ii"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Dívida",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "921d33ee8d2a85c8",
+  "sort": 500000,
+  "_key": "!items!921d33ee8d2a85c8"
+}

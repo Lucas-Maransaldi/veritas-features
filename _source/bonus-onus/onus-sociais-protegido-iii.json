@@ -1,0 +1,62 @@
+{
+  "name": "Protegido III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-protegido-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você é devotado à proteção de alguém. Você pode descrever seu protegido, embora seja o Narrador quem o criará de fato. Este personagem pode ser um amigo ou parente. Os lacaios não contam como protegidos, pois eles &quot;cuidam de si mesmos.&quot; Protegidos têm a tendência de serem envolvidos na ação das histórias, funcionando frequentemente como alvos dos inimigos do personagem.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-protegido-iii"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Protegido",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8c0534070cfad881",
+  "sort": 4800000,
+  "_key": "!items!8c0534070cfad881"
+}

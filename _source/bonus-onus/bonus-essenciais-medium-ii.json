@@ -1,0 +1,62 @@
+{
+  "name": "Médium II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-essenciais-medium-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui a afinidade natural para sentir e ouvir espíritos, fantasmas e vultos. Embora não possa vê-los, você os sente, fala com eles e, por meio de pedidos ou adulação, é capaz de invocá-los à sua presença. Você pode invocá-los para ajudá-lo ou aconselhá-lo, mas isso sempre tem um preço. Além disso, a dificuldade é reduzida em dois em toda jogada envolvendo os espíritos dos mortos.</p><p>(TA - Consegue ver o mundo espiritual assim como os espíritos mesmo que os mesmos estejam em modo escondidos.)</p><p><strong>Adaptação.</strong> Visão Espiritual</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Essenciais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-essenciais-medium-ii"
+  },
+  "effects": [],
+  "folder": "5f4195362640fa73",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Essenciais",
+      "baseName": "Médium",
+      "cost": 2,
+      "adaptation": "TA - Visão Espiritual"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "91ced4b3340f7e56",
+  "sort": 14100000,
+  "_key": "!items!91ced4b3340f7e56"
+}

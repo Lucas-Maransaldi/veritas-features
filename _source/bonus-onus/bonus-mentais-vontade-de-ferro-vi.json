@@ -1,0 +1,62 @@
+{
+  "name": "Vontade de Ferro VI",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-mentais-vontade-de-ferro-vi.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Quando você está determinado e sua mente concentrada, nada pode afastá-lo dos seus objetivos. Você não pode ser dominado por nenhum tipo de magia de controle mental; e aumente em três a dificuldade para ataques mentais ou psiónicos contra você se estiver ciente deles e resistindo. Entretanto, a defesa mental adicional custa um Ponto de Vida por turno. Até mesmo se você não estiver ciente deles.</p><p class=\"vf-cost\"><strong>Bônus — custo VI.</strong> 6 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Mentais — 6 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-mentais-vontade-de-ferro-vi"
+  },
+  "effects": [],
+  "folder": "29c17a20420a64bc",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais",
+      "baseName": "Vontade de Ferro",
+      "cost": 6,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1849e1bcdb5a62dd",
+  "sort": 6600000,
+  "_key": "!items!1849e1bcdb5a62dd"
+}

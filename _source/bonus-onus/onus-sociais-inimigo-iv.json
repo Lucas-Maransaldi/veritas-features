@@ -1,0 +1,62 @@
+{
+  "name": "Inimigo IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-inimigo-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Em algum momento da sua vida, você ofendeu um ser desconhecido com poder para atormentá-lo. O poder e a influência deste inimigo são determinados pelo valor do Ônus. Alguém que seja equivalente a você valeria 1 ponto, enquanto um Mago poderoso ou Vampiro valeria 5.</p><p>Você e o Narrador devem discutir a gravidade do ódio do seu inimigo, e se você está ciente ou não do que o está perseguindo. O Narrador confere os pontos para este Ônus.</p><p class=\"vf-cost\"><strong>Ônus — custo IV.</strong> 4 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 4 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-inimigo-iv"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Inimigo",
+      "cost": 4,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6c368834f67635b3",
+  "sort": 4300000,
+  "_key": "!items!6c368834f67635b3"
+}

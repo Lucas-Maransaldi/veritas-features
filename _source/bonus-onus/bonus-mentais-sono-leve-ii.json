@@ -1,0 +1,62 @@
+{
+  "name": "Sono Leve II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-mentais-sono-leve-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você pode acordar instantaneamente a qualquer sinal de problemas, e desperta sem sonolência ou hesitação, a posto ganhando uma ação para se preparar para o que está por vir.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Mentais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-mentais-sono-leve-ii"
+  },
+  "effects": [],
+  "folder": "29c17a20420a64bc",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais",
+      "baseName": "Sono Leve",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b25cb520c55a97b0",
+  "sort": 6400000,
+  "_key": "!items!b25cb520c55a97b0"
+}

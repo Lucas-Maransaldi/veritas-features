@@ -1,0 +1,26 @@
+{
+  "name": "Vevesi",
+  "type": "Item",
+  "folder": "4e1acb7b51d9bc55",
+  "sorting": "m",
+  "sort": 1100000,
+  "color": "#735d2f",
+  "description": "Vevesi, divindade do panteão Arai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Vevesi"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "51f57b4c0ca7aa03",
+  "_key": "!folders!51f57b4c0ca7aa03"
+}

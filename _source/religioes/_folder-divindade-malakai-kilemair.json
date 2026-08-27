@@ -1,0 +1,26 @@
+{
+  "name": "Kilemair",
+  "type": "Item",
+  "folder": "e29c4f572b77ef41",
+  "sorting": "m",
+  "sort": 3700000,
+  "color": "#642f3e",
+  "description": "Kilemair, divindade do panteão Malakai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Kilemair"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "6caafc8faf77130d",
+  "_key": "!folders!6caafc8faf77130d"
+}

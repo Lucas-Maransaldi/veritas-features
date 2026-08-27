@@ -1,0 +1,60 @@
+{
+  "name": "Arufonse — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-arufonse-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Laicos</strong></p><p class=\"vf-dogmas\">Dogmas: “Aprenda o máximo de habilidades extraclasse. Desbrave o desconhecido. Mate os inocentes. Ataque furtivamente sem ser visto. Roube e saqueie. Engane e iluda.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Ás na Manga: Suas porcentagens de ganhar em jogos de azar aumentam em 40%.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Arufonse",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-arufonse-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "03c4df9a1362fc6e",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Arufonse",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2cd53b78609ec633",
+  "sort": 5200000,
+  "_key": "!items!2cd53b78609ec633"
+}

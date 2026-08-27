@@ -1,0 +1,59 @@
+{
+  "name": "Malandro (Variação 1)",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/malandro-variacao-1.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você é tudo o que importa. Todo homem precisa garantir a própria subsistência, e se suas ações estiverem no caminho dos outros, bem, que pena! Se eles fossem mais fortes, talvez pudessem aproveitar sua vida tanto quanto você. Você não é um valentão, lembrese disso - apenas egocêntrico e agressivamente egoísta.</p><p>Você não precisa ser o dominador; você só fica furioso se for o dominado! Os Malandros se orgulham de serem capazes de sustentar a si</p><p>mesmos. Você pode ser um ladrão, um cavaleiro errante, um vagabundo ou uma prostituta. De qualquer forma, outros o desprezam pela sua recusa em viver pelas regras. Contudo, no final você mantém seus próprios interesses como prioridade. Nunca deixe que outra pessoa o lidere.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que seu egoísmo levá-lo a algum tipo de lucro, especialmente se você puder obtê-lo sem se expor ao perigo ou seguir as ordens de alguém.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malandro-variacao-1"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Malandro",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a68993b1fce53ac8",
+  "sort": 2000000,
+  "_key": "!items!a68993b1fce53ac8"
+}

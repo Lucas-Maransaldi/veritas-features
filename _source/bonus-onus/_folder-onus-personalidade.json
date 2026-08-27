@@ -1,0 +1,26 @@
+{
+  "name": "Personalidade",
+  "type": "Item",
+  "folder": "417eb08ea75d0bcb",
+  "sorting": "a",
+  "sort": 800000,
+  "color": "#604878",
+  "description": "Ônus personalidade do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "567d932928a5f516",
+  "_key": "!folders!567d932928a5f516"
+}

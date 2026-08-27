@@ -1,0 +1,62 @@
+{
+  "name": "Inofensivo I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-inofensivo-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Todo mundo na cidade o conhece, e sabe que você não é ameaça aos planos alheios. Embora esse tipo de estimativa possa parecer insulto, é também o que lhe impede de ser morto. Ninguém perde tempo preocupado com você, e essa opinião o mantém seguro. Se você começar a agir de uma forma que demonstre que não é mais inofensivo, a reação dos outros para com você provavelmente vai mudar como resultado.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-inofensivo-i"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Inofensivo",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "01ce65ecf45c219a",
+  "sort": 1900000,
+  "_key": "!items!01ce65ecf45c219a"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Aliados",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": "#6d4c41",
+  "description": "Intensidades do antecedente Aliados.",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "79f0e1c0b0951a0e",
+  "_key": "!folders!79f0e1c0b0951a0e"
+}

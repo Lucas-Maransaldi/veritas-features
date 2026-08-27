@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="INFLUÊNCIA IV">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#7a3945" stroke="#e0bd69" stroke-width="3"/>
+  <path d="M13 45c8-12 15-18 19-18s11 6 19 18M20 49h24M32 15v30" fill="none" stroke="#e0bd69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="42" y="8" width="14" height="14" rx="4" fill="#241d27" stroke="#e0bd69"/>
+  <text x="49" y="19" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#e0bd69">IV</text>
+  <circle cx="20" cy="53" r="2" fill="#e0bd69"/><circle cx="26" cy="53" r="2" fill="#e0bd69"/><circle cx="32" cy="53" r="2" fill="#e0bd69"/><circle cx="38" cy="53" r="2" fill="#e0bd69"/><circle cx="44" cy="53" r="2" fill="#867852"/>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "name": "Deficiência Visual I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-fisicos-deficiencia-visual-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Em algum momento da vida, você adquiriu uma deficiência visual, ou já nasceu assim.</p><p>I ou II - Você possui alguma doença em seus olhos que impede a sua visão perfeita, você automaticamente falha em testes relacionados a enxergar alguma coisa a uma distância a sua escolha, perto até 6m, longe maior que 6, ou as duas que totaliza III.</p><p>III - Você perdeu a visão de um olho, e agora perdeu toda sua noção de profundidade, todas as jogadas de ataque são feitas com desvantagem e seus inimigos têm vantagem em te acertar em combates corpo a corpo e 50% de chance de falhar em suas magias e ataques a distancia.</p><p>VI - Você não possui nenhum tipo de visão Física, tendo desvantagem em todas suas jogadas de ataque e todos que te atacarem possuem vantagem, suas magias que necessitam de componentes visuais não poderão ser conjuradas poe meios normais.</p><p>Essas penalidades podem ser burladas usando um óculos (não existem óculos para os dois tipos de deficiência), ou com efeitos que aumentam sua percepção como Sentir Elementos (Terra, Vento), ver através dos olhos, Telepatia visual, Escolhido pela Essência.</p><p class=\"vf-cost\"><strong>Ônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Físicos — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-fisicos-deficiencia-visual-i"
+  },
+  "effects": [],
+  "folder": "43fb7112af9fab91",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Físicos",
+      "baseName": "Deficiência Visual",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "915f3c6044f413f0",
+  "sort": 9900000,
+  "_key": "!items!915f3c6044f413f0"
+}

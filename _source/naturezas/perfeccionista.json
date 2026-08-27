@@ -1,0 +1,59 @@
+{
+  "name": "Perfeccionista",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/perfeccionista.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Arquétipo Perfeccionista demanda execução sem falhas. Um trabalho pouco entusiasta não dá satisfação ao Perfeccionista, e espera que o mesmo grau de compromisso e atenção aos detalhes, de outras pessoas, que exige de si mesmo. Apesar de um Perfeccionista poder ser exigente, a realização do objetivo final o impele, e muitas vezes aqueles de quem é o responsável.</p><p>Prima donnas, artistas e arquitetos exemplificam o Arquétipo Perfeccionista. O personagem Perfeccionista pode ser um zeloso membro de cultos que espera mais do que o seu bando pode dar consistentemente, ou ele pode ser um moralista que às vezes aplica seus próprios padrões elevados da Humanidade para os outros em seu círculo social.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto inspiração sempre que você realizar seu objetivo sem nenhuma falha demonstrável ou impedimento, e recupere um ponto de inspiração sempre que você motivar outro personagem ao sucesso como resultado de seu próprio exemplo brilhante.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "perfeccionista"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Perfeccionista",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f5bcb17d19863cfb",
+  "sort": 3700000,
+  "_key": "!items!f5bcb17d19863cfb"
+}

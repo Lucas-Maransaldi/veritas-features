@@ -1,0 +1,62 @@
+{
+  "name": "Má Reputação III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-ma-reputacao-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você tem uma reputação ruim entre seus companheiros; talvez você tenha violado demais as Tradições, ou pertencido a um círculo impopular. Você tem uma penalidade de dois pontos em todos os testes para relacionamentos sociais com outros Nobres. Um personagem com este Ônus não pode usar a Bônus Boa Reputação.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-ma-reputacao-iii"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Má Reputação",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1334a91c0d279acb",
+  "sort": 4600000,
+  "_key": "!items!1334a91c0d279acb"
+}

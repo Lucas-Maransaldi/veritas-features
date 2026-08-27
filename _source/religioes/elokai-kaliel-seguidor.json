@@ -1,0 +1,60 @@
+{
+  "name": "Kaliel — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-kaliel-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Amor Verdadeiro&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Não negue afeto. Seja o mais amoroso possível. Procure sua alma gêmea. Escreva poemas. Dê e receba flores. Tenha relacionamentos verdadeiros. Reze e oferte perfumes e rosas.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Sentir o Amor – Após beijar ou abraçar alguém de quem goste, ganha vantagem na próxima jogada de d20.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Kaliel",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-kaliel-seguidor"
+  },
+  "effects": [],
+  "folder": "a10fc360a69a12f5",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Kaliel",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "baef2695aa047317",
+  "sort": 8600000,
+  "_key": "!items!baef2695aa047317"
+}

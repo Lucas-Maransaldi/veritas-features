@@ -1,0 +1,60 @@
+{
+  "name": "Semihcera — Devoto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-semihcera-devoto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Bruxo</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate quem estiver no caminho da sua vingança. Nunca pare até fazer quem te deve pagar. Mova seus pés e terras até ter sua retribuição. Sempre faça justiça com as próprias mãos. Não leve desaforo para casa. Não se deixe ser desrespeitado.”</p><div class=\"vf-divine-feature\"><h3>Devoto</h3><p>Cárcere da Vingança – Conjura correntes farpadas para subjugar uma criatura em até 12 m. Ela leva 2d10 + favor pontos de dano, fica restringida por uma rodada e, em seus turnos subsequentes, pode fazer um teste de resistência de Carisma para se soltar das correntes. Se não se soltar, ela leva 3d10 nos turnos seguintes. Ao se soltar, fica imune a este efeito por 24 horas, mas tem sua movimentação reduzida à metade. Custa 30 ou mais de favor.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Semihcera",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-semihcera-devoto"
+  },
+  "effects": [],
+  "folder": "2e3f3ffae019e4da",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Semihcera",
+      "tier": "Devoto"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "77b23935a1c2a151",
+  "sort": 9900000,
+  "_key": "!items!77b23935a1c2a151"
+}

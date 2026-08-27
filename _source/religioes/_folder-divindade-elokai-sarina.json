@@ -1,0 +1,26 @@
+{
+  "name": "Sarina",
+  "type": "Item",
+  "folder": "f969dcd5e2289acd",
+  "sorting": "m",
+  "sort": 2700000,
+  "color": "#35634f",
+  "description": "Sarina, divindade do panteão Elokai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Sarina"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "a0902de03678171a",
+  "_key": "!folders!a0902de03678171a"
+}

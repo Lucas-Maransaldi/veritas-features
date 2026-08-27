@@ -1,0 +1,62 @@
+{
+  "name": "Ressentimento do Tutor I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-ressentimento-do-tutor-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Seu Tutor o odeia e deseja-lhe tudo de mal. Na primeira oportunidade, ele tentará prejudicá-lo, e pode até mesmo atacá-lo caso seja provocado. Os amigos do seu tutor também agirão contra você. Boa sorte!</p><p class=\"vf-cost\"><strong>Ônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-ressentimento-do-tutor-i"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Ressentimento do Tutor",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f53fd5b8b190997a",
+  "sort": 5000000,
+  "_key": "!items!f53fd5b8b190997a"
+}

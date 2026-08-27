@@ -1,0 +1,59 @@
+{
+  "name": "Visionário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/visionario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Visionário é forte o suficiente para olhar além do mundano e perceber o verdadeiramente maravilhoso. Visionários testam limites aceitos da sociedade, e buscam o que poucos têm a coragem de imaginar. O Visionário raramente encontra satisfação no que a sociedade tem para</p><p>oferecer, prefere incentivar a sociedade a oferecer o que podia em vez do que faz.</p><p>Normalmente, a sociedade responde mal aos Visionários, embora sejam eles os responsáveis para trazer progresso e mudança. Os filósofos,</p><p>inventores e os artistas mais inspirados frequentemente têm a Natureza Visionário.</p><p>Personagens Visionários podem querer mergulhar todos os mortais em escravidão, eles podem adaptar tecnologias de outro, o medo mais estática ou ignorar, ou eles podem ter um &quot;melhor caminho&quot; para conviver com os outros em todo este absurdo.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração toda vez que você for capaz de convencer os outros a ter fé em seus sonhos e seguir o curso de ação ditada por sua visão. Note que obter o apoio é a chave para um Visionário recuperar Inspiração. O sucesso não precisa chegar a um Visionário, pelo menos não a cada passo na mudança das estruturas em questão. Seus maiores sucessos podem de fato vir após sua Morte Final.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "visionario"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Visionário",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e0dcdb2ec8c41666",
+  "sort": 4800000,
+  "_key": "!items!e0dcdb2ec8c41666"
+}

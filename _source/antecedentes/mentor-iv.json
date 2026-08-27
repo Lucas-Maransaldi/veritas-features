@@ -1,0 +1,59 @@
+{
+  "name": "Mentor IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/mentor-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Essa Característica descreve um ou mais Guardiões que cuidam de você. Cada nível de Mentor que você possui descreve o quão poderoso o seu mentor é na comunidade. O seu mentor pode ser simplesmente um nobre que conseguiu adquirir certa influência na cidade, ou um mago antigo que conquistou um nível elevado de poder.</p><p>O seu mentor poderá aconselhar você, protegê-lo de outras pessoas influentes, aconselhá-lo sobre quando deve interferir nos assuntos dos outros e mantê-lo informado das possibilidades em adquirir poder e em crescer dentro da sociedade.</p><p>Com frequência, o mentor é como um &quot;pai&quot;, embora possa ser qualquer um que tenha interesse em você. Se o seu mentor for poderoso, pode não ser uma única pessoa, mas um grupo.</p><p>Um mentor pode esperar receber alguma coisa em troca da ajuda que oferece. Embora ele possa simplesmente apreciar a sua companhia, em momentos de necessidade ele pode convocar o seu protegido.</p><p>Este pode ser o começo de muitas histórias excelentes. Porém, em geral você recebe mais do que precisa oferecer.</p><p class=\"vf-intensity\"><strong>Intensidade IV.</strong> O Mentor é um chefe de distrito, exercendo muito poder sobre a cidade.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade IV",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "mentor-iv"
+  },
+  "effects": [],
+  "folder": "4a25c00376d3ff79",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Mentor",
+      "intensity": 4
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "386a43a4ee993c7d",
+  "sort": 3400000,
+  "_key": "!items!386a43a4ee993c7d"
+}

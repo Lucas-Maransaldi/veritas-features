@@ -1,0 +1,62 @@
+{
+  "name": "Natureza Dupla II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-personalidade-natureza-dupla-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui duas Naturezas distintas, mas compatíveis, que influenciam sua personalidade. Você pode readquirir Inspiração usando as duas Naturezas. Você ainda pode escolher um Comportamento, que pode ser tão diferente das Naturezas do personagem quanto você quiser. Este Bônus não é a mesma coisa que possuir personalidades múltiplas.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Personalidade — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-personalidade-natureza-dupla-ii"
+  },
+  "effects": [],
+  "folder": "ea18e3ab69c081f0",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Personalidade",
+      "baseName": "Natureza Dupla",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f19d7074fbc90d6b",
+  "sort": 11800000,
+  "_key": "!items!f19d7074fbc90d6b"
+}

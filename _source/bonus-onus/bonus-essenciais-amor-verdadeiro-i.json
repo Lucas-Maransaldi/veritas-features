@@ -1,0 +1,62 @@
+{
+  "name": "Amor Verdadeiro I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-essenciais-amor-verdadeiro-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você descobriu, e possivelmente perdeu (ao menos temporariamente) um amor verdadeiro. A despeito disto, este amor brinda com alegria a sua existência, normalmente desprovida dessas emoções positivas.</p><p>Mesmo que você esteja sofrendo, corra perigo ou se sinta rejeitado, o seu amor verdadeiro lhe confere força suficiente para perseverar. Em termos de jogo, este amor lhe permite ser bem-sucedido automaticamente em qualquer teste quando você estiver tentando ativamente proteger ou aproximar-se de seu amor verdadeiro.</p><p>Além disso, o poder do seu amor pode ser forte o bastante para protegê-lo de outras forças essênciais (a critério do Narrador). Contudo, o seu amor verdadeiro pode também ser um estorvo, que ocasionalmente requeira ajuda (ou mesmo resgate). Esteja avisado: este é um Bônus que precisa ser interpretada com muito rigor durante o curso de uma crônica.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Essenciais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-essenciais-amor-verdadeiro-i"
+  },
+  "effects": [],
+  "folder": "5f4195362640fa73",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Essenciais",
+      "baseName": "Amor Verdadeiro",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ac008a734a58a0ec",
+  "sort": 13800000,
+  "_key": "!items!ac008a734a58a0ec"
+}

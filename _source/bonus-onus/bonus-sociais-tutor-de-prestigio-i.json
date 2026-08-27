@@ -1,0 +1,62 @@
+{
+  "name": "Tutor de Prestígio I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-tutor-de-prestigio-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>O seu Tutor teve ou tem grande Status e isso confere um certo prestígio a você. Embora o seu Tutor possa não ter mais nada a ver com você, o simples fato da sua ancestralidade o marcou para sempre. Este prestígio pode ajudá-lo muito ao lidar com os seus superiores, ou pode provocar ciúmes ou inveja.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-tutor-de-prestigio-i"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Tutor de Prestígio",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5371c7c2eddf33b7",
+  "sort": 3400000,
+  "_key": "!items!5371c7c2eddf33b7"
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Neferkari — Devoto">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#35634f" stroke="#8dd1a9" stroke-width="3"/>
+  <path d="M14 43c10-2 11-16 18-29 7 13 8 27 18 29-8 0-13 4-18 10-5-6-10-10-18-10z" fill="none" stroke="#8dd1a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".34"/>
+  <circle cx="30" cy="32" r="15" fill="#35634f" stroke="#8dd1a9" stroke-width="2"/>
+  <text x="30" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#8dd1a9">N</text>
+  <rect x="44" y="7" width="13" height="15" rx="4" fill="#211c25" stroke="#8dd1a9"/>
+  <text x="50.5" y="18" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#8dd1a9">D</text>
+</svg>

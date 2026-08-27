@@ -1,0 +1,60 @@
+{
+  "name": "Arashi — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-arashi-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Celestiais, Sereianos</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate seus inimigos em combate aberto, especialmente aqueles mais fortes que você. Ore durante chuvas e tempestades.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Previsão do Tempo: Consegue prever o clima do dia seguinte.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Arashi",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-arashi-seguidor"
+  },
+  "effects": [],
+  "folder": "4775fcb4e3b0fc8d",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Arashi",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1d4d0726892ac458",
+  "sort": 1700000,
+  "_key": "!items!1d4d0726892ac458"
+}

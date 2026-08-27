@@ -1,0 +1,59 @@
+{
+  "name": "Show de Horrores",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/show-de-horrores.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você se esforça para chocar e desgostar aqueles ao seu redor com atos gratuitos e maneirismos ostensivamente &quot;perversos&quot;. Você percebe, claro, que tudo é Show e apenas uma maneira de intimidar e controlar os outros.</p><p>Forasteiros, por outro lado, pensam que é a encarnação de Maranaka, e você se deleita com esta imagem. Choque-rockers, adolescentes rebeldes, aberrações de circo, sedentos de atenção exemplificam o Arquétipo Show de Horrores.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que alguém recuar por horror a você ou se reagir com medo naturalmente.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "show-de-horrores"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Show de Horrores",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3b48ade395a7dff2",
+  "sort": 2600000,
+  "_key": "!items!3b48ade395a7dff2"
+}

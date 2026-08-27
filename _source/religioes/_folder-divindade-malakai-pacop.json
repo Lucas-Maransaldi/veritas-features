@@ -1,0 +1,26 @@
+{
+  "name": "Pacop",
+  "type": "Item",
+  "folder": "e29c4f572b77ef41",
+  "sorting": "m",
+  "sort": 3100000,
+  "color": "#642f3e",
+  "description": "Pacop, divindade do panteão Malakai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Pacop"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "3b7de509489acb4b",
+  "_key": "!folders!3b7de509489acb4b"
+}

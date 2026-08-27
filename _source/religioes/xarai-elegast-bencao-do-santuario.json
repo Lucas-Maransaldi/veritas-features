@@ -1,0 +1,60 @@
+{
+  "name": "Elegast — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-elegast-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Naturais, Sereianos, Troca-Peles</strong></p><p class=\"vf-dogmas\">Dogmas: “Não destrua a natureza. Contraia o máximo de doenças que puder. Pesquise e estude doenças, pragas e maldições. Aceite meu presente de pestilência. Nunca aceite uma cura para suas aflições, melhore normalmente ou pereça.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Saúde Animal – Ganha Resistência a Doenças. Magias não curam doenças se você for um Seguidor de Elegast.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Elegast",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-elegast-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "6c1b734be1e6c163",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Elegast",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "906265302171cd07",
+  "sort": 4300000,
+  "_key": "!items!906265302171cd07"
+}

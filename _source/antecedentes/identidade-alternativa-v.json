@@ -1,0 +1,59 @@
+{
+  "name": "Identidade Alternativa V",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/identidade-alternativa-v.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Você mantém uma identidade alternativa, completa com documentos, certidões de nascimento, ou qualquer outra documentação que você desejar.</p><p>Apenas alguns poucos podem saber o seu verdadeiro nome ou identidade. Sua persona alternativa pode ser altamente envolvida com o crime organizado, um membro de Seita infiltrado, um vigarista que usa identidades alternativas para seu jogo, ou você pode simplesmente reunir informações sobre o inimigo.</p><p>De fato, alguns informantes podem conhecê-lo como um indivíduo, enquanto outros acreditam que você seja alguém completamente diferente.</p><p class=\"vf-intensity\"><strong>Intensidade V.</strong> Você comanda respeito em sua área de infiltração, e você pode até ter acumulado um pouco de influência. Você tem a confiança (ou, pelo menos, o reconhecimento) de muitos indivíduos poderosos dentro de sua área.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade V",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "identidade-alternativa-v"
+  },
+  "effects": [],
+  "folder": "1e0c736840636854",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Identidade Alternativa",
+      "intensity": 5
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5b09382aa78f2039",
+  "sort": 1500000,
+  "_key": "!items!5b09382aa78f2039"
+}

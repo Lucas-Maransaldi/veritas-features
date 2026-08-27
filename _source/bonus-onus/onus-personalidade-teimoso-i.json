@@ -1,0 +1,62 @@
+{
+  "name": "Teimoso I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-teimoso-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você não vê a necessidade das ideologias centrais de seu reino, e ter que andar na linha como dizem. Tomando esta posição o faz suspeito que aos olhos de seus superiores, e pode atrair a atenção de seus inimigos também.</p><p class=\"vf-cost\"><strong>Ônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-teimoso-i"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Teimoso",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "fab3314a89cc082d",
+  "sort": 13500000,
+  "_key": "!items!fab3314a89cc082d"
+}

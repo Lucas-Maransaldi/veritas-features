@@ -1,0 +1,62 @@
+{
+  "name": "Noção de Perigo II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-essenciais-nocao-de-perigo-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui um sexto sentido que o alerta para o perigo. Quando você estiver em perigo, o Narrador deverá fazer um teste secreto contra a sua Percepção; a dificuldade depende da distância que o perigo se encontra. Se o teste for bem-sucedido, o Narrador lhe dirá que você teve uma premonição.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Essenciais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-essenciais-nocao-de-perigo-ii"
+  },
+  "effects": [],
+  "folder": "5f4195362640fa73",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Essenciais",
+      "baseName": "Noção de Perigo",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "211f1500184e3fe6",
+  "sort": 14300000,
+  "_key": "!items!211f1500184e3fe6"
+}

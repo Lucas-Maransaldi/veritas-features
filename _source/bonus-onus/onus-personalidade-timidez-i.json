@@ -1,0 +1,62 @@
+{
+  "name": "Timidez I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-timidez-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você sente uma dificuldade enorme em lidar com pessoas e tenta evitar situações sociais sempre que possível. As dificuldades de todos os testes que envolvam interação social com estranhos são aumentadas em dois pontos. Se o personagem se torna o centro das atenções, as dificuldades aumentam em três.</p><p class=\"vf-cost\"><strong>Ônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-timidez-i"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Timidez",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8f4aa896648deae9",
+  "sort": 13600000,
+  "_key": "!items!8f4aa896648deae9"
+}

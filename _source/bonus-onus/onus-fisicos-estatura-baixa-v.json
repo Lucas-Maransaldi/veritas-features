@@ -1,0 +1,62 @@
+{
+  "name": "Estatura Baixa V",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-fisicos-estatura-baixa-v.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Assim como Corpo Grande esta qualidade também é um defeito. Você está bem abaixo da altura média tendo de 1m a 1.5m, tendo dificuldade em ver sobre objetos altos e mover-se com rapidez, somente a 6m. Você sofre uma penalidade de 3 em todos os testes de perseguição, corrida...</p><p>Em contra partida algumas circunstâncias isto irá conceder-lhe um bônus de ocultação em 2 e por ser mais difícil de acertar você adquire 1 ponto a mais em sua Classe de Armadura.</p><p class=\"vf-cost\"><strong>Ônus — custo V.</strong> 5 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Físicos — 5 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-fisicos-estatura-baixa-v"
+  },
+  "effects": [],
+  "folder": "43fb7112af9fab91",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Físicos",
+      "baseName": "Estatura Baixa",
+      "cost": 5,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "13a3f79b3fce51a4",
+  "sort": 11500000,
+  "_key": "!items!13a3f79b3fce51a4"
+}

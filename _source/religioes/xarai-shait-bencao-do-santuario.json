@@ -1,0 +1,60 @@
+{
+  "name": "Shait — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-shait-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos menos Mortos Vivos</strong></p><p><strong>Divindade inicial para: Eternos</strong></p><p class=\"vf-dogmas\">Dógmas: “Cumpra seu destino em Véritas. Destrua mortos vivos. Não quebre o ciclo da vida. Reze por mim no momento de sol a pico. Torne-se meu campeão na minha Pirâmide sagrada. Os de grande sabedoria são mais propensos ao meu favor.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Benção da Aurora: Garante vantagem em testes de Percepção e Iniciativa quando sob a luz solar.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Shait",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-shait-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "fb914667212f85e7",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Shait",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6d5a6c150dc0b896",
+  "sort": 3400000,
+  "_key": "!items!6d5a6c150dc0b896"
+}

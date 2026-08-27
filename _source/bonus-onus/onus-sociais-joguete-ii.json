@@ -1,0 +1,62 @@
+{
+  "name": "Joguete II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-joguete-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você já fez um trabalho sujo para alguém da alta hierarquia da cidade no passado. No entanto, em vez de lhe favorecer, suas obras fizeram um estorvo ou alguém que sabe demais. Para o momento, a preocupação de seu ex-empregador é mantê-lo quieto. Mais tarde, é de se livrar de você.</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-joguete-ii"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Joguete",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3ddce944bcabd81d",
+  "sort": 4500000,
+  "_key": "!items!3ddce944bcabd81d"
+}

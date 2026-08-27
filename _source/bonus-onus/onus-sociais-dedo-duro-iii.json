@@ -1,0 +1,62 @@
+{
+  "name": "Dedo Duro III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-dedo-duro-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você é conhecido como um espião, um informante plantado firmemente no bolso dos nobres poderosos. Consequentemente, aqueles que temem serem denunciados por você o desprezam, como resultado, eles alimentam a desinformação o quanto podem, em uma tentativa de desacreditá-lo. Dada a oportunidade, eles podem fazer mal a você. Independentemente disso, a sua reputação como uma raposa velha o precede, pondo-o em +1 na dificuldade de todos os testes Sociais contra aqueles que não concordam com sua política.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-dedo-duro-iii"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Dedo Duro",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8a4b430c05dcad44",
+  "sort": 3700000,
+  "_key": "!items!8a4b430c05dcad44"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Presumidamente Morto II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-presumidamente-morto-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Comunidades são pequenas, e mortes e desaparecimentos são conhecidos por todos. Originalmente, você vivia na área em que a crônica é ambientada, e os habitantes locais consideram-no morto.</p><p>Talvez eles tenham visto você morrer, ou você foi descoberto sob alguma magia e julgado morto (talvez até mesmo enterrado).</p><p>No momento, isto não lhe traz nenhum problema - mas se você usar seu nome verdadeiro, ou for visto por pessoas que conheciam você, pode esperar encrenca. Exorcistas, cavaleiros devotos e outras pessoas tentarão destruí-lo; demônios, magos e outros podem vir para oferecer-lhe &quot;auxílio.&quot;</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-presumidamente-morto-ii"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Presumidamente Morto",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1c4584decbe38bc1",
+  "sort": 4700000,
+  "_key": "!items!1c4584decbe38bc1"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Criança",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/crianca.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você é jovem, seja de idade ou de espírito, e os outros sentem-se compelidos a cuidar de você. Isso pode ser tanto ruim quanto bom; a maioria das pessoas adora o entusiasmo da juventude, mas isso frequentemente o deixa aberto à exploração ou ao sofrimento. Você é meigo e brincalhão, mas costuma se meter em confusões. A juventude, alguns dizem, carece de sabedoria, assim como você.</p><p>Raramente as crianças gozam da condescendência a que nós, pessoas modernas,estamos a costumados - o carinho é um luxo do qual poucos podem desfrutar. Uma criança teimosa será censurada, e um adulto patético será humilhado. Um jovem ou um tolo terão temporariamente mais folga do que um adulto teria, mas se você não puder eventualmente crescer e ter responsabilidades, enfrentará uma vida difícil.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que alguém cuidar de você, ou quando obtiver um grande sucesso apesar dos seus modos infantis.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "crianca"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Criança",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "78f4fa4c06c42667",
+  "sort": 900000,
+  "_key": "!items!78f4fa4c06c42667"
+}

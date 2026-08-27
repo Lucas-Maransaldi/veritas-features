@@ -1,0 +1,62 @@
+{
+  "name": "Um Braço Só III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-fisicos-um-braco-so-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você só tem um braço - escolha qual, ou determine aleatoriamente durante a criação do personagem. Isto pode ser uma cicatriz de guerra, um defeito congênito ou outra forma de ferimento (Não pode ser regenerado). Assume-se que você se acostumou a usar a mão que lhe resta, de modo que não sofre nenhuma penalidade por não ter uma das mãos. Contudo, você sofre de uma penalidade de 3 em qualquer jogada na qual normalmente seriam necessárias as duas mãos para executar uma tarefa. Um personagem não pode combinar este Defeito com a Qualidade Ambidestro (obviamente, há pouca necessidade para isso, em adendo conjuradores terão 50% de chance de falha quando conjurar uma magia que tenha componentes gestuais).</p><p>DUPLO FÍSICO</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Físicos — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-fisicos-um-braco-so-iii"
+  },
+  "effects": [],
+  "folder": "43fb7112af9fab91",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Físicos",
+      "baseName": "Um Braço Só",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "15f1a0671447db9d",
+  "sort": 11400000,
+  "_key": "!items!15f1a0671447db9d"
+}

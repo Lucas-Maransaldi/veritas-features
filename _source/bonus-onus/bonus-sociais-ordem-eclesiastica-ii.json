@@ -1,0 +1,62 @@
+{
+  "name": "Ordem Eclesiástica II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-ordem-eclesiastica-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você fazia parte da Igreja, de modo a possuir algumas vantagens da ordem eclesiástica. Você pode influenciar, até certo ponto, políticos locais e os habitantes locais respeitam você como representante de alguma deidade. Um ponto neste Mérito significa que você era um subdiácono ou diácono; 2 um monge, freira ou orador sacro. Três pontos representam um frade local ou monge superior. Níveis mais elevados (abade, bispo e assim por diante) só devem ser concedidos com a permissão do Narrador (e um custo ainda mais elevado) - estes níveis trazem muita influência, e um grau sério de responsabilidade.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-ordem-eclesiastica-ii"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Ordem Eclesiástica",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "176fc44022682ced",
+  "sort": 2300000,
+  "_key": "!items!176fc44022682ced"
+}

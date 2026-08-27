@@ -1,0 +1,59 @@
+{
+  "name": "Diretor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/diretor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Para o Diretor, nada é pior do que o caos e a desordem. O Diretor pretende ser o responsável, adotando &quot;minha maneira ou a estrada&quot; a atitude em matéria de tomada de decisão. O diretor está mais preocupado em trazer ordem a partir do conflito, no entanto, e não precisa ser verdadeiramente &quot;no controle&quot; de um grupo para guiar.</p><p>Treinadores, professores e muitas figuras políticas exemplificam o Arquétipo Diretor. Membros Diretores podem ser defensores simples de códigos estabelecidos, ou podem ser um instrumento para derrubar ordens corruptas existentes para abrir caminho para novas lideranças ou movimentos de facções.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração quando você influenciar ou ajudar um grupo ou indivíduo influente na conclusão de uma tarefa difícil.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "diretor"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Diretor",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1d0164b66587e752",
+  "sort": 3000000,
+  "_key": "!items!1d0164b66587e752"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Furlatar — Devoto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-furlatar-devoto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Brigão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate quem estiver no seu caminho. Aprisione e entregue almas em meu nome. Busque sempre a contenda. Resolva suas questões com força e brutalidade. Nunca fuja de uma luta enquanto ainda estiver consciente. Não use magia nem armas à distância, se garanta na porrada. Banhe-se no sangue dos seus oponentes. Reze apenas depois de derrotar algum inimigo.”</p><div class=\"vf-divine-feature\"><h3>Devoto</h3><p>Frenesi de Ataques – Quando você usa a ação Atacar, pode gastar favor para dar um golpe adicional na mesma ação. Custa 20 de favor por golpe adicional.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Furlatar",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-furlatar-devoto"
+  },
+  "effects": [],
+  "folder": "1fdb903b6cdb42aa",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Furlatar",
+      "tier": "Devoto"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a195a54d244a258a",
+  "sort": 9600000,
+  "_key": "!items!a195a54d244a258a"
+}

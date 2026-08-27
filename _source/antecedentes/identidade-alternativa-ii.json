@@ -1,0 +1,59 @@
+{
+  "name": "Identidade Alternativa II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/identidade-alternativa-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Você mantém uma identidade alternativa, completa com documentos, certidões de nascimento, ou qualquer outra documentação que você desejar.</p><p>Apenas alguns poucos podem saber o seu verdadeiro nome ou identidade. Sua persona alternativa pode ser altamente envolvida com o crime organizado, um membro de Seita infiltrado, um vigarista que usa identidades alternativas para seu jogo, ou você pode simplesmente reunir informações sobre o inimigo.</p><p>De fato, alguns informantes podem conhecê-lo como um indivíduo, enquanto outros acreditam que você seja alguém completamente diferente.</p><p class=\"vf-intensity\"><strong>Intensidade II.</strong> Você está bem fundamentado na sua identidade alternativa. Você está convincente o suficiente para desempenhar o papel de um curandeiro, Desembargador, balconista de taverna, contrabandista, ou um espião capaz.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade II",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "identidade-alternativa-ii"
+  },
+  "effects": [],
+  "folder": "1e0c736840636854",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Identidade Alternativa",
+      "intensity": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e1f5d2f4d4ba60c8",
+  "sort": 1200000,
+  "_key": "!items!e1f5d2f4d4ba60c8"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Fawe",
+  "type": "Item",
+  "folder": "f969dcd5e2289acd",
+  "sorting": "m",
+  "sort": 2500000,
+  "color": "#35634f",
+  "description": "Fawe, divindade do panteão Elokai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Fawe"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "d7537365dfbf2bd9",
+  "_key": "!folders!d7537365dfbf2bd9"
+}

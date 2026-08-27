@@ -1,0 +1,60 @@
+{
+  "name": "Amanzi — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-amanzi-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Sereianos, Laicos</strong></p><p class=\"vf-dogmas\">Dogmas: “Ore apenas em locais com água, lagos, rios fontes. Aqueles habilidosos em magias do espectro azul são os que mais merecem meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Resistir a Doenças e Venenos: Ganha vantagem em teste contra venenos e doenças.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Amanzi",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-amanzi-seguidor"
+  },
+  "effects": [],
+  "folder": "563df1a7d128ca19",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Amanzi",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2ad5bed6eb474b5b",
+  "sort": 1100000,
+  "_key": "!items!2ad5bed6eb474b5b"
+}

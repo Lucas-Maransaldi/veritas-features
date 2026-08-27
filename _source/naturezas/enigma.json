@@ -1,0 +1,59 @@
+{
+  "name": "Enigma",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/enigma.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Suas ações são bizarras, intrigantes e inexplicáveis para todos, exceto você mesmo. Sua estranheza pode ser um dom divino, ou a maneira mais eficaz para você realizar seu trabalho. Para o resto do mundo, no entanto, suas ações erráticas sugerem que você é excêntrico, se não completamente louco.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que alguém está completamente perplexo ou confuso por uma de suas ações que mais tarde acaba por ser um esforço frutífero.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "enigma"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Enigma",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "13023d02417aaeda",
+  "sort": 3100000,
+  "_key": "!items!13023d02417aaeda"
+}

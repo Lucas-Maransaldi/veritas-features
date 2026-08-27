@@ -1,0 +1,26 @@
+{
+  "name": "Tandereth",
+  "type": "Item",
+  "folder": "e29c4f572b77ef41",
+  "sorting": "m",
+  "sort": 3900000,
+  "color": "#642f3e",
+  "description": "Tandereth, divindade do panteão Malakai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Tandereth"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "ac74cbe18db68662",
+  "_key": "!folders!ac74cbe18db68662"
+}

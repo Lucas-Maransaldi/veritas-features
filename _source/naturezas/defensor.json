@@ -1,0 +1,59 @@
+{
+  "name": "Defensor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/defensor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Nem todo mundo pode ser um guerreiro. No entanto, você pode; e qualquer que seja o seu campo de batalhas, guerras, lei, medicina, religião ou qualquer outra coisa - você concentra seus esforços para defender aqueles que merecem uma chance para lutar. Talvez você seja (ou tenha sido) o guardião de uma estrada, o vigia de uma cidade ou um curandeiro. Talvez você tenha obtido rótulo que detém (ou deteve) ao proteger seus vassalos, por não favorecer um lorde; ou ofereceu seu braço direito à vontade duma deidade. Seja qual for a sua história, seu propósito na vida é defender alguém. Alguns protegem os fracos, outros protegem o trono.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que defender com sucesso seu protetorado ou patrono contra uma ameaça hostil.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "defensor"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Defensor",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c4a6b5745cc72cba",
+  "sort": 1000000,
+  "_key": "!items!c4a6b5745cc72cba"
+}

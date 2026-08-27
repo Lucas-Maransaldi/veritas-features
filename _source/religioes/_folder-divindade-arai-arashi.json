@@ -1,0 +1,26 @@
+{
+  "name": "Arashi",
+  "type": "Item",
+  "folder": "4e1acb7b51d9bc55",
+  "sorting": "m",
+  "sort": 600000,
+  "color": "#735d2f",
+  "description": "Arashi, divindade do panteão Arai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Arashi"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "4775fcb4e3b0fc8d",
+  "_key": "!folders!4775fcb4e3b0fc8d"
+}

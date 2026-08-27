@@ -1,0 +1,62 @@
+{
+  "name": "Iniciado Elemental II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-essenciais-iniciado-elemental-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você já nasceu com o poder do seu elemento e já possui o poder inato da magia Poder Elemental do seu elemento.</p><p>(TA - Começa já sabendo a magia de Poder Elemental referente a sua Classe e ela é 150% Eficiente)</p><p><strong>Adaptação.</strong> Padrão</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Essenciais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-essenciais-iniciado-elemental-ii"
+  },
+  "effects": [],
+  "folder": "5f4195362640fa73",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Essenciais",
+      "baseName": "Iniciado Elemental",
+      "cost": 2,
+      "adaptation": "TA - Padrão"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8f1872360e94a125",
+  "sort": 15200000,
+  "_key": "!items!8f1872360e94a125"
+}

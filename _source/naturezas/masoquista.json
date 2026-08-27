@@ -1,0 +1,59 @@
+{
+  "name": "Masoquista",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/masoquista.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Masoquista existe para testar os seus limites, para ver quanta dor ele pode tolerar antes que ele caia. Ele obtém satisfação na humilhação, sofrimento, rejeição, e até dor física.</p><p>O Masoquista define quem ele é por sua capacidade de sentir desconforto — ele levanta a cada dia apenas para cumprimentar uma nova dor. Certos atletas extremistas, os tribalistas urbanos, bem como a depressão clinica exemplificam o Arquétipo Masoquista.</p><p>Personagens Masoquistas podem ser abertamente auto-mortificantes horrores que jogam seu corpo em caprichos autodestrutivos, ou podem ser feitores ambiciosos, como acontece com um líder de círculo que se recusa a aceitar o fracasso e empurra os seus próprios limites em seus</p><p>esquemas exigentes.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração quando o seu próprio sofrimento leva a algum ganho tangível para você, e dois pontos de Inspiração sempre que você sentir dor de uma forma verdadeiramente original.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "masoquista"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Masoquista",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "14743d8279f0cd8a",
+  "sort": 3500000,
+  "_key": "!items!14743d8279f0cd8a"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Competidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/competidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Competidor tem grande entusiasmo na busca da vitória. Para um Competidor, cada tarefa é um desafio novo para conhecer e um novo concurso para ganhar. Na verdade, o Competidor vê todas as interações como uma espécie de oportunidade para ser o melhor — o melhor</p><p>líder, o mais produtivo, o mais valioso, ou o que quiser.</p><p>Atletas profissionais e pesquisadores apaixonados são alguns exemplos do Arquétipo Competidor. O personagem Concorrente tem qualquer número de recursos e realizações sobre o qual se afirma, fe conforto aos títulos e prestígio na sociedade.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você obtiver sucesso em um teste ou desafio. Note que um teste ou desafio é mais do que apenas um teste de dados, é uma situação inteiramente dramática. Especialmente vitórias difíceis poderão, a critério do Narrador, permitir que você recupere múltiplos pontos de Inspiração</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "competidor"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Competidor",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3fefdf79ef66a9fd",
+  "sort": 2300000,
+  "_key": "!items!3fefdf79ef66a9fd"
+}

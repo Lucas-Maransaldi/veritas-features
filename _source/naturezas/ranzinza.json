@@ -1,0 +1,59 @@
+{
+  "name": "Ranzinza",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/ranzinza.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Ranzinza é amargo e cínico, encontra falhas em tudo e vende pouco humor na vida. Ele muitas vezes é fatalista ou pessimista, e tem muito pouca estima pelos outros. Para o Ranzinza, o copo nunca está mais da metade embora possa maldizer quase vazio quando outras pessoas estão envolvidas.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que alguém faz algo específico e negativo, assim como você disse que faria. Você deve prever e quantificar esta falha em voz alta, como por aviso, &quot;O Príncipe vai nos ferrar desta vez&quot;, ou &quot;Basta ver, que o corsário vai fazer algo realmente irresponsável.&quot; Você pode simplesmente sussurrar a sua triste profecia para o Narrador, se quiser, em vez de anunciá-la para toda a trupe.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "ranzinza"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Ranzinza",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bcde6f6353637375",
+  "sort": 2700000,
+  "_key": "!items!bcde6f6353637375"
+}

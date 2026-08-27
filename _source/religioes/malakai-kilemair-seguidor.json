@@ -1,0 +1,60 @@
+{
+  "name": "Kilemair — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-kilemair-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: –</strong></p><p class=\"vf-dogmas\">Dogmas: “Se brilha, vale algo, pegue. Nunca esteja com sua algibeira vazia. Seja aquele com maior poder aquisitivo no seu meio. Nunca dispense uma oportunidade de obter mais riqueza. Não empreste dinheiro de maneira nenhuma, porém sempre que puder aceite emprestado.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Cofre Secreto – Com uma ação, consegue abrir uma pequena rachadura no ar que dá lugar a um pequeno plano para guardar suas coisas. O tamanho desse plano é de 5x5 espaços, que se empilham em até 100 unidades.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Kilemair",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-kilemair-seguidor"
+  },
+  "effects": [],
+  "folder": "6caafc8faf77130d",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Kilemair",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "822466b0f31fe4cd",
+  "sort": 11000000,
+  "_key": "!items!822466b0f31fe4cd"
+}

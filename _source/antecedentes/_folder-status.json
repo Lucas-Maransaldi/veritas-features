@@ -1,0 +1,24 @@
+{
+  "name": "Status",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 900000,
+  "color": "#514b69",
+  "description": "Intensidades do antecedente Status.",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "819e4481f11c69c6",
+  "_key": "!folders!819e4481f11c69c6"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Essenciais",
+  "type": "Item",
+  "folder": "d4eeb35c8a94eb28",
+  "sorting": "a",
+  "sort": 900000,
+  "color": "#3e7168",
+  "description": "Bônus essenciais do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Essenciais"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "5f4195362640fa73",
+  "_key": "!folders!5f4195362640fa73"
+}

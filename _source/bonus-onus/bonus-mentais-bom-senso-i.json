@@ -1,0 +1,62 @@
+{
+  "name": "Bom Senso I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-mentais-bom-senso-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui uma qualidade significativa de sabedoria prática e cotidiana. Sempre que estiver prestes a fazer alguma coisa que ofenda o bom senso, o Narrador deverá alertá-lo de como a sua ação potencial pode violar a praticidade. Esta é uma Qualidade ideal para um jogador iniciante; ela lhe permite receber conselhos do Narrador a respeito do que pode e não pode fazer, e (ainda mais importante) o que deve e o que não deve ser feito.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Mentais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-mentais-bom-senso-i"
+  },
+  "effects": [],
+  "folder": "29c17a20420a64bc",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais",
+      "baseName": "Bom Senso",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "aeb7c78145c8956d",
+  "sort": 5500000,
+  "_key": "!items!aeb7c78145c8956d"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Mentais",
+  "type": "Item",
+  "folder": "417eb08ea75d0bcb",
+  "sorting": "a",
+  "sort": 400000,
+  "color": "#3d6380",
+  "description": "Ônus mentais do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Mentais"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "a49a73b55a0c89b7",
+  "_key": "!folders!a49a73b55a0c89b7"
+}

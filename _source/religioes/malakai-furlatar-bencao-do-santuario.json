@@ -1,0 +1,60 @@
+{
+  "name": "Furlatar — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-furlatar-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Brigão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate quem estiver no seu caminho. Aprisione e entregue almas em meu nome. Busque sempre a contenda. Resolva suas questões com força e brutalidade. Nunca fuja de uma luta enquanto ainda estiver consciente. Não use magia nem armas à distância, se garanta na porrada. Banhe-se no sangue dos seus oponentes. Reze apenas depois de derrotar algum inimigo.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Acerte Para Doer – Sempre que usar seus ataques armados, recebe bônus de +1 nas jogadas de acerto e de dano.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Furlatar",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-furlatar-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "1fdb903b6cdb42aa",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Furlatar",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ffe3ec9002554863",
+  "sort": 9400000,
+  "_key": "!items!ffe3ec9002554863"
+}

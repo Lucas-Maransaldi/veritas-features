@@ -1,0 +1,46 @@
+:root {
+  --vf-color-primary: #7b3fa1;
+  --vf-color-accent: #d4a72c;
+  --vf-color-danger: #a62c2c;
+}
+
+.veritas-features {
+  color: var(--color-text-primary);
+}
+
+.vf-natureza .vf-inspiration {
+  margin-block: 0.75rem 0;
+  padding: 0.65rem 0.8rem;
+  border-inline-start: 3px solid var(--vf-color-accent);
+  background: color-mix(in srgb, var(--vf-color-accent) 12%, transparent);
+}
+
+.vf-antecedente .vf-intensity {
+  margin-block: 0.75rem 0;
+  padding: 0.65rem 0.8rem;
+  border-inline-start: 3px solid var(--vf-color-primary);
+  background: color-mix(in srgb, var(--vf-color-primary) 12%, transparent);
+}
+
+.vf-bonus-onus .vf-cost {
+  margin-block: 0.75rem 0;
+  padding: 0.65rem 0.8rem;
+  border-inline-start: 3px solid var(--vf-color-accent);
+  background: color-mix(in srgb, var(--vf-color-accent) 12%, transparent);
+}
+
+.vf-bonus-onus.vf-onus .vf-cost {
+  border-inline-start-color: var(--vf-color-danger);
+  background: color-mix(in srgb, var(--vf-color-danger) 12%, transparent);
+}
+
+.vf-religiao .vf-divine-feature {
+  margin-block: 0.75rem 0;
+  padding: 0.65rem 0.8rem;
+  border-inline-start: 3px solid var(--vf-color-accent);
+  background: color-mix(in srgb, var(--vf-color-accent) 12%, transparent);
+}
+
+.vf-religiao .vf-dogmas {
+  font-style: italic;
+}

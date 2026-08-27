@@ -1,0 +1,62 @@
+{
+  "name": "Frieza Lógica I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-mentais-frieza-logica-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Embora algumas pessoas se refiram a você como uma &quot;pedra de Gelo&quot;, você tem uma aptidão para separar as informações reais das pinceladas emocionais ou histéricas que as acompanham. Sendo ou não emotivo, o fato é que você consegue enxergar claramente quando as outras pessoas estão turvando os fatos com seus próprios sentimentos (a dificuldade de todos os testes para sentir dissimulação e similares diminuem em 1).</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Mentais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-mentais-frieza-logica-i"
+  },
+  "effects": [],
+  "folder": "29c17a20420a64bc",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais",
+      "baseName": "Frieza Lógica",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ceb73b32a43d7336",
+  "sort": 5800000,
+  "_key": "!items!ceb73b32a43d7336"
+}

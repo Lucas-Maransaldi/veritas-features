@@ -1,0 +1,62 @@
+{
+  "name": "Viciado II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-mentais-viciado-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você tem uma dependência irreparável em algum tipo de vício, apostas, bebidas, intorpecentes... Seja ela qual for e dependendo do grau você</p><p>deve procurar saciar a sua vontade a qualquer custo uma vêz que a desejar.</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Mentais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-mentais-viciado-ii"
+  },
+  "effects": [],
+  "folder": "a49a73b55a0c89b7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Mentais",
+      "baseName": "Viciado",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "203f0963a417cbd5",
+  "sort": 7200000,
+  "_key": "!items!203f0963a417cbd5"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Influência",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 600000,
+  "color": "#7a3945",
+  "description": "Intensidades do antecedente Influência.",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "f331ac90be0db197",
+  "_key": "!folders!f331ac90be0db197"
+}

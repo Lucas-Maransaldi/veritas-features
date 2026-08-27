@@ -1,0 +1,60 @@
+{
+  "name": "Ero’Tuz — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-ero-tuz-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Ígneos</strong></p><p class=\"vf-dogmas\">Dogmas: “Ore apenas em locais com luz de chamas ou magma.</p><p class=\"vf-dogmas\">Mate as pessoas que estão no seu caminho. Aqueles habilidosos em magias do espectro vermelho são os que mais merecem meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Caminho Ardente: Inimigos próximos queimam causando 2 de dano a cada 10% de favor e explodem ao morrer causando o mesmo de dano (com base no favor Ero'Tuz). Ore para recarregar.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Ero’Tuz",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-ero-tuz-seguidor"
+  },
+  "effects": [],
+  "folder": "9f060764f22df240",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Ero’Tuz",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3df396a672f119fa",
+  "sort": 1400000,
+  "_key": "!items!3df396a672f119fa"
+}

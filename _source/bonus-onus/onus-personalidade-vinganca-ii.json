@@ -1,0 +1,62 @@
+{
+  "name": "Vingança II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-vinganca-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você tem contas a acertar - um amigo foi corrompido, um de seus pais foi morto, o que quer que seja. Você está obcecado em lançar sua vingança sobre os culpados. A vingança é a sua primeira prioridade em todas as situações. A necessidade de vingança pode ser aplacada mediante o dispêndio de pontos de Inspiração, mas mesmo assim apenas temporariamente. Algum dia você terá a sua vingança, mas o Narrador não permitirá que você a conquiste facilmente.</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-vinganca-ii"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Vingança",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "fee6b312d5d1aa63",
+  "sort": 13700000,
+  "_key": "!items!fee6b312d5d1aa63"
+}

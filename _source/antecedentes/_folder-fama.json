@@ -1,0 +1,24 @@
+{
+  "name": "Fama",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 500000,
+  "color": "#8a5b24",
+  "description": "Intensidades do antecedente Fama.",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "1925c7c52541f5be",
+  "_key": "!folders!1925c7c52541f5be"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Guru",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/guru.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Sua iluminação atrai outros para você. Você pode ser um mentor de uma classe particular, um sacerdote de templos, ou simplesmente um idealista. Seja qual for o caso, sua presença motiva e move os outros a se engajar em atividades espirituais ou ideológicas.</p><p>Seus colegas o vêem como calma, centrada, mesmo quando você está pregando a violência como um meio para um fim.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que alguém procura sua ajuda em questões espirituais e sua orientação move o indivíduo a uma ação iluminada que ele normalmente não teria tomado. Além disso, recuperar Inspiração sempre que você alcançar uma epifania que diz respeito à sua filosofia pessoal.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "guru"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Guru",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "248ce41b74604263",
+  "sort": 3300000,
+  "_key": "!items!248ce41b74604263"
+}

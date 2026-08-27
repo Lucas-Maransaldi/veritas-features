@@ -1,0 +1,59 @@
+{
+  "name": "Aliados V",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/aliados-v.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Os seus aliados são indivíduos que o ajudam e apoiam - eles podem ser familiares, amigos ou até mesmo uma organização com a qual você possui boas relações. Mas os aliados possuem suas próprias vidas, de modo que são independentes de você, mas costumam ter influência na comunidade e acesso a contatos e recursos.</p><p>Um aliado é em última instância uma pessoa com quem você possui boas relações, e que o protege e apoia por amor ou interesse comum. Certifique-se de racionalizar como você mantém contato com seus aliados.</p><p>Para cada ponto de Aliado que você possuir, considere que tem um aliado. Este individuo é uma pessoa influente na cidade onde vive.</p><p>Um aliado poderia ser um Mestre, um conselheiro da cidade ou mesmo o próprio Rei.</p><p>Os aliados costumam ser muito confiáveis e leais. Porém, é preciso tempo e energia para manter a aliança, pois os aliados também requerem a ajuda dos personagens em momentos de necessidade.</p><p>Eles podem conhecer alguns de seus poderes e, portanto, procurá-lo para pedir favores. Esta pode ser uma forma de iniciar uma história.</p><p class=\"vf-intensity\"><strong>Intensidade V.</strong> Cinco Aliados, um deles extremamente influente</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade V",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "aliados-v"
+  },
+  "effects": [],
+  "folder": "79f0e1c0b0951a0e",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Aliados",
+      "intensity": 5
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4d48c797fe6a577a",
+  "sort": 500000,
+  "_key": "!items!4d48c797fe6a577a"
+}

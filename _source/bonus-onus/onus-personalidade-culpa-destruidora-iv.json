@@ -1,0 +1,62 @@
+{
+  "name": "Culpa Destruidora IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-culpa-destruidora-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você simplesmente não pode vir a enfrentar o fato de que você fez algo horrendo em seu passado. Você sofre uma culpa horrível a cada vez que faz algo relacionado ou que te lembre o ato, você fica em estado deplorável tendo desvantagem e penalidade 2 em tudo que estiver tentando fazer até se acalmar.</p><p class=\"vf-cost\"><strong>Ônus — custo IV.</strong> 4 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 4 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-culpa-destruidora-iv"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Culpa Destruidora",
+      "cost": 4,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1398303453d4bc7a",
+  "sort": 12500000,
+  "_key": "!items!1398303453d4bc7a"
+}

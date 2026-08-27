@@ -1,0 +1,62 @@
+{
+  "name": "Artíficer III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-fisicos-artificer-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você tem facilidade em criar itens e manusear as ferramentas necessárias para tais feitos. Receba proficiência imediata com um número de ferramentas igual ao ponto deste Bônus. Alêm disso sua maestria o permite perceber qual o melhor item a ser comprado o garantindo 20% de desconto em compras de itens comuns. Se esse Bônus tiver nível V o personagem é capaz de criar qualquer item não mágico durante um descanso longo com coisas banais que possa encontrar. Esse item dura por um dia ou se o portador receber um ataque crítico.</p><p class=\"vf-cost\"><strong>Bônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Físicos — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-fisicos-artificer-iii"
+  },
+  "effects": [],
+  "folder": "6c17303d6c8bebd2",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Físicos",
+      "baseName": "Artíficer",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d2f2842671735891",
+  "sort": 9400000,
+  "_key": "!items!d2f2842671735891"
+}

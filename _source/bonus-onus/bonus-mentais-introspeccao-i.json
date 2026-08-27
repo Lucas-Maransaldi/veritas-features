@@ -1,0 +1,62 @@
+{
+  "name": "Introspecção I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-mentais-introspeccao-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você tem aguçada percepção das segundas intenções de todas as suas ações. Através deste exercício noturno, você também tem uma visão incrível para os motivos subjacentes das ações dos outros. Adicione 2 nos testes de Percepção quando você precisar tomar uma ação contra alguém com sua mesma Natureza ou Comportamento.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Mentais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-mentais-introspeccao-i"
+  },
+  "effects": [],
+  "folder": "29c17a20420a64bc",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais",
+      "baseName": "Introspecção",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c18742d3ee6b418b",
+  "sort": 5900000,
+  "_key": "!items!c18742d3ee6b418b"
+}

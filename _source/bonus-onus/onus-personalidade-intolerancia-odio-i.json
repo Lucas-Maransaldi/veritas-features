@@ -1,0 +1,62 @@
+{
+  "name": "Intolerância/Ódio I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-intolerancia-odio-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você possui uma aversão incontrolável a uma determinada coisa. Você pode odiar uma espécie de animal, classe de pessoas, situações ou praticamente qualquer outra coisa, e você persegue constantemente as oportunidades de ferir o objeto odiado ou de obter poder sobre ele. Se você é apenas intolerante (a versão de l ponto), as dificuldades de todos os seus testes que envolvam seu alvo são aumentadas em 2. Se na realidade você nutre um ódio (valendo 3 pontos), você precisa fazer um teste de controle sempre que se defrontar com o objeto do seu ódio. Repare que algumas coisas são triviais demais para se irritar com elas - intolerância à comida chinesa ou ódio a sapateiros sicilianos ruivos exercerá pouco efeito na sua crônica. O Narrador é o árbitro final quanto ao que você pode escolher para não gostar ou odiar.</p><p class=\"vf-cost\"><strong>Ônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-intolerancia-odio-i"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Intolerância/Ódio",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3f20811ec1bbf226",
+  "sort": 13100000,
+  "_key": "!items!3f20811ec1bbf226"
+}

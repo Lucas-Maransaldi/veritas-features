@@ -1,0 +1,60 @@
+{
+  "name": "Mordred — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-mordred-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Nefastos</strong></p><p class=\"vf-dogmas\">Dógmas: “Não negue a morte a ninguém. Viva os prazeres terrenos como se fosse seu último dia vivo. Procure se tornar um morto-vivo. Não saqueie tumbas ou lugares de descanso dos mortos. Nefastos e aqueles habilidosos no espectro Violeta são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Violeta Maior: Seus feitiços Violeta são conjurados como 2 níveis superiores.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Mordred",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-mordred-seguidor"
+  },
+  "effects": [],
+  "folder": "13b3d7f2ae541a8e",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Mordred",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e317ceb098ba5ea4",
+  "sort": 4100000,
+  "_key": "!items!e317ceb098ba5ea4"
+}

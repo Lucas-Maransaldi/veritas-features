@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Criança">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#55322d" stroke="#d8896f" stroke-width="3"/>
+  <path d="M13 39c9-2 12-14 19-24 7 10 10 22 19 24-9 0-14 5-19 11-5-6-10-11-19-11z" fill="none" stroke="#d8896f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".38"/>
+  <circle cx="32" cy="32" r="15" fill="#55322d" stroke="#d8896f" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#d8896f">C</text>
+</svg>

@@ -1,0 +1,8 @@
+dist/
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
+packs/**/LOCK
+packs/**/LOG
+packs/**/LOG.old

@@ -1,0 +1,62 @@
+{
+  "name": "Velado X",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-essenciais-velado-x.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Ao contrário dos Onustos sua tangibilidade com a essência é inversa, você não possue e nem pode se ater a qualquer coisa mágica. Magias e efeitos mágicos não tem efeitos em você, porem você mesmo não pode utilizar quaisquer magias ou itens mágicos.</p><p>(TA - Consegue desativar itens mágicos a uma distância de 9m por 1d4 rodadas)</p><p><strong>Adaptação.</strong> Dissipar Arcano</p><p class=\"vf-cost\"><strong>Bônus — custo X.</strong> 10 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Essenciais — 10 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-essenciais-velado-x"
+  },
+  "effects": [],
+  "folder": "5f4195362640fa73",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Essenciais",
+      "baseName": "Velado",
+      "cost": 10,
+      "adaptation": "TA - Dissipar Arcano"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "60288af5a907c588",
+  "sort": 14700000,
+  "_key": "!items!60288af5a907c588"
+}

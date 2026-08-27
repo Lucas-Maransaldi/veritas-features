@@ -1,0 +1,60 @@
+{
+  "name": "Vinemar — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-vinemar-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Laicos</strong></p><p class=\"vf-dogmas\">Dogmas: “Adquira conhecimentos novos. Recupere textos antigos. Crie ou modifique livros em meu nome. Ensine conhecimento a outros. Tenha aprendizes. Leia livros que ensinam novas habilidades. Torne-se meu Campeão no Observatório.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Olho do Tesouro: Suas porcentagens em rolagens de espólios aumentam em 10%.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Vinemar",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-vinemar-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "ee383819add299e1",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Vinemar",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a03fdf110375e5c4",
+  "sort": 5500000,
+  "_key": "!items!a03fdf110375e5c4"
+}

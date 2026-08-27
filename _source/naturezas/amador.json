@@ -1,0 +1,59 @@
+{
+  "name": "Amador",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/amador.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Amador está interessado em tudo, mas não se concentra em nada. Ele pula de ideia para ideia, paixão para paixão, e projeto para projeto sem realmente terminar nada. Outros podem arrebatar o entusiasmo Amador, e ser deixado encalhado, quando ele se mover para outra coisa,</p><p>sem aviso prévio.</p><p>A maioria dos Amadores têm altos índices de Inteligência, Carisma e Manipulação, mas não muito em nos atributos físicos. Naturais são muitas vezes Amadores, principalmente os que sofrem com a escarnecedora alcunha de &quot;impostores&quot;.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você encontrar um novo entusiasmo e deixar completamente o antigo.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "amador"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Amador",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e0f2c18ef0ed5370",
+  "sort": 2800000,
+  "_key": "!items!e0f2c18ef0ed5370"
+}

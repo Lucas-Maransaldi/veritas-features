@@ -1,0 +1,62 @@
+{
+  "name": "Temerário III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-fisicos-temerario-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você é bom em assumir riscos e ainda melhor em sobreviver a eles. Sempre que estiverem tentando alguma coisa particularmente arriscada (como saltar de uma montaria em movimento para outra), os personagens com este Bônus acrescentam 3 pontos adicionais à sua jogada e anula um resultado de falha crítica se houver. Em geral, essas ações devem corresponder a uma dificuldade de pelo menos 15 e ter um potencial de infligir no mínimo de 4d6 de dano em caso de fracasso.</p><p class=\"vf-cost\"><strong>Bônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Físicos — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-fisicos-temerario-iii"
+  },
+  "effects": [],
+  "folder": "6c17303d6c8bebd2",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Físicos",
+      "baseName": "Temerário",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "13050e10a220925f",
+  "sort": 9000000,
+  "_key": "!items!13050e10a220925f"
+}

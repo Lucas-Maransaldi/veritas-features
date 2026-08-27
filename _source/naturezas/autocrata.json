@@ -1,0 +1,59 @@
+{
+  "name": "Autocrata",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/autocrata.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Autocrata quer estar no comando. Ele busca proeminência para si próprio, não porque ele tem os melhores interesses de uma operação no coração, ou porque ele tem as melhores ideias (apesar de certamente pensar assim). Ele pode realmente acreditar que os outros são incompetentes, mas o que ele almeja é poder e controle.</p><p>Ditadores, líderes de gangues, os valentões, é sua laia da Natureza Autocrata. Um personagem Autocrata pode almejar um título, ou</p><p>pode querer ser reconhecido como o líder de um círculo.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração quando você conseguir o controle sobre um grupo ou organização, envolvendo outras pessoas.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "autocrata"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Autocrata",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "501fd811f0de9a29",
+  "sort": 200000,
+  "_key": "!items!501fd811f0de9a29"
+}

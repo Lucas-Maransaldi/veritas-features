@@ -1,0 +1,26 @@
+{
+  "name": "Arufonse",
+  "type": "Item",
+  "folder": "02af837a5745731c",
+  "sorting": "m",
+  "sort": 1800000,
+  "color": "#344e73",
+  "description": "Arufonse, divindade do panteão Xarai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Arufonse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "03c4df9a1362fc6e",
+  "_key": "!folders!03c4df9a1362fc6e"
+}

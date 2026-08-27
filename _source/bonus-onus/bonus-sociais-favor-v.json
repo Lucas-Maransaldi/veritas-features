@@ -1,0 +1,62 @@
+{
+  "name": "Favor V",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-favor-v.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Alguém lhe deve um favor. O nobre que está em dívida com você pode ser o simples comerciante mais insignificante da cidade ou pode ser o próprio Príncipe, mas tudo depende do custo do Bônus. Você só dispõe de um único favor (a menos que você compre este Bômus várias vezes), é de suma importância usá-lo corretamente.</p><p>Dependendo do Status e outros fatores, o nobre que lhe deve um favor pode muito bem se ressentir da sua dívida, e poderia se desviar do caminho para &quot;acertar as coisas&quot; mais cedo mesmo indo — tão longe a ponto de criar situações em que ele deva &quot;salvar&quot; você e, assim, igualar o placar.</p><p class=\"vf-cost\"><strong>Bônus — custo V.</strong> 5 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 5 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-favor-v"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Favor",
+      "cost": 5,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "dee267a4d19be2cd",
+  "sort": 1600000,
+  "_key": "!items!dee267a4d19be2cd"
+}

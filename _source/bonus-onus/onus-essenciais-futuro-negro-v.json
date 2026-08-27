@@ -1,0 +1,62 @@
+{
+  "name": "Futuro Negro V",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-essenciais-futuro-negro-v.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você foi amaldiçoado com uma extinção terrível ou, pior ainda, com o sofrimento de uma agonia eterna. No final, todos os seus esforços, suas lutas e seus sonhos terão sido em vão. A sua sina é certa e não há nada que você possa fazer para mudá-la. Ainda mais assustador é que você tem uma noção parcial disto, obtida na forma de visões ocasionas do seu fim - e elas são muito perturbadoras.</p><p>O mal que estas visões lhe provocam só pode ser superado pelo uso de sua Inspiração, mas ele se manifestará após cada visão. Em algum ponto da crônica, você acabará por se deparar com sua sina, mas quando e como isto ocorrerá é algo que cabe inteiramente ao Narrador.</p><p>Embora você não possa fazer nada quanto ao seu Futuro Negro, ainda pode tentar alcançar algum objetivo antes que ele se cumpra, ou pelo menos impedir que seus amigos também sejam destruídos. Este é um Ônus difícil de ser interpretado. Embora à primeira vista pareça que ele acabe com todo o livre arbítrio, temos constatado que, ironicamente, ele concede uma grande liberdade.</p><p class=\"vf-cost\"><strong>Ônus — custo V.</strong> 5 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Essenciais — 5 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-essenciais-futuro-negro-v"
+  },
+  "effects": [],
+  "folder": "f825bc1690934101",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Essenciais",
+      "baseName": "Futuro Negro",
+      "cost": 5,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "77d4c6e98c1ddbd3",
+  "sort": 16000000,
+  "_key": "!items!77d4c6e98c1ddbd3"
+}

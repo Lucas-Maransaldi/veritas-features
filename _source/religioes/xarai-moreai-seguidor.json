@@ -1,0 +1,60 @@
+{
+  "name": "Moreai — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-moreai-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Sereianos, Laicos</strong></p><p class=\"vf-dogmas\">Dogmas: “Tenha a maior educação e etiqueta. Reze somente em contato com água corrente rio, córrego, mar, cachoeira. Explore localizações submersas. Aqueles com Aparência 2+ são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Vida Submersa: Pode respirar de baixo d'água, ganha visão no escuro 9m e velocidade de nado de 6m. Caso já possua alguma dessas características elas são aumentadas no mesmo valor.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Moreai",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-moreai-seguidor"
+  },
+  "effects": [],
+  "folder": "34f12d0993a641e7",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Moreai",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "dcab2ede4fed1a4e",
+  "sort": 4700000,
+  "_key": "!items!dcab2ede4fed1a4e"
+}

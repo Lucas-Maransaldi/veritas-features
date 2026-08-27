@@ -1,0 +1,59 @@
+{
+  "name": "Fanático",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/fanatico.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você é consumido por uma causa; ela é a força primordial na sua vida, para o bem ou para o mal. Cada gota de sangue e paixão que você possui estão direcionadas para sua causa. Na realidade, você pode sentir-se extremamente culpado por gastar seu tempo em qualquer outra coisa. Nada pode ficar no seu caminho, isto é, nada que você não consiga superar. Você e aqueles ao seu redor podem sofrer, mas sua causa é tudo - e o fim justifica os meios.</p><p>A dedicação o diferencia do Celebrante; afinal, eles são leais apenas ao seu prazer. Você pode desprezar sua causa, ou temê-la, mas ainda assim fará tudo que estiver ao alcance. Quem disse que a vida era apenas diversão e jogos? Antes que a crônica comece, assegure-se de que descreveu a causa do seu personagem e definiu como ela pode afetar seu comportamento.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que realizar um ato que promova a sua causa, ou quando você se sacrificar de algum modo por sua causa</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "fanatico"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Fanático",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c442eb5463ca815b",
+  "sort": 1100000,
+  "_key": "!items!c442eb5463ca815b"
+}

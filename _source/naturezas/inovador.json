@@ -1,0 +1,59 @@
+{
+  "name": "Inovador",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/inovador.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Sempre há métodos melhores para se alcançar um objetivo; você encontrará esses métodos. Inventores, comerciantes, filósofos e estrategistas são exemplos da sua espécie. Você é o criador de novos caminhos; o visionário; o crítico que nunca está satisfeito, até mesmo com aquilo que parece ser a perfeição. Para você, a tradição é uma armadilha que prende a imaginação.</p><p>Sempre que fizer algo, esforce-se para melhorar aquilo que foi feiro anteriormente.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que sua busca por criar alguma maneira nova de fazer algo for bem sucedida. Avanços dramáticos dão mais confiança (e portanto mais Inspiração) do que melhorias simples.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "inovador"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Inovador",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a603388bab9dece9",
+  "sort": 1300000,
+  "_key": "!items!a603388bab9dece9"
+}

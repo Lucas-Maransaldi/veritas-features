@@ -1,0 +1,59 @@
+{
+  "name": "Sociopata",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/sociopata.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Todos os seres inferiores, tanto vivos e mortos-vivos deveriam ser exterminados, a fim de trazer uma existência harmoniosa. Você provavelmente não sente remorso ao matar. Pelo contrário, você está fazendo um ato glorioso para a sociedade. E se o questionarem você segue com o argumento de que esta apenas ajudando a natureza! e só os mais fortes sobreviverão!</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você é o maior contribuinte para uma contagem de corpos depois que tudo se acalmou. Essa contagem inclui os momentos em que você é o assassino só, e não precisa de resultado de um combate em massa-como matar todos os membros de uma plateia de teatro ou para baixo projeção patronos indefesas em um assalto a banco.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "sociopata"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Sociopata",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "eaad4231be013288",
+  "sort": 4200000,
+  "_key": "!items!eaad4231be013288"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Amona — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-amona-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: criaturas vivas</strong></p><p><strong>Divindade inicial para: Eternos</strong></p><p class=\"vf-dogmas\">Dogmas: “Matar os mortos-vivos. Nunca convoque mortos-vivos ou torne-se um deles. Aqueles habilidosos em magias de restauração e purificação são os que mais merecem meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Purificação: Ataques, feitiços, pergaminhos, e encantamentos são X% melhores contra mortos-vivos com base no favor de Amona.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Amona",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-amona-seguidor"
+  },
+  "effects": [],
+  "folder": "000b5f98e4270833",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Amona",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "fb6bf9c9bb9c5d5b",
+  "sort": 500000,
+  "_key": "!items!fb6bf9c9bb9c5d5b"
+}

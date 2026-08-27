@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Perseguido por Demônios I">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#542f3c" stroke="#df8c82" stroke-width="3"/>
+  <path d="M32 11l6 13 14 2-10 10 3 15-13-7-13 7 3-15-10-10 14-2z" fill="none" stroke="#df8c82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".38"/>
+  <circle cx="30" cy="31" r="14" fill="#542f3c" stroke="#df8c82" stroke-width="2"/>
+  <text x="30" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#df8c82">PP</text>
+  <rect x="43" y="7" width="14" height="14" rx="4" fill="#241d27" stroke="#df8c82"/>
+  <text x="50" y="18" text-anchor="middle" font-family="Georgia,serif" font-size="9" font-weight="700" fill="#df8c82">I</text>
+  <text x="12" y="56" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#df8c82">−</text>
+</svg>

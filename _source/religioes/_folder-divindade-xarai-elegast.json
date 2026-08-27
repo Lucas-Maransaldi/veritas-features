@@ -1,0 +1,26 @@
+{
+  "name": "Elegast",
+  "type": "Item",
+  "folder": "02af837a5745731c",
+  "sorting": "m",
+  "sort": 1500000,
+  "color": "#344e73",
+  "description": "Elegast, divindade do panteão Xarai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Elegast"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "6c1b734be1e6c163",
+  "_key": "!folders!6c1b734be1e6c163"
+}

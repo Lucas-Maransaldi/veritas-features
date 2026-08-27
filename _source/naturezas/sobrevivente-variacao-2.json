@@ -1,0 +1,59 @@
+{
+  "name": "Sobrevivente (Variação 2)",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/sobrevivente-variacao-2.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Não importa o que aconteça, não importa as probabilidades ou a oposição, o Sobrevivente sempre consegue sobreviver. Seja sozinho ou com um grupo, o Sobrevivente recusa absolutamente aceitar a derrota, muitas vezes faz a diferença entre o sucesso e o fracasso. Os Sobreviventes estão frustrados pela aceitação das pessoas sobre &quot;o que o destino nos reserva&quot; vontade para resistir menos que eles</p><p>podem alcançar.</p><p>Forasteiros, gente de rua, e idealistas podem muito ser do Arquétipo sobrevivente. Um Membro Sobrevivente pode ser um renegado em edital uma Monarquia, um antigo bispo forçado ao poder.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração sempre que sobreviver a uma situação ameaçadora através da tenacidade, ou quando o conselho faz com que outra pessoa venha a persistir apesar da oposição</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "sobrevivente-variacao-2"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Sobrevivente",
+      "variation": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "83ecdd77135331b9",
+  "sort": 4400000,
+  "_key": "!items!83ecdd77135331b9"
+}

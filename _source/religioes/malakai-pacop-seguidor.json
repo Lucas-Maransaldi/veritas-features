@@ -1,0 +1,60 @@
+{
+  "name": "Pacop — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-pacop-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Nefastos, &quot;Leproso&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Não ajude os necessitados. Se puder piorar a vida de alguém, PIORE. Envenene poços. Queime plantações. Espalhe doenças. Reze sempre após cometer um ato contra alguém em necessidade: enfermos, mendigos, deficientes, vulneráveis...”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Toque da Miséria – Seu toque, magias ou ataques aplicam efeitos de 'Envenenado' ou 'Doença'. Se a criatura já sofreria normalmente o mesmo efeito, aplica-se uma carga extra de Envenenado ou diminui-se o tempo de incubação da doença.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Pacop",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-pacop-seguidor"
+  },
+  "effects": [],
+  "folder": "3b7de509489acb4b",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Pacop",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e667a602e982ca0e",
+  "sort": 9200000,
+  "_key": "!items!e667a602e982ca0e"
+}

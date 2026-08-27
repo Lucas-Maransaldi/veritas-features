@@ -1,0 +1,62 @@
+{
+  "name": "Amigo de um Reino IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-amigo-de-um-reino-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Um reino particular (não o seu próprio) tem um gosto especial por você. Você pode ter feito um favor a todo o reino, em algum momento, ou talvez você é apenas uma voz forte que apoia seus objetivos. Seja qual for o caso, a dificuldade em todos os testes amigáveis sociais que envolvam membros do reino em questão é -2. Naturalmente, a reação que sua relação confortável com outro reino irá provocar nos seus líderes de reino é um assunto totalmente diferente.</p><p class=\"vf-cost\"><strong>Bônus — custo IV.</strong> 4 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 4 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-amigo-de-um-reino-iv"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Amigo de um Reino",
+      "cost": 4,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6911b98f837d3763",
+  "sort": 200000,
+  "_key": "!items!6911b98f837d3763"
+}

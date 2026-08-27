@@ -1,0 +1,62 @@
+{
+  "name": "Controle Institucional V",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-controle-institucional-v.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você começa o jogo com controle absoluto sobre uma instituição à sua escolha. Sua familia ou seu tutor é o chefe da instituição, ou dominou o seu líder.</p><p>Se você controla o líder, como planeja manter a lealdade dele? (Chantagem? Um pact de Sangue? Dominação Mágica?).</p><p>O custo deste Bônus depende do tamanho e poder da instituição. O controle sobre uma pequena escola com seis professores é uma Qualidade de 2 pontos. Controlar uma academia essêncial rica com 200 tutores é uma Qualidade de 5 pontos.</p><p class=\"vf-cost\"><strong>Bônus — custo V.</strong> 5 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 5 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-controle-institucional-v"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Controle Institucional",
+      "cost": 5,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bedf3c7d9774974b",
+  "sort": 1000000,
+  "_key": "!items!bedf3c7d9774974b"
+}

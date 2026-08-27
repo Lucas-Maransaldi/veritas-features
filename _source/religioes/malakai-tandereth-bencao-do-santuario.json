@@ -1,0 +1,60 @@
+{
+  "name": "Tandereth — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-tandereth-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: –</strong></p><p class=\"vf-dogmas\">Dogmas: “Sempre tenha algo igual ou superior ao das pessoas ao seu redor. Procure sempre fazer as mesmas coisas que seus companheiros. Use sempre os pertences dos que o cercam. Relacione-se com pessoas comprometidas. Tente sempre roubar a felicidade dos à sua volta.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Visão da Vontade – Consegue identificar algumas características e/ou equipamentos que uma criatura alvo tenha ou carregue, bem como suas especificações. Faça uma rolagem de Percepção; dependendo do valor, poderá saber até a cor da meia que a criatura estiver usando.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Tandereth",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-tandereth-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "ac74cbe18db68662",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Tandereth",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2125f0537aef75e3",
+  "sort": 11500000,
+  "_key": "!items!2125f0537aef75e3"
+}

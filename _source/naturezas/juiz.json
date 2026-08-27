@@ -1,0 +1,59 @@
+{
+  "name": "Juiz",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/juiz.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você sempre procura melhorar as coisas agindo como um facilitador, moderador, árbitro, conciliador ou pacificador. Você se orgulha de ser racional, de seu bom senso e de sua capacidade dedutiva quando confrontado com os fatos. A verdade é seu ideal, mas você compreende como é difícil ser justo. Você respeita a justiça, pois através dela a verdade reinará.</p><p>Para você, as pessoas são recursos, embora difíceis. Você odeia desavenças e discussões, e se afasta assustado do dogmatismo. Justiça,</p><p>sabedoria e lógica são suas qualidades, e os outros respeitam sua opinião. Alguns Juízes são bons líderes, embora uma falta de visão</p><p>possa ocasionalmente fazê-los manter o status quo ao invés de buscar um caminho melhor.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que for capaz de desembaraçar a verdade de um teia de mentiras, ou puder convencer indivíduos antagônicos a concordarem com seu julgamento.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "juiz"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Juiz",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cab79c26a1babe24",
+  "sort": 1500000,
+  "_key": "!items!cab79c26a1babe24"
+}

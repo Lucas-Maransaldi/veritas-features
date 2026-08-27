@@ -1,0 +1,60 @@
+{
+  "name": "Psalo — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-psalo-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Eternos</strong></p><p class=\"vf-dogmas\">Dogmas: “Cumpra seu destino salvando Veritas. Aumente o nível do seu personagem. Ajude outros a cumprirem seus destinos. Nunca quebre abertamente as leis mortais.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Experiência Aumentada: Aprenda todas as habilidades 10% mais rápido.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Psalo",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-psalo-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "26fbd44593428423",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Psalo",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "145fed04c12d0d74",
+  "sort": 100000,
+  "_key": "!items!145fed04c12d0d74"
+}

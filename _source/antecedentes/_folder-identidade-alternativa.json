@@ -1,0 +1,24 @@
+{
+  "name": "Identidade Alternativa",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 300000,
+  "color": "#563d73",
+  "description": "Intensidades do antecedente Identidade Alternativa.",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "1e0c736840636854",
+  "_key": "!folders!1e0c736840636854"
+}

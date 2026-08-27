@@ -1,0 +1,26 @@
+{
+  "name": "Sociais",
+  "type": "Item",
+  "folder": "d4eeb35c8a94eb28",
+  "sorting": "a",
+  "sort": 100000,
+  "color": "#85633e",
+  "description": "Bônus sociais do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "788db3fe4a07b9f7",
+  "_key": "!folders!788db3fe4a07b9f7"
+}

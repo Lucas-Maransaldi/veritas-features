@@ -1,0 +1,59 @@
+{
+  "name": "Esperto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/esperto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Por que trabalhar para alguma coisa quando você pode enganar alguém para conseguir isso para você? O Esperto sempre tenta encontrar o caminho mais fácil, o caminho mais rápido para o sucesso e riqueza. Algumas pessoas o chamam de ladrão, trapaceiro, ou termos menos agradáveis, mas ele sabe que todos no mundo o faria se pudessem. Ele só faz isso primeiro lugar, e melhor.</p><p>Os criminosos, vigaristas, vendedores, podem ser cúmplices. Alguns argumentam que todos são cúmplices em algum sentido, mas aqueles que têm o arquétipo Esperto podem ser abusivo para seus amigos e subordinados, ou podem ser mais persuasivos para obter apoio para suas maquinações.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você induzir alguém a fazer algo por você, ou quando você convencer alguém a ajudá-lo mesmo contra seus próprios interesses.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "esperto"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Esperto",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "29eb31034edd8b0a",
+  "sort": 2500000,
+  "_key": "!items!29eb31034edd8b0a"
+}

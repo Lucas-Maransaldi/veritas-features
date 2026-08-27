@@ -1,0 +1,59 @@
+{
+  "name": "Rebelde (Variação 1)",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/rebelde-variacao-1.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>A ordem estabelecida é uma mentira. Os moldes estão corrompidos, os templos e a realeza são corruptas e os senhores engordam com o trabalho do povo. Talvez seu filho único tenha sido morto por um nobre bêbado, ou talvez sua mulher renha sido estuprada por algum lacaio do príncipe. Talvez você esteja apenas cansado de ficar na fila ou dar tudo que você possui para aqueles que não o merecem.</p><p>Neste caso, você odeia a autoridade e fará todo o possível para prejudicá-la. Esta é uma Natureza perigosa de se possuir; até mesmo os grupos mais liberais têm dificuldades para lidar com o não conformismo. Todavia, você compreende o ódio que guia o Rebelde. Suas ações</p><p>podem ser sutis e seus sentimentos podem ser guardados em silêncio, mas seu ódio contra a ordem estabelecida guia seus sentimentos e</p><p>suas ações,</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você causar dano à ordem que despreza, Esta &quot;ordem&quot; pode ser um templo, um lorde local, os moldes atuais ou a sociedade.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "rebelde-variacao-1"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Rebelde",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f32cf7f90e0641e8",
+  "sort": 1900000,
+  "_key": "!items!f32cf7f90e0641e8"
+}

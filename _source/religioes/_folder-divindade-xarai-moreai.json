@@ -1,0 +1,26 @@
+{
+  "name": "Moreai",
+  "type": "Item",
+  "folder": "02af837a5745731c",
+  "sorting": "m",
+  "sort": 1600000,
+  "color": "#344e73",
+  "description": "Moreai, divindade do panteão Xarai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Moreai"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "34f12d0993a641e7",
+  "_key": "!folders!34f12d0993a641e7"
+}

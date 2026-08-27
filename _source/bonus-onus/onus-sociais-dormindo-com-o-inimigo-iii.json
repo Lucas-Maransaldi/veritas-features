@@ -1,0 +1,62 @@
+{
+  "name": "Dormindo com o Inimigo III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-dormindo-com-o-inimigo-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você tem um caso com uma pessoa de um circulo social rival ao seu, seja real, mágico, ou político. E isso sempre tem um peso grave pois mesmo que sem querer você pode tomar decisões que vão machucar aqueles próximos ao seu amor.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-dormindo-com-o-inimigo-iii"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Dormindo com o Inimigo",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "10ad55f52e19599a",
+  "sort": 3900000,
+  "_key": "!items!10ad55f52e19599a"
+}

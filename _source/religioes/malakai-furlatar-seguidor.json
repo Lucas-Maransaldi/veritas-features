@@ -1,0 +1,60 @@
+{
+  "name": "Furlatar — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-furlatar-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Brigão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate quem estiver no seu caminho. Aprisione e entregue almas em meu nome. Busque sempre a contenda. Resolva suas questões com força e brutalidade. Nunca fuja de uma luta enquanto ainda estiver consciente. Não use magia nem armas à distância, se garanta na porrada. Banhe-se no sangue dos seus oponentes. Reze apenas depois de derrotar algum inimigo.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Receba a Dor – Quando você acerta com um ataque de arma, desencadeia um evento dependendo do tipo de dano causado. Em um acerto crítico, o evento é garantido:</p><p>Contundente: 50% de chance de atordoar o alvo</p><p>Cortante: 50% de chance de causar sangramento (2d6)</p><p>Perfurante: 50% de chance de deixar o alvo agarrado na lança</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Furlatar",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-furlatar-seguidor"
+  },
+  "effects": [],
+  "folder": "1fdb903b6cdb42aa",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Furlatar",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5648762cdecd1411",
+  "sort": 9500000,
+  "_key": "!items!5648762cdecd1411"
+}

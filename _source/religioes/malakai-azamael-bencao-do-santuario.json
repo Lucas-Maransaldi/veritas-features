@@ -1,0 +1,60 @@
+{
+  "name": "Azamael — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-azamael-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Chamas do Passado&quot;, &quot;Dormindo com o Inimigo&quot;, &quot;Viciado (sexo)&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Persiga e esteja sempre atento a quem ama. Faça de tudo por aqueles que ama: roube, mate, morra por ela. Não deixe ninguém se intrometer no meio de vocês dois. Procure se vingar de alguém que lhe deixou. Afogue suas mágoas com sexo.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Sedução Perigosa – Garante vantagem em testes sociais relacionados a flerte ou com a pessoa cobiçada.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Azamael",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-azamael-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "51d34122575dc21f",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Azamael",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "df8ffcd276845215",
+  "sort": 8800000,
+  "_key": "!items!df8ffcd276845215"
+}

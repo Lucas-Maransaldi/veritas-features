@@ -1,0 +1,26 @@
+{
+  "name": "Luneleith",
+  "type": "Item",
+  "folder": "02af837a5745731c",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": "#344e73",
+  "description": "Luneleith, divindade do panteão Xarai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Luneleith"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "20f8467a5ff8e707",
+  "_key": "!folders!20f8467a5ff8e707"
+}

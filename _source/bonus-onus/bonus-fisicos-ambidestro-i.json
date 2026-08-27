@@ -1,0 +1,62 @@
+{
+  "name": "Ambidestro I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-fisicos-ambidestro-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui um nível elevado de destreza manual, podendo executar tarefas com a mão &quot;inábil&quot; sem sofrer penalidades. A penalidade normal para usar as duas mãos ao mesmo tempo para executar tarefas diferentes (como lutar com uma arma em cada mão) é acrescentar um ponto de dificuldade para a mão &quot;hábil&quot; e três pontos de dificuldade para a outra mão.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Físicos — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-fisicos-ambidestro-i"
+  },
+  "effects": [],
+  "folder": "6c17303d6c8bebd2",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Físicos",
+      "baseName": "Ambidestro",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e9909d4676849ad1",
+  "sort": 8200000,
+  "_key": "!items!e9909d4676849ad1"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Olho da Tempestade",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/olho-da-tempestade.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Apesar de sua aparência calma, caos e destruição parecem segui-lo. Da queima de cidades para agitação emocional, morte e círculo de destruição você é como albatrozes. Para você, não-vida é um julgamento interminável com a incerteza em cada esquina. Líderes de gangues, figuras da nobresa, e outras pessoas influentes exemplificam o Arquétipo Olho da Tempestade.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que um tumulto, motim, ou menos violento mas igualmente caótico fenômeno ocorra ao seu redor.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "olho-da-tempestade"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Olho da Tempestade",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c80c5c8b862d0d37",
+  "sort": 3200000,
+  "_key": "!items!c80c5c8b862d0d37"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Arufonse — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-arufonse-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Laicos</strong></p><p class=\"vf-dogmas\">Dogmas: “Aprenda o máximo de habilidades extraclasse. Desbrave o desconhecido. Mate os inocentes. Ataque furtivamente sem ser visto. Roube e saqueie. Engane e iluda.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Versatilidade Única: Uma vez por dia pode se tornar proficiente com uma Aptidão, Perícia ou Conhecimento. Por um período de 24h.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Arufonse",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-arufonse-seguidor"
+  },
+  "effects": [],
+  "folder": "03c4df9a1362fc6e",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Arufonse",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5c9a8bf0b3466b3b",
+  "sort": 5300000,
+  "_key": "!items!5c9a8bf0b3466b3b"
+}

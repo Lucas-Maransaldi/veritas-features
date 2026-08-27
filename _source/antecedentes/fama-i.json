@@ -1,0 +1,59 @@
+{
+  "name": "Fama I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/fama-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Você desfruta de um reconhecimento amplo dentro da sociedade, talvez como um artista, escritor ou membro do clero. As pessoas gostam de ser vistas com você. Isso lhe dá todos os tipos de privilégios ao interagir com a sociedade, mas também pode atrair uma boa fatia de atenção indesejada.</p><p>A maior das armas oferecidas pela fama é a sua habilidade inerente de influenciar a opinião pública. Este Antecedente é obviamente uma faca de dois gumes. Certamente, você pode se aproveitar dos privilégios do seu prestígio — obtendo as melhores mesas, sendo convidado a eventos que de outra forma você perderia, marcando compromissos com a elite — mas você também é frequentemente reconhecido quando preferiria não ser.</p><p>Contudo, seus inimigos não podem simplesmente fazer com que você desapareça sem que um alvoroço desnecessário venha à tona. Além disso, o</p><p>Narrador pode diminuir a dificuldade de jogadas Sociais contra fãs e pessoas facilmente impressionáveis.</p><p class=\"vf-intensity\"><strong>Intensidade I.</strong> Você é conhecido como uma seleta subcultura — frequentadores de tavernas, templos, bibliotecas, por exemplo.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade I",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "fama-i"
+  },
+  "effects": [],
+  "folder": "1925c7c52541f5be",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Fama",
+      "intensity": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0612f001de6deb79",
+  "sort": 2100000,
+  "_key": "!items!0612f001de6deb79"
+}

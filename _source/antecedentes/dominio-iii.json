@@ -1,0 +1,59 @@
+{
+  "name": "Domínio III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/dominio-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Domínio é um território físico para que seu personagem controle o acesso para fins diversos.</p><p>Domínio refere-se especificamente à geografia, uma casa, uma biblioteca, um barco... Você pode designar um ou mais pontos em domínio para aumentar a segurança do território do seu personagem em vez de seu tamanho. Cada ponto atribuído para a segurança fornece +1 na penalidade da dificuldade para os esforços de se intrometer no domínio por qualquer pessoa que não tenha a permissão especificamente do seu personagem, e um bônus de dificuldade -1 para os esforços de seu personagem para identificar e rastrear invasores no domínio.</p><p>Um domínio de um tamanho de um ponto e dois pontos de segurança, por exemplo, é pequeno, mas bastante resistente à intrusão, em oposição a um Domínio com a classificação de três pontos de tamanho sem segurança extraordinária.</p><p>Domínio (tanto o tamanho e a segurança) podem ser comprados com os pontos de Antecedentes.</p><p class=\"vf-intensity\"><strong>Intensidade III.</strong> Um arranha-céus, quarteirão, ou um cruzamento importante num local ou área que oferece áreas para a ocultação, bem como acesso controlado.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade III",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "dominio-iii"
+  },
+  "effects": [],
+  "folder": "dc5486060152f254",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Domínio",
+      "intensity": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "fc24a154f4ad7821",
+  "sort": 1800000,
+  "_key": "!items!fc24a154f4ad7821"
+}

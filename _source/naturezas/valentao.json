@@ -1,0 +1,59 @@
+{
+  "name": "Valentão",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/valentao.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Valentão é um resistente e tirano, e muitas vezes leva prazer perverso em atormentar os fracos. Para mente do Valentão, a força faz o certo. O poder é o que importa, e somente aqueles com o poder devem ser respeitados.</p><p>Naturalmente, a força física é o melhor tipo, mas qualquer tipo fará. O Valentão vê ameaças ostensivas como um meio perfeitamente razoável de obter cooperação. O Valentão não é incapaz de piedade ou bondade, ele simplesmente prefere fazer as coisas à sua maneira. Ladrões, intolerantes e bandidos são todos do Arquétipo Valentão. Um personagem Valentão pode abusar da autoridade se permitir-lhe, ou ele pode — de modo não violento — forçar a saída de outros do seu caminho para conseguir o que quer. Ele é quase certamente um imbecil.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração toda vez que você alcançar a sua meta por meio de brutalidade ou intimidação. Isso não precisa ser físico, como muitos Valentões verbalmente ou socialmente assustam suas vítimas.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "valentao"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Valentão",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "dd3e1600ac9096cc",
+  "sort": 400000,
+  "_key": "!items!dd3e1600ac9096cc"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Memória Eidética IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-mentais-memoria-eidetica-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você é capaz de lembrar detalhadamente das coisas que viu e escutou. Obtendo pelo menos mais 3 num teste de Inteligência para memória, você pode recordar precisamente qualquer visão ou som que quiser, mesmo se tiver ouvido ou vislumbrado apenas uma vez (embora a dificuldade de um ato como esse seria alta). CD 15 possibilitam que você se lembre de um evento com perfeição. O Narrador relata exatamente o que você viu ou ouviu.</p><p class=\"vf-cost\"><strong>Bônus — custo IV.</strong> 4 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Mentais — 4 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-mentais-memoria-eidetica-iv"
+  },
+  "effects": [],
+  "folder": "29c17a20420a64bc",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais",
+      "baseName": "Memória Eidética",
+      "cost": 4,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "36b4f2771d7f34db",
+  "sort": 6100000,
+  "_key": "!items!36b4f2771d7f34db"
+}

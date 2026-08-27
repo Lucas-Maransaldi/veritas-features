@@ -1,0 +1,26 @@
+{
+  "name": "Físicos",
+  "type": "Item",
+  "folder": "417eb08ea75d0bcb",
+  "sorting": "a",
+  "sort": 600000,
+  "color": "#7b4038",
+  "description": "Ônus físicos do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Físicos"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "43fb7112af9fab91",
+  "_key": "!folders!43fb7112af9fab91"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Recursos I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/recursos-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Os Recursos são bens valiosos que está à disposição do seu personagem. Estes ativos podem ser em dinheiro vivo, mas com o aumento deste Antecedente, são mais propensos a serem investimentos, propriedades ou capital ganho de algum tipo terra, bens, títulos, inventários, infraestrutura criminosa, contrabando e até mesmo impostos ou dízimos. Um personagem sem algum ponto em Recursos pode ter roupas e suprimentos suficientes para sobreviver, ou ele pode ser indigente e sem-teto em uma caixa de um beco.</p><p>Você recebe um subsídio básico a cada mês com base na sua avaliação, assim que seja certo exatamente os detalhes de onde esse dinheiro vem, seja um emprego. (Narradores, decidem por sua localidade e de qualquer período de tempo relevante que uma quantidade adequada de dinheiro seja a do subsídio mensal.) Afinal de contas, um personage de fortuna pode muito bem correr por fora ao longo da crônica, dependendo de quão bem ele se mantém. Você também pode vender seus recursos menos líquidos, se você precisar do dinheiro, mas isso pode levar semanas ou até meses, dependendo do que exatamente você está tentando vender. Para vender arte não basta simplesmente colocar para fora da toca, no fim das contas.</p><p class=\"vf-intensity\"><strong>Intensidade I.</strong> Recursos escassos: Você tem apenas o suficiente para pagar pelas suas necessidades básicas – comida e roupas quando as suas ficam velhas - mas nada além disso.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade I",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "recursos-i"
+  },
+  "effects": [],
+  "folder": "379cdcd7b6a24c6f",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Recursos",
+      "intensity": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "30ff6fd1966fa30e",
+  "sort": 3600000,
+  "_key": "!items!30ff6fd1966fa30e"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Confusão II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-mentais-confusao-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você costuma se sentir confuso, e o mundo parece ser um Lugar muito distorcido e esquisito. De vez em quando você é simplesmente incapaz de entender o significado das coisas. Intérprete este comportamento o tempo inteiro num grau baixo, mas tome sua confusão especialmente forte quando estiver ao redor de estímulos fortes (como várias pessoas falando ao mesmo tempo, ou quando você entra numa taverna com um odor muito forte).</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Mentais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-mentais-confusao-ii"
+  },
+  "effects": [],
+  "folder": "a49a73b55a0c89b7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Mentais",
+      "baseName": "Confusão",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0da9755ae7d8984f",
+  "sort": 6800000,
+  "_key": "!items!0da9755ae7d8984f"
+}

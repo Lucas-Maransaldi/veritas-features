@@ -1,0 +1,26 @@
+{
+  "name": "Erc",
+  "type": "Item",
+  "folder": "4e1acb7b51d9bc55",
+  "sorting": "m",
+  "sort": 800000,
+  "color": "#735d2f",
+  "description": "Erc, divindade do panteão Arai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Erc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "8256b4b9b52f714d",
+  "_key": "!folders!8256b4b9b52f714d"
+}

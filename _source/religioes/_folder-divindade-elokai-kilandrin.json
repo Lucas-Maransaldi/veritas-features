@@ -1,0 +1,26 @@
+{
+  "name": "Kilandrin",
+  "type": "Item",
+  "folder": "f969dcd5e2289acd",
+  "sorting": "m",
+  "sort": 2200000,
+  "color": "#35634f",
+  "description": "Kilandrin, divindade do panteão Elokai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Kilandrin"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "8269c0416ba13e6e",
+  "_key": "!folders!8269c0416ba13e6e"
+}

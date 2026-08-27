@@ -1,0 +1,62 @@
+{
+  "name": "Dispensável I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-sociais-dispensavel-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Alguém no poder não quer vê-lo andando por aí. Talvez queira o território que você possui, ou está com ciúmes da atenção que você está recebendo de alguem estimado — os detalhes são irrelevantes. O que importa é que ele tem o poder de colocá-lo em situações perigosas &quot;para o bem da Cidade&quot;, e não tem remorsos em fazer isso.</p><p class=\"vf-cost\"><strong>Ônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Sociais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-sociais-dispensavel-i"
+  },
+  "effects": [],
+  "folder": "756f71c256e02066",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Sociais",
+      "baseName": "Dispensável",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "67718cca91487aa3",
+  "sort": 3800000,
+  "_key": "!items!67718cca91487aa3"
+}

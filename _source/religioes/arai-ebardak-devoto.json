@@ -1,0 +1,60 @@
+{
+  "name": "Ebardak — Devoto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-ebardak-devoto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Laicos, Ígneos, Eternos</strong></p><p class=\"vf-dogmas\">Dógmas: “Leia livros e pergaminhos mágicos. Leia almanaques, enciclopédias ou aprenda habilidades Extraclasse. Torne-se um sábio da palavra silenciosa”</p><div class=\"vf-divine-feature\"><h3>Devoto</h3><p>Onisciência: Reze para aumentar permanentemente uma habilidade Extraclasse de sua escolha em um nível. Custa 100% de favor.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Ebardak",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-ebardak-devoto"
+  },
+  "effects": [],
+  "folder": "7d58cf5993a72b70",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Ebardak",
+      "tier": "Devoto"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a5dcf03ae710b254",
+  "sort": 3000000,
+  "_key": "!items!a5dcf03ae710b254"
+}

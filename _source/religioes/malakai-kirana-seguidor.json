@@ -1,0 +1,60 @@
+{
+  "name": "Kirana — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-kirana-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Troca-Peles, &quot;Brigão&quot;, &quot;Confusão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Entre em Frenesi. Deixe a besta assumir o controle. Desprenda-se de todo pensamento racional e raciocínio. Seja movido unicamente pela raiva, fome ou medo. Os membros do Bando Frenesi e aqueles que possuem a Licantropia são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Presença Insana – Assim que você se transforma, entra em seu estado irado ou em Frenesi, todas as criaturas em até 18 m que possam lhe ver ou ouvir devem ser bem-sucedidas em um teste de Sabedoria ou ficarão Assustadas. Ao passarem no teste, elas ficam imunes a esse efeito por 24 horas.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Kirana",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-kirana-seguidor"
+  },
+  "effects": [],
+  "folder": "7d1dacdf8eb4419d",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Kirana",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f6e4d1ed91d5d199",
+  "sort": 10400000,
+  "_key": "!items!f6e4d1ed91d5d199"
+}

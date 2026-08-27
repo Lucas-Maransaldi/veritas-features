@@ -1,0 +1,59 @@
+{
+  "name": "Excêntrico",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/excentrico.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Excêntrico é uma aberração, banido da sociedade por gostos únicos ou crenças que o colocam fora da tendência predominante. Excêntricos não são rebeldes indolentes ou incapazes &quot;gênios não reconhecidos&quot;, mas sim, eles são pensadores independentes que não se encaixam muito</p><p>bem no status quo.</p><p>Os de Arquétipo Excêntrico, muitas vezes sentem que o mundo está contra eles, e, como tal, rejeitam a moralidade tradicional. Alguns têm gostos bizarros, preferências e ideologias. Extremistas, nobres excêntricos e esquisitos à diante são do Arquétipo Excêntrico.</p><p>Os personagens Excêntricos podem observar os hábitos heréticos ou proscritos como culto aos malakai ou deferência para com os Reis, e eles podem muito bem ser independentes em vez de ter que constantemente defender a sua subversão das Tradições e costumes sobre seus reinos.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração toda vez que você for capaz de desprezar os costumes sociais, sem retribuição.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "excentrico"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Excêntrico",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c886ad85142255bb",
+  "sort": 2900000,
+  "_key": "!items!c886ad85142255bb"
+}

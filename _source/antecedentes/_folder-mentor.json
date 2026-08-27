@@ -1,0 +1,24 @@
+{
+  "name": "Mentor",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 700000,
+  "color": "#365f5a",
+  "description": "Intensidades do antecedente Mentor.",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "4a25c00376d3ff79",
+  "_key": "!folders!4a25c00376d3ff79"
+}

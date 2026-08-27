@@ -1,0 +1,59 @@
+{
+  "name": "Rebelde (Variação 2)",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/rebelde-variacao-2.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Rebelde é um descontente, nunca satisfeito com o status quo ou o sistema como ele é. Ele odeia a própria ideia de autoridade e faz tudo em seu poder para desafiar e minálo. Talvez o Rebelde realmente acredite em seus ideais, mas é bem provável que ele tenha essa figura de autoridade de alguma má vontade em algum &quot;erro&quot;cometido no passado.</p><p>O Rebelde pode odiar instituições categoricamente, ou pode ser consumido com a oposição em direção a uma única autoridade particular. Adolescentes, insurgentes e não conformistas são todos exemplos do Arquétipo Rebelde.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de inpiração sempre que suas ações afetarem adversamente sua oposição escolhida. Rebeldes podem se opor ao governo, a Igreja, Corte, ou qualquer outro titular de autoridade. O jogador deve escolher a quem ou o que seu personagem se rebela ao adotar esse arquétipo. Narradores devem tomar a rebelião contra &quot;toda autoridade&quot; com uma pitada de sal, e aplicar a recompensa de Inspiração para um conceito tão amplo de ações só se maiores que a insurgência.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "rebelde-variacao-2"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Rebelde",
+      "variation": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8a3220998f4848a1",
+  "sort": 3800000,
+  "_key": "!items!8a3220998f4848a1"
+}

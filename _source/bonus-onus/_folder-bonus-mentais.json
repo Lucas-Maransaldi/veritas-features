@@ -1,0 +1,26 @@
+{
+  "name": "Mentais",
+  "type": "Item",
+  "folder": "d4eeb35c8a94eb28",
+  "sorting": "a",
+  "sort": 300000,
+  "color": "#3d6380",
+  "description": "Bônus mentais do sistema Veritas.",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "29c17a20420a64bc",
+  "_key": "!folders!29c17a20420a64bc"
+}

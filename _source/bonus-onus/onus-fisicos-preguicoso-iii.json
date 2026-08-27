@@ -1,0 +1,62 @@
+{
+  "name": "Preguiçoso III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-fisicos-preguicoso-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você é simplesmente preguiçoso, evitando tudo o que exige um esforço de sua parte. Preferindo deixar que os outros façam o trabalho duro, você relaxa. Para qualquer ação que requer preparação, há uma boa chance que você não prepare nada adequadamente. Testes para ações físicas</p><p>espontâneas têm a dificuldade (incluindo combate, a menos que seja parte de uma ofensiva planejada) aumentada em 2.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Físicos — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-fisicos-preguicoso-iii"
+  },
+  "effects": [],
+  "folder": "43fb7112af9fab91",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Físicos",
+      "baseName": "Preguiçoso",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "59d469ceddca71ed",
+  "sort": 11200000,
+  "_key": "!items!59d469ceddca71ed"
+}

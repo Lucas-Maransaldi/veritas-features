@@ -1,0 +1,60 @@
+{
+  "name": "Neferkari — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-neferkari-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Eternos, Celestiais</strong></p><p class=\"vf-dogmas\">Dogmas: “Cure os que precisam. Não ressuscite os mortos. Aqueles habilidosos em Medicina e no espectro Roxo são os mais merecedores do meu favor”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Aura da Pureza: Uma vez ao dia cura todas as doenças e Aflições menores que afetam você ou aliados em um raio de 3 metros.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Neferkari",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-neferkari-seguidor"
+  },
+  "effects": [],
+  "folder": "3738a9d9f404badb",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Neferkari",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5f077bc85687b522",
+  "sort": 6800000,
+  "_key": "!items!5f077bc85687b522"
+}

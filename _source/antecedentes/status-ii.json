@@ -1,0 +1,59 @@
+{
+  "name": "Status II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/antecedentes/status-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-antecedente\"><p>Você possui uma certa reputação e uma estabilidade na comunidade. Esses Status costuma ser determinado pelo seu nome e pelo respeito devido à sua linhagem.</p><p>Quanto mais status você possuir, mais respeitado você será. O status é usado algumas vezes para os testes de Características Sociais e reflete o seu prestígio.</p><p class=\"vf-intensity\"><strong>Intensidade II.</strong> Respeitado: um Marques.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Antecedentes",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Antecedente — Intensidade II",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "status-ii"
+  },
+  "effects": [],
+  "folder": "819e4481f11c69c6",
+  "flags": {
+    "veritas-features": {
+      "category": "antecedente",
+      "antecedent": "Status",
+      "intensity": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f24d928a26982404",
+  "sort": 4200000,
+  "_key": "!items!f24d928a26982404"
+}

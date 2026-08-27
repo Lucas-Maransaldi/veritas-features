@@ -1,0 +1,26 @@
+{
+  "name": "Maranaka",
+  "type": "Item",
+  "folder": "02af837a5745731c",
+  "sorting": "m",
+  "sort": 2100000,
+  "color": "#344e73",
+  "description": "Maranaka, divindade do panteão Xarai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Maranaka"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "b8a244eaf0992e46",
+  "_key": "!folders!b8a244eaf0992e46"
+}

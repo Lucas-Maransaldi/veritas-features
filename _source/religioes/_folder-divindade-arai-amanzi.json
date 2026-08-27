@@ -1,0 +1,26 @@
+{
+  "name": "Amanzi",
+  "type": "Item",
+  "folder": "4e1acb7b51d9bc55",
+  "sorting": "m",
+  "sort": 400000,
+  "color": "#735d2f",
+  "description": "Amanzi, divindade do panteão Arai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Amanzi"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "563df1a7d128ca19",
+  "_key": "!folders!563df1a7d128ca19"
+}

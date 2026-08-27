@@ -1,0 +1,62 @@
+{
+  "name": "Rede de Espiões II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-sociais-rede-de-espioes-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você começa o jogo com acesso a um grupo que frequentemente lhe trazem informações sobre lugares distantes. Suas informações são atualizadas e razoavelmente confiáveis, e provavelmente eles não irão mentir para você. No entanto, eles não podem ser usados como Aliados ou Lacaios (a não ser que possua este Antecedente também); eles têm seus próprios objetivos. Por que eles o mantêm informado? Você os paga? Realiza &quot;favores&quot; ocasionais para eles? Domina o seu líder? Ou eles são seus amigos e familiares? Além disso, o quanto sabem sobre você? (Quanto mais souberem, maior será a possibilidade de pesquisarem informações relevantes e procurarem por boatos úteis, mas maiores serão os danos que causarão se um dia traírem você.) Uma rede de espiões pode ser qualquer coisa desde uma família de camponeses e uma associação de bruxas, até os subordinados de uma família mercante e uma rede de leprosos viajantes. O que eles podem descobrir depende de quem eles são; afinal de contas, pessoas diferentes pertencem a grupos diferentes.</p><p class=\"vf-cost\"><strong>Bônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Sociais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Sociais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-sociais-rede-de-espioes-ii"
+  },
+  "effects": [],
+  "folder": "788db3fe4a07b9f7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Sociais",
+      "baseName": "Rede de Espiões",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6dd613591fe7af0d",
+  "sort": 3100000,
+  "_key": "!items!6dd613591fe7af0d"
+}

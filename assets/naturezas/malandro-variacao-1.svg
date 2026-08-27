@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Malandro">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#263e56" stroke="#72b6c9" stroke-width="3"/>
+  <path d="M15 45l17-31 17 31zM23 45l9-16 9 16" fill="none" stroke="#72b6c9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".38"/>
+  <circle cx="32" cy="32" r="15" fill="#263e56" stroke="#72b6c9" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#72b6c9">M</text>
+</svg>

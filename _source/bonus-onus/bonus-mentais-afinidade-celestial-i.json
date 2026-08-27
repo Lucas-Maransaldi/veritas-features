@@ -1,0 +1,62 @@
+{
+  "name": "Afinidade Celestial I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-mentais-afinidade-celestial-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui uma conexão inata com a passagem do tempo e o movimento dos corpos celestes. Você pode estimar o tempo até o próximo pôr ou nascer do sol com uma margem de um ou dois minutos, e pode acompanhar as fases da lua de cabeça. As pessoas com algum treinamento em Astrologia e este Bônus podem até mesmo prever certas conjunções astrológicas sem o acesso a tabelas. Você pode realizar qualquer uma dessas façanhas apenas com um pouco de concentração.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Mentais — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-mentais-afinidade-celestial-i"
+  },
+  "effects": [],
+  "folder": "29c17a20420a64bc",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Mentais",
+      "baseName": "Afinidade Celestial",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c0ca1e341f7088a4",
+  "sort": 5300000,
+  "_key": "!items!c0ca1e341f7088a4"
+}

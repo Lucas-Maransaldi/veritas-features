@@ -1,0 +1,60 @@
+{
+  "name": "Kilandrin — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-kilandrin-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Naturais, Sereianos, Troca-Peles</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate a presa em combate aberto, especialmente aquelas mais fortes que você. Viva com um selvagem ou besta. Reze na natureza. Aqueles que utilizam Armaduras Leves são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Instinto Predatório – Garante vantagem em testes de Percepção e Iniciativa e não pode ser surpreendido.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Kilandrin",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-kilandrin-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "8269c0416ba13e6e",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Kilandrin",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e718a01907108ba4",
+  "sort": 6400000,
+  "_key": "!items!e718a01907108ba4"
+}

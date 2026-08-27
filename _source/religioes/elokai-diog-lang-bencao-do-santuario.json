@@ -1,0 +1,60 @@
+{
+  "name": "Diog’Lang — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-diog-lang-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Ígneos, Etheris</strong></p><p class=\"vf-dogmas\">Dogmas: “Estude a arte da ferraria. Obtenha materiais de criação. Crie, aprimore e repare objetos, armas e armaduras. Construa e monte constructos.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Reciclagem – O custo em materiais de suas criações é reduzido em 1/3.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Diog’Lang",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-diog-lang-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "bbe0d5bf244b96e7",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Diog’Lang",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5d5858328ffedda7",
+  "sort": 7000000,
+  "_key": "!items!5d5858328ffedda7"
+}

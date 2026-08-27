@@ -1,0 +1,62 @@
+{
+  "name": "Excesso de Confiança I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-personalidade-excesso-de-confianca-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você nutre uma opinião exagerada e inabalável sobre o seu próprio valor e as suas capacidades - nunca hesita em confiar em suas habilidades, mesmo em situações nas quais você corre o risco de ser derrotado. Como as suas habilidades podem não ser suficientes, este tipo de excesso de confiança pode ser muito perigoso. Quando você fracassa, encontra logo alguém ou alguma coisa para culpar. Se você for convincente o bastante, pode contagiar os outros com seu excesso de confiança.</p><p class=\"vf-cost\"><strong>Ônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Personalidade — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-personalidade-excesso-de-confianca-i"
+  },
+  "effects": [],
+  "folder": "567d932928a5f516",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Personalidade",
+      "baseName": "Excesso de Confiança",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "879edf41985618a6",
+  "sort": 12600000,
+  "_key": "!items!879edf41985618a6"
+}

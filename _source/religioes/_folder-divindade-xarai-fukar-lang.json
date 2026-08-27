@@ -1,0 +1,26 @@
+{
+  "name": "Fukar'Lang",
+  "type": "Item",
+  "folder": "02af837a5745731c",
+  "sorting": "m",
+  "sort": 1700000,
+  "color": "#344e73",
+  "description": "Fukar'Lang, divindade do panteão Xarai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Fukar'Lang"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "9993c2638837d226",
+  "_key": "!folders!9993c2638837d226"
+}

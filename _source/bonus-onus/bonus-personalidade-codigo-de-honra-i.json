@@ -1,0 +1,62 @@
+{
+  "name": "Código de Honra I",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-personalidade-codigo-de-honra-i.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui um código pessoal de ética ao qual obedece rigorosamente. Você pode resistir automaticamente à maioria das tentações que puserem o seu código em risco. Quando você enfrenta uma persuasão sobrenatural (Encanto, magia da mente, etc.) que o levaria a violar o seu código, você receberá 3 pontos extras para resistir às persuasões sobrenaturais ou o grau de dificuldade do oponente será ter desvantagem (à escolha do Narrador). Você precisa construir o seu próprio código pessoal de honra com o máximo de detalhes que for possível, delineando as regras gerais de conduta às quais ficará preso. Você pode selecionar esta habilidade mais de uma vez.</p><p class=\"vf-cost\"><strong>Bônus — custo I.</strong> 1 ponto.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Personalidade",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Personalidade — 1 ponto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-personalidade-codigo-de-honra-i"
+  },
+  "effects": [],
+  "folder": "ea18e3ab69c081f0",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Personalidade",
+      "baseName": "Código de Honra",
+      "cost": 1,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "197fd2360a5f6ecb",
+  "sort": 11700000,
+  "_key": "!items!197fd2360a5f6ecb"
+}

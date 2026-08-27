@@ -1,0 +1,26 @@
+{
+  "name": "Semihcera",
+  "type": "Item",
+  "folder": "e29c4f572b77ef41",
+  "sorting": "m",
+  "sort": 3300000,
+  "color": "#642f3e",
+  "description": "Semihcera, divindade do panteão Malakai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Semihcera"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "2e3f3ffae019e4da",
+  "_key": "!folders!2e3f3ffae019e4da"
+}

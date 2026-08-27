@@ -1,0 +1,59 @@
+{
+  "name": "Celebrante",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/celebrante.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você desfruta de uma alegria que os outros só podem imaginar. Talvez seja uma devoção religiosa ou uma joie de vivre que poucos podem igualar. Talvez você aprecie a emoção da batalha, ou se delicie com os trabalhos de alguns dos mestres antigos de alguma grande arte.</p><p>Seja qual for a sua paixão, você ganha força quando enfrentar adversidades desde que ela esteja ao seu alcance. Sempre que surgir uma oportunidade para exaltar ou satisfazer sua paixão escolhida, você irá agarrá-la com alegria. Isso pode irritar algumas pessoas, mas você</p><p>sabe que é apenas uma questãode tempo antes que eles descubram sua alegria também.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração sempre que você celebrar sua paixão escolhida ou converter outro personagem para que pense da mesma forma que você. Da mesma forma, você sofre muito (ou até mesmo perde um ponto de Inspiração se o acontecimento for traumático o suficiente) se sua paixão for negada ou perdida de forma grave.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "celebrante"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Celebrante",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2fdca5c6cad6b7c1",
+  "sort": 800000,
+  "_key": "!items!2fdca5c6cad6b7c1"
+}

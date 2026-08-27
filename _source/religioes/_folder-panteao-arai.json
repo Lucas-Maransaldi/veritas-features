@@ -1,0 +1,25 @@
+{
+  "name": "Arai",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": "#735d2f",
+  "description": "Divindades do panteão Arai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "4e1acb7b51d9bc55",
+  "_key": "!folders!4e1acb7b51d9bc55"
+}

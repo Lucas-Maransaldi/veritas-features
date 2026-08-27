@@ -1,0 +1,62 @@
+{
+  "name": "Perseguido por Demônios IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-essenciais-perseguido-por-demonios-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Um demônio tem um interesse especial pela sua alma. Ele aparece para você ocasionalmente, utilizando-se de ameaças, subornos e palavras doces para levá-lo para seu lado. Às vezes, ele apenas pedirá que você realize favores inofensivos para ele. Às vezes, pedirá que venda sua alma. Às vezes, oferecerá favores e informações sem qualquer razão aparente.</p><p>De qualquer modo, ele não serve aos seus interesses, mas sim aos dos seus mestres diabólicos. Todos os seus planos são basicamente dirigidos para seduzi-lo e conquistar sua alma. Um demônio menor (Defeito de 1 ponto) pode ser um diabrete irritante, incapaz de qualquer outra coisa além de distrai-lo, roubar itens pequenos e suplicar pela sua alma; seus planos não impressionam, mas podem ser frustrantes.</p><p>Uma criatura superior (4 pontos) é fisicamente equivalente a você e pode traçar planos inescrupulosos para conquistar sua alma. Em qualquer um dos casos, o Narrador cria o personagem para o demônio, e mantém o controle sobre tais intrigas.</p><p class=\"vf-cost\"><strong>Ônus — custo IV.</strong> 4 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Essenciais — 4 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-essenciais-perseguido-por-demonios-iv"
+  },
+  "effects": [],
+  "folder": "f825bc1690934101",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Essenciais",
+      "baseName": "Perseguido por Demônios",
+      "cost": 4,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8b08353071088927",
+  "sort": 16500000,
+  "_key": "!items!8b08353071088927"
+}

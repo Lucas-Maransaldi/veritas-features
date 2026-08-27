@@ -1,0 +1,59 @@
+{
+  "name": "Sadista",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/sadista.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Você existe para infligir dor e sofrimento aos outros. Matar é fácil demais, a tortura é a melhor maneira de realmente prejudicar uma pessoa, e você procura o meio mais lento, mais doloroso para empurrar os outros para seus derradeiros limites. Dor — a dor dos outros — lhe dá imenso prazer. Sargentos, ex-amantes trocados, e alguns dos dementes terminais podem encarnar o Arquétipo Sadista em um momento ou outro, sadismo é raro o suficiente para aparecer apenas em casos berrantes, ao invés da forma confiável em qualquer tipo ou classe de</p><p>pessoas.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração sempre que você infligir dor a alguém por nenhuma outra razão que o seu próprio prazer.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "sadista"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Sadista",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "52d1f27f9e9181b5",
+  "sort": 4000000,
+  "_key": "!items!52d1f27f9e9181b5"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Fé Verdadeira VII",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/bonus-essenciais-fe-verdadeira-vii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-bonus\"><p>Você possui uma fé profunda e um amor por uma deidade, ou seja, lá o nome que escolheu para ser devoto.</p><p>Você começa o jogo com ponto de Fé (uma Característica que varia de 1a10). Sua Fé é somada a todos os testes que utilizem os seu Atributos Preferenciais, concedendo + 1 à sua rolagem para cada ponto de Fé.</p><p>Os efeitos sobrenaturais exatos da Fé, se houverem, cabem inteiramente ao Narrador, embora na maioria das vezes ela exercerá o efeito de repelir criaturas da fé oposta. (Basicamente, o personagem precisa fazer um teste de Fé contra uma dificuldade igual à Sabedoria do inimigo para repeli-lo. Sucesso força a criatura a dar um passo para trás; se o personagem colocar seu símbolo sagrado contra o corpo da criatura, ele inflige um dado de vida da criatura como dano radiante ou necrótico por nível de Fé.)</p><p>Os efeitos certamente irão variar de pessoa para pessoa, e quase nunca serão óbvios - algumas das pessoas mais santificadas jamais realizaram um milagre maior do que aplacar o sofrimento de uma alma ferida. Em geral, a natureza dos milagres que você realizar estará associada à sua própria Natureza, e você poderá não perceber jamais que foi ajudado por uma força maior. Ninguém pode começar a jogo com mais do que um ponto de Fé. Os pontos adicionais só podem ser concedidos a critério do Narrador, baseados no comportamento e nos atos apropriados.</p><p>(TA - Personagem começa já como devoto no sistema de Devoção)</p><p><strong>Adaptação.</strong> Devoto</p><p class=\"vf-cost\"><strong>Bônus — custo VII.</strong> 7 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Bônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Bônus Essenciais — 7 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bonus-essenciais-fe-verdadeira-vii"
+  },
+  "effects": [],
+  "folder": "5f4195362640fa73",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Bônus",
+      "group": "Essenciais",
+      "baseName": "Fé Verdadeira",
+      "cost": 7,
+      "adaptation": "TA - Devoto"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e47314d19c5527d1",
+  "sort": 14000000,
+  "_key": "!items!e47314d19c5527d1"
+}

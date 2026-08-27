@@ -1,0 +1,59 @@
+{
+  "name": "Arquiteto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/arquiteto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Arquiteto tem um senso de propósito ainda maior do que ele. Ele só é verdadeiramente feliz quando cria algo de valor duradouro para os outros. As pessoas sempre vão precisar de coisas, e o Arquiteto se esforça para fornecer pelo menos uma necessidade. Inventores, pioneiros,</p><p>fundadores da cidade, e outros, são todos do Arquétipo Arquiteto. Um personagem Arquiteto poderia tentar criar novas leis que afetam o seu companheiro, ou pode ter como objetivo estabelecer um novo domínio.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração sempre que você estabelecer algo de importância ou valor duradouro.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arquiteto"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Arquiteto",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "face902bf1e8206b",
+  "sort": 100000,
+  "_key": "!items!face902bf1e8206b"
+}

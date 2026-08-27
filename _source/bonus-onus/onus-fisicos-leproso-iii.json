@@ -1,0 +1,62 @@
+{
+  "name": "Leproso III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-fisicos-leproso-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você sofreu de lepra ou de uma doença de pele que pode ser facilmente confundida com lepra. Sua Aparência não pode ser maior do que 2, e sua pele é desfigurada por erupções, manchas pálidas, feridas supuradas, cicatrizes, etc. Sua doença de pele, seja qual for, é óbvia para qualquer um que o veja. As autoridades impedem a sua entrada em qualquer cidade, e você será tratado com medo e repugnância. É bem provável (a critério do Narrador) que sua condição também seja contagiosa e você pode transmiti-la a qualquer um que entrar em contato.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Físicos — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-fisicos-leproso-iii"
+  },
+  "effects": [],
+  "folder": "43fb7112af9fab91",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Físicos",
+      "baseName": "Leproso",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "80678fa9ba1efee8",
+  "sort": 11000000,
+  "_key": "!items!80678fa9ba1efee8"
+}

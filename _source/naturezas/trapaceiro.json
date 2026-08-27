@@ -1,0 +1,59 @@
+{
+  "name": "Trapaceiro",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/trapaceiro.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>Apenas uma coisa importa para o Trapaceiro: ele mesmo. Cada um por si, e se os outros não podem proteger as suas posses, não têm direito a elas. Um Trapaceiro não é necessariamente um bandido ou valentão, no entanto. Ele simplesmente se recusa a ceder aos caprichos dos outros.</p><p>Trapaceiros quase universalmente possuem um senso de autossuficiência. Eles têm seus próprios interesses em mente e melhores em todos os momentos. Prostitutas, capitalistas, e os criminosos todos encarnam o Arquétipo Trapaceiro.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto de Inspiração quando sua disposição egoísta o leva a lucrar, materialmente ou não. A critério do Narrador, acumulando ganho sem expor as suas próprias fraquezas pode o fazer recuperar dois pontos. Assim como, você pode recuperar um ponto quando seus esforços beneficiarem o grupo ao qual você pertence se o benefício vier à custa de outro grupo.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "trapaceiro"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Trapaceiro",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "302d4a04d8ad4199",
+  "sort": 3900000,
+  "_key": "!items!302d4a04d8ad4199"
+}

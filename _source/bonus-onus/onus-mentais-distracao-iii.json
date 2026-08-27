@@ -1,0 +1,62 @@
+{
+  "name": "Distração III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-mentais-distracao-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Este Ônus não pode ser usado em conjunto com Bônus Concentração. Embora você não esqueça coisas como Conhecimentos ou Perícias, esquece nomes, títulos ou quando foi sua última refeição. Para lembrar qualquer coisa a mais que o seu próprio nome e a localização do seu refúgio, você precisa ser bem-sucedido num teste de Raciocínio ou, em último caso, gastar um ponto de Inspiração.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Mentais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Mentais — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-mentais-distracao-iii"
+  },
+  "effects": [],
+  "folder": "a49a73b55a0c89b7",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Mentais",
+      "baseName": "Distração",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "127410ce32fc8533",
+  "sort": 6900000,
+  "_key": "!items!127410ce32fc8533"
+}

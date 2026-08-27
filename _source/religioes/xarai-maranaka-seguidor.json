@@ -1,0 +1,60 @@
+{
+  "name": "Maranaka — Seguidor",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-maranaka-seguidor.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Olho do Furacão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate quem estiver no seu caminho. Aprisione almas em meu nome. Viva no caminho da destruição. Profane os Santuário dos meus inimigos. Obliteres os pilares da existência. Aqueles habilidosos com o espectro Vermelho são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Seguidor</h3><p>Autoimolação: Cria uma aura de fogo Infernal que queima seu espírito e aqueles a até 3m de você, drenando 3E por turno. Inimigos próximos queimam, causando X de dano, e explodem ao morrer, causando X de dano (1d6/10 favor). Reze para recarregar.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Maranaka",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-maranaka-seguidor"
+  },
+  "effects": [],
+  "folder": "b8a244eaf0992e46",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Maranaka",
+      "tier": "Seguidor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b9a7e4a4b10ed296",
+  "sort": 6200000,
+  "_key": "!items!b9a7e4a4b10ed296"
+}

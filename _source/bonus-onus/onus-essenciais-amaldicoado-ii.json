@@ -1,0 +1,62 @@
+{
+  "name": "Amaldiçoado II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-essenciais-amaldicoado-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você é o alvo de uma maldição. A força e a intensidade da maldição dependem de quantos pontos você queira aplicar.</p><p>Exemplos:</p><p>• Se você passar adiante um segredo que lhe foi confiado, sua traição irá voltar-se contra você de alguma maneira, (l Ponto)</p><p>• Você gagueja incontrolavelmente ao tentar descrever algo que tenha visto ou ouvido. (2 Pontos)</p><p>• As ferramentas quebram ou não funcionam quando você tenta usá-las. (3 Pontos)</p><p>• Você está condenado a tornar aqueles de quem gosta ou a quem admira em seus inimigos. (4 Pontos)</p><p>• Todos os seus triunfos e realizações acabarão sendo humilhados ou falharão de alguma maneira. (5pt)</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Essenciais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-essenciais-amaldicoado-ii"
+  },
+  "effects": [],
+  "folder": "f825bc1690934101",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Essenciais",
+      "baseName": "Amaldiçoado",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4beacf75980df13d",
+  "sort": 15500000,
+  "_key": "!items!4beacf75980df13d"
+}

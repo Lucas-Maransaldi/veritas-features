@@ -1,0 +1,60 @@
+{
+  "name": "Neferkari — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-neferkari-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Eternos, Celestiais</strong></p><p class=\"vf-dogmas\">Dogmas: “Cure os que precisam. Não ressuscite os mortos. Aqueles habilidosos em Medicina e no espectro Roxo são os mais merecedores do meu favor”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Cura Superior: Suas magias, poções, tratamentos e efeitos que curem são aumentados.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Neferkari",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-neferkari-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "3738a9d9f404badb",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Neferkari",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2fa0ec6e3e5564fc",
+  "sort": 6700000,
+  "_key": "!items!2fa0ec6e3e5564fc"
+}

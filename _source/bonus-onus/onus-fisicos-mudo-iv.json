@@ -1,0 +1,62 @@
+{
+  "name": "Mudo IV",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-fisicos-mudo-iv.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>O seu aparelho fonador não funciona, de modo que você não pode falar. Mas pode se comunicar através de outros meios, por escrita ou sinais. (Um personagem que escolher este defeito pode optar por começar falando Linguagem de Sinais (A escolha), porém ele não poderá ler ou escrever. Isto é uma forma primitiva de soletrar com os dedos disponível para monges vivendo sob votos nobres de silêncio e surdez. Obviamente personagens que usem magias com componentes não poderão executá-las a menos que estejam conjurando-as não verbalmente.)</p><p class=\"vf-cost\"><strong>Ônus — custo IV.</strong> 4 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Físicos",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Físicos — 4 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-fisicos-mudo-iv"
+  },
+  "effects": [],
+  "folder": "43fb7112af9fab91",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Físicos",
+      "baseName": "Mudo",
+      "cost": 4,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "978b1a2d853dfa87",
+  "sort": 11100000,
+  "_key": "!items!978b1a2d853dfa87"
+}

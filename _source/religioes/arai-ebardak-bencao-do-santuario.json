@@ -1,0 +1,60 @@
+{
+  "name": "Ebardak — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-ebardak-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Laicos, Ígneos, Eternos</strong></p><p class=\"vf-dogmas\">Dógmas: “Leia livros e pergaminhos mágicos. Leia almanaques, enciclopédias ou aprenda habilidades Extraclasse. Torne-se um sábio da palavra silenciosa”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Fortificação do Intelecto: Testes feitos para compreender algo, decifrar, traduzir e ações silimares são feitos com vantagem</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Ebardak",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-ebardak-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "7d58cf5993a72b70",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Ebardak",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f0516aad0e0ccd3d",
+  "sort": 2800000,
+  "_key": "!items!f0516aad0e0ccd3d"
+}

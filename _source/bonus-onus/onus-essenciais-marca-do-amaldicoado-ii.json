@@ -1,0 +1,62 @@
+{
+  "name": "Marca do Amaldiçoado II",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-essenciais-marca-do-amaldicoado-ii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você irradia um mal palpável. As pessoas pré dispostas, como a sentirem auras sabem, instintivamente, que a algo de horrível com você e reagem de acordo.</p><p class=\"vf-cost\"><strong>Ônus — custo II.</strong> 2 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Essenciais — 2 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-essenciais-marca-do-amaldicoado-ii"
+  },
+  "effects": [],
+  "folder": "f825bc1690934101",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Essenciais",
+      "baseName": "Marca do Amaldiçoado",
+      "cost": 2,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8330654ed1793833",
+  "sort": 16100000,
+  "_key": "!items!8330654ed1793833"
+}

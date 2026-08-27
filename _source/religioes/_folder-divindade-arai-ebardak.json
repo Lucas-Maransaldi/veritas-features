@@ -1,0 +1,26 @@
+{
+  "name": "Ebardak",
+  "type": "Item",
+  "folder": "4e1acb7b51d9bc55",
+  "sorting": "m",
+  "sort": 1000000,
+  "color": "#735d2f",
+  "description": "Ebardak, divindade do panteão Arai.",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Ebardak"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "7d58cf5993a72b70",
+  "_key": "!folders!7d58cf5993a72b70"
+}

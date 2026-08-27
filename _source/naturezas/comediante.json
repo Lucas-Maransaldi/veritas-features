@@ -1,0 +1,59 @@
+{
+  "name": "Comediante",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/comediante.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O mundo é um lugar doloroso, mas não deixa de ter um lado mais leve. As pessoas ficam doidas se não tiverem algo de que possam rir.</p><p>Você é esse algo - o bobo, palhaço ou comediante, sempre procurando animar qualquer situação. Você odeia a tristeza e a dor, e tenta</p><p>constantemente fazer comque as pessoas esqueçam o lado sombrio da vida.</p><p>A maioria o considera um idiota por causa disso, mas você sabe que o seu modo de ser é o melhor. Às vezes, você faz praticamente</p><p>qualquer coisa para esquecer que a dor existe, sempre há diversas coisas para deixá-lo infeliz. Seu tipo de humor em particular pode variar da sátira espirituosa à comédia vulgar, mas é melhor do que ficar se lastimando por aí, não é? Por outro lado, às vezes você irrita as outras pessoas mas, de qualquer forma, as risadas normalmente o fazem se sentir melhor ... mesmo que apenas por um momento.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere Inspiração quando puder elevar os espíritos daqueles ao seu redor através do humor, especialmente quando você puder escapar das suas próprias dores durante o processo.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "comediante"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Comediante",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "202f14169399ad52",
+  "sort": 1400000,
+  "_key": "!items!202f14169399ad52"
+}

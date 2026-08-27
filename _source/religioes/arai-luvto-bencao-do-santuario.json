@@ -1,0 +1,60 @@
+{
+  "name": "Luvto — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-luvto-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Celestiais, Sereianos Abissais</strong></p><p class=\"vf-dogmas\">Dogmas: “Destrancar fechaduras com sucesso. Ore apenas à noite, de preferência no escuro. Aqueles habilidosos em Furtividade são os que mais merecem meu favor.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Fortificar Furtividade: Você é mais difícil de detectar ganhando bônus de +3 em furtividade e não provoca ruídos enquanto se move.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Luvto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-luvto-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "997d5beeffb34b23",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Luvto",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5876ca518f996e50",
+  "sort": 700000,
+  "_key": "!items!5876ca518f996e50"
+}

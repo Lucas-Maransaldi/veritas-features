@@ -1,0 +1,60 @@
+{
+  "name": "Luneleith — Bênção do Santuário",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-luneleith-bencao-do-santuario.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Celestiais</strong></p><p class=\"vf-dogmas\">Dógmas: “Aprisione almas em meu nome. Explore locais nexus. Pesquise, adquira e crie magias. Reze apenas a noite, de preferência ao ar livre. Celestiais e aqueles habilidosos no espectro Índigo são os mais merecedores do meu favor.”</p><div class=\"vf-divine-feature\"><h3>Bênção do Santuário</h3><p>Criação Mágica: Testes para criação de magias e encantamentos tem bônus de +10%.</p></div></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Luneleith",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-luneleith-bencao-do-santuario"
+  },
+  "effects": [],
+  "folder": "20f8467a5ff8e707",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Luneleith",
+      "tier": "Bênção do Santuário"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c4d01d5636fb68c9",
+  "sort": 3700000,
+  "_key": "!items!c4d01d5636fb68c9"
+}

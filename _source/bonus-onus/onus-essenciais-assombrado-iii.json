@@ -1,0 +1,62 @@
+{
+  "name": "Assombrado III",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/bonus-onus/onus-essenciais-assombrado-iii.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-bonus-onus vf-onus\"><p>Você é assombrado por um fantasma que apenas você (e os médiuns) podem ver e ouvir. Ele o odeia e gosta de tornar a sua vida miserável, insultando-o, censurando-o e distraindo-o, especialmente quando você precisa manter a cabeça fria.</p><p>Ele também possui diversos poderes menores que podem ser usados contra você (cada poder pode ser usado uma vez por sessão): esconder pequenos objetos; fazer os outros sentirem um &quot;arrepio,&quot; deixando-os desconfortáveis na sua presença; gerar um zumbido alto no seu ouvido ou no dos outros; mover um pequeno objeto, como uma pena ou uma faca; quebrar objetos frágeis como uma garrafa ou um espelho; fazer com que você tropece ou fazer ruídos estranhos como o de correntes sendo arrastadas.</p><p>Gritar para o fantasma às vezes pode afugentá-lo, mas causará estranheza em quem estiver perto de você. Geralmente, o Narrador interpretará o fantasma enquanto ele tenta tomar as coisas mais frustrantes para você.</p><p class=\"vf-cost\"><strong>Ônus — custo III.</strong> 3 pontos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Ônus Essenciais",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Ônus Essenciais — 3 pontos",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "onus-essenciais-assombrado-iii"
+  },
+  "effects": [],
+  "folder": "f825bc1690934101",
+  "flags": {
+    "veritas-features": {
+      "category": "bonus-onus",
+      "kind": "Ônus",
+      "group": "Essenciais",
+      "baseName": "Assombrado",
+      "cost": 3,
+      "adaptation": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "623af2d37df0cab3",
+  "sort": 15900000,
+  "_key": "!items!623af2d37df0cab3"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Bon Vivant",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/naturezas/bon-vivant.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-natureza\"><p>O Bon Vivant sabe que a vida — e a não-vida se o caber — é superficial e sem sentido. Como tal, o Bon Vivant decide aproveitar seu tempo na Véritas. O Bon Vivant não é necessariamente irresponsável. Em vez disso, ela é simplesmente predisposto a ter um bom tempo ao longo do caminho. A maioria dos Bon Vivants têm baixa avaliação em Autocontrole, como eles são tão dados em excesso. Hedonistas, sibaritas e</p><p>diletantes são todos exemplos do Arquétipo Bon Vivant. Um personagem Bon Vivant pode procriar uma ninhada de crias bajuladoras, ou ele pode gastar seu tempo empanturrando-se ingerindo comidas de vários reinos ou se drogar ate quase morrer.</p><p class=\"vf-inspiration\"><strong>Recuperação de Inspiração.</strong> Recupere um ponto Inspiração sempre que você realmente se divertir e pode expressar plenamente sua exaltação. Por opção do Narrador, um desvario particularmente fabuloso pode render múltiplos pontos de Inspiração.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Naturezas Psicológicas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Natureza Psicológica",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bon-vivant"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "veritas-features": {
+      "category": "natureza-psicologica",
+      "originalName": "Bon Vivant",
+      "variation": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a7d272c6be543452",
+  "sort": 300000,
+  "_key": "!items!a7d272c6be543452"
+}
