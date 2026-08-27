@@ -1,0 +1,60 @@
+{
+  "name": "Lamensur",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-lamensur.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: –</strong></p><p class=\"vf-dogmas\">Dogmas: “Seja o melhor. Se puder diminuir ou humilhar alguém, faça. Esteja sempre no topo; se não estiver, tome o lugar de quem esteja. Reze apenas em lugares de luxo. Não se deixe enganar ou ludibriar. Aqueles com poder e influência altos são os mais merecedores do meu favor.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Lamensur",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-lamensur"
+  },
+  "effects": [],
+  "folder": "8271b90a6c4f6731",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Lamensur",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0bb8fbe0cca247aa",
+  "sort": 14100000,
+  "_key": "!items!0bb8fbe0cca247aa"
+}

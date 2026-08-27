@@ -1,0 +1,60 @@
+{
+  "name": "Luvto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-luvto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Celestiais, Sereianos Abissais</strong></p><p class=\"vf-dogmas\">Dogmas: “Destrancar fechaduras com sucesso. Ore apenas à noite, de preferência no escuro. Aqueles habilidosos em Furtividade são os que mais merecem meu favor.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Luvto",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-luvto"
+  },
+  "effects": [],
+  "folder": "997d5beeffb34b23",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Luvto",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c274819d3238fcc3",
+  "sort": 900000,
+  "_key": "!items!c274819d3238fcc3"
+}

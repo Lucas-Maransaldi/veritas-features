@@ -1,0 +1,60 @@
+{
+  "name": "Amona",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-amona.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: criaturas vivas</strong></p><p><strong>Divindade inicial para: Eternos</strong></p><p class=\"vf-dogmas\">Dogmas: “Matar os mortos-vivos. Nunca convoque mortos-vivos ou torne-se um deles. Aqueles habilidosos em magias de restauração e purificação são os que mais merecem meu favor.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Amona",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-amona"
+  },
+  "effects": [],
+  "folder": "000b5f98e4270833",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Amona",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "90c7a0709aed39b3",
+  "sort": 500000,
+  "_key": "!items!90c7a0709aed39b3"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Fawe",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-fawe.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Etheris</strong></p><p class=\"vf-dogmas\">Dogmas: “Obtenha conhecimento dracônico. Estude a Primeira Era. Torne-se um Vinculado Etheris. Aqueles da Ordem do Vínculo e os habilidosos nas artes elementais são os mais merecedores do meu favor.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Fawe",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-fawe"
+  },
+  "effects": [],
+  "folder": "d7537365dfbf2bd9",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Fawe",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "46457184a9194686",
+  "sort": 9700000,
+  "_key": "!items!46457184a9194686"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Ebardak",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-ebardak.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Laicos, Ígneos, Eternos</strong></p><p class=\"vf-dogmas\">Dógmas: “Leia livros e pergaminhos mágicos. Leia almanaques, enciclopédias ou aprenda habilidades Extraclasse. Torne-se um sábio da palavra silenciosa”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Ebardak",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-ebardak"
+  },
+  "effects": [],
+  "folder": "7d58cf5993a72b70",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Ebardak",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "294b4f9bb5664c90",
+  "sort": 3700000,
+  "_key": "!items!294b4f9bb5664c90"
+}

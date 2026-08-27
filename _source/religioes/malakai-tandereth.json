@@ -1,0 +1,60 @@
+{
+  "name": "Tandereth",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-tandereth.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: –</strong></p><p class=\"vf-dogmas\">Dogmas: “Sempre tenha algo igual ou superior ao das pessoas ao seu redor. Procure sempre fazer as mesmas coisas que seus companheiros. Use sempre os pertences dos que o cercam. Relacione-se com pessoas comprometidas. Tente sempre roubar a felicidade dos à sua volta.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Tandereth",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-tandereth"
+  },
+  "effects": [],
+  "folder": "ac74cbe18db68662",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Tandereth",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1efe355000adc942",
+  "sort": 15300000,
+  "_key": "!items!1efe355000adc942"
+}

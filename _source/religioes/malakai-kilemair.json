@@ -1,0 +1,60 @@
+{
+  "name": "Kilemair",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-kilemair.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: –</strong></p><p class=\"vf-dogmas\">Dogmas: “Se brilha, vale algo, pegue. Nunca esteja com sua algibeira vazia. Seja aquele com maior poder aquisitivo no seu meio. Nunca dispense uma oportunidade de obter mais riqueza. Não empreste dinheiro de maneira nenhuma, porém sempre que puder aceite emprestado.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Kilemair",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-kilemair"
+  },
+  "effects": [],
+  "folder": "6caafc8faf77130d",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Kilemair",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6195bd7cd0259b62",
+  "sort": 14500000,
+  "_key": "!items!6195bd7cd0259b62"
+}

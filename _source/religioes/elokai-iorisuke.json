@@ -1,0 +1,60 @@
+{
+  "name": "Iorisuke",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-iorisuke.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Laicos</strong></p><p class=\"vf-dogmas\">Dogmas: “Reze para aceitar um Pacto e cumpri-lo conforme escrito dentro do prazo estipulado. Nunca quebre ou ignore meus Pactos. Nunca quebre seus pactos ou promessas. Tenha honra em sua palavra.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Iorisuke",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-iorisuke"
+  },
+  "effects": [],
+  "folder": "2e816a93d88f47f3",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Iorisuke",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "36b8b3ccd6faf7fd",
+  "sort": 10900000,
+  "_key": "!items!36b8b3ccd6faf7fd"
+}

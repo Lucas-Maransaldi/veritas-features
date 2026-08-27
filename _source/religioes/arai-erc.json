@@ -1,0 +1,60 @@
+{
+  "name": "Erc",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-erc.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Naturais, Eternos, Ígneos</strong></p><p class=\"vf-dogmas\">Dogmas: “Explore novos locais. Encontre as estatuetas de pedra de Véritas. Colha os frutos da natureza. Reze ao ar livre.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Erc",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-erc"
+  },
+  "effects": [],
+  "folder": "8256b4b9b52f714d",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Erc",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "93804c334fc43b79",
+  "sort": 2900000,
+  "_key": "!items!93804c334fc43b79"
+}

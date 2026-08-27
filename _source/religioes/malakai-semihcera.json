@@ -1,0 +1,60 @@
+{
+  "name": "Semihcera",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-semihcera.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Bruxo</strong></p><p class=\"vf-dogmas\">Dogmas: “Mate quem estiver no caminho da sua vingança. Nunca pare até fazer quem te deve pagar. Mova seus pés e terras até ter sua retribuição. Sempre faça justiça com as próprias mãos. Não leve desaforo para casa. Não se deixe ser desrespeitado.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Semihcera",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-semihcera"
+  },
+  "effects": [],
+  "folder": "2e3f3ffae019e4da",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Semihcera",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a72e72786d265b99",
+  "sort": 12900000,
+  "_key": "!items!a72e72786d265b99"
+}

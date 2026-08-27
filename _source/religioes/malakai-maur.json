@@ -1,0 +1,60 @@
+{
+  "name": "Maur",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-maur.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Preguiçoso&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Deixe sempre para depois aquilo que pode realizar agora. Nunca faça algo se não for estritamente necessário. Não descanse menos que 8 horas. Se alguém puder fazer seu trabalho, deixe que o faça.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Maur",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-maur"
+  },
+  "effects": [],
+  "folder": "7c742a05a4c2b40e",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Maur",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f2542abf189bfdcc",
+  "sort": 13300000,
+  "_key": "!items!f2542abf189bfdcc"
+}

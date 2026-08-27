@@ -1,0 +1,60 @@
+{
+  "name": "Sarina",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/elokai-sarina.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Criaturas capazes de sonhar</strong></p><p><strong>Divindade inicial para: Celestiais</strong></p><p class=\"vf-dogmas\">Dogmas: “Testemunhe a morte daqueles sob seus feitiços de influência mental. Mate pessoas enquanto dormem. Durma para rezar. Aqueles habilidosos no espectro Azul e os que fazem parte dos Andarilhos Invisuais são os mais merecedores do meu favor.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Elokai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Elokai — Sarina",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "elokai-sarina"
+  },
+  "effects": [],
+  "folder": "a0902de03678171a",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Elokai",
+      "deity": "Sarina",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b169655c961f305a",
+  "sort": 10500000,
+  "_key": "!items!b169655c961f305a"
+}

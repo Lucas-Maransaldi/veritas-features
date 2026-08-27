@@ -1,0 +1,60 @@
+{
+  "name": "Narin",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/arai-narin.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: todos</strong></p><p><strong>Divindade inicial para: Naturais</strong></p><p class=\"vf-dogmas\">Dogmas: “Explore novos lugares arborizados. Colha ervas e plante árvores. Nunca faça mal a flora alguma. Reze somente ao ar livre envolto por florestas ou bosques. Os Naturais e Troca peles são os mais dignos do meu favor”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Arai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arai — Narin",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arai-narin"
+  },
+  "effects": [],
+  "folder": "684787384c060ffd",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Arai",
+      "deity": "Narin",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ef830c952fea94f5",
+  "sort": 2500000,
+  "_key": "!items!ef830c952fea94f5"
+}

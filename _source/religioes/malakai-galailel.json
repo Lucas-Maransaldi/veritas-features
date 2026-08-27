@@ -1,0 +1,60 @@
+{
+  "name": "Galailel",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-galailel.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: &quot;Compulsão&quot;, &quot;Viciado&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Tudo tem que ser ao máximo. Nunca coma menos que duas vezes o seu necessário. Sempre tenha dois de tudo que puder. Acumule o máximo de coisas que estiver ao seu dispor. Não se contente com migalhas de sentimentos. Tenha mais de um amante. Nunca reprima ou negue seus desejos. Reze sacrificando no mínimo 5 coisas médias.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Galailel",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-galailel"
+  },
+  "effects": [],
+  "folder": "4f313cb4f4b0843c",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Galailel",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ffe8ef2b2c5a8bbf",
+  "sort": 14900000,
+  "_key": "!items!ffe8ef2b2c5a8bbf"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Kirana",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/malakai-kirana.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Troca-Peles, &quot;Brigão&quot;, &quot;Confusão&quot;</strong></p><p class=\"vf-dogmas\">Dogmas: “Entre em Frenesi. Deixe a besta assumir o controle. Desprenda-se de todo pensamento racional e raciocínio. Seja movido unicamente pela raiva, fome ou medo. Os membros do Bando Frenesi e aqueles que possuem a Licantropia são os mais merecedores do meu favor.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Malakai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Malakai — Kirana",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "malakai-kirana"
+  },
+  "effects": [],
+  "folder": "7d1dacdf8eb4419d",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Malakai",
+      "deity": "Kirana",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ec3f71c2eb5c6f1d",
+  "sort": 13700000,
+  "_key": "!items!ec3f71c2eb5c6f1d"
+}

@@ -107,13 +107,14 @@ const tierLabels = new Map([["Bênção do Santuário", "B"], ["Seguidor", "S"],
 function svgFor(deity, tier) {
   const [background, accent] = pantheonColors.get(deity.pantheon);
   const initials = deity.name.split(/\s+/).map(word => word[0]).join("").slice(0, 2).toLocaleUpperCase("pt-BR");
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="${escapeHtml(`${deity.name} — ${tier}`)}">
+  const badge = tier ? `<rect x="44" y="7" width="13" height="15" rx="4" fill="#211c25" stroke="${accent}"/>
+  <text x="50.5" y="18" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="${accent}">${tierLabels.get(tier)}</text>` : "";
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="${escapeHtml(tier ? `${deity.name} — ${tier}` : deity.name)}">
   <rect x="2" y="2" width="60" height="60" rx="12" fill="${background}" stroke="${accent}" stroke-width="3"/>
   <path d="${pantheonMotifs.get(deity.pantheon)}" fill="none" stroke="${accent}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".34"/>
   <circle cx="30" cy="32" r="15" fill="${background}" stroke="${accent}" stroke-width="2"/>
   <text x="30" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="${accent}">${escapeHtml(initials)}</text>
-  <rect x="44" y="7" width="13" height="15" rx="4" fill="#211c25" stroke="${accent}"/>
-  <text x="50.5" y="18" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="${accent}">${tierLabels.get(tier)}</text>
+  ${badge}
 </svg>
 `;
 }
@@ -149,15 +150,17 @@ for ( const [deityIndex, deity] of deities.entries() ) {
   };
   await writeFile(resolve(sourceDir, `_folder-divindade-${slugify(deity.pantheon)}-${slugify(deity.name)}.json`), `${JSON.stringify(folder, null, 2)}\n`, "utf8");
 
-  for ( const feature of deity.features ) {
+  const generatedFeatures = [{ tier: null, paragraphs: [] }, ...deity.features];
+  for ( const feature of generatedFeatures ) {
     sort += 100000;
-    const displayName = `${deity.name} — ${feature.tier}`;
+    const displayName = feature.tier ? `${deity.name} — ${feature.tier}` : deity.name;
     const uniqueKey = `${deity.pantheon}:${displayName}`;
     const slug = slugify(uniqueKey);
     const itemId = idFor(uniqueKey);
     const dogmas = deity.dogmas.map(paragraph => `<p class="vf-dogmas">${escapeHtml(paragraph)}</p>`).join("");
     const benefit = feature.paragraphs.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join("");
-    const description = `<section class="vf-religiao"><p><strong>${escapeHtml(deity.eligibility)}</strong></p><p><strong>${escapeHtml(deity.initial)}</strong></p>${dogmas}<div class="vf-divine-feature"><h3>${escapeHtml(feature.tier)}</h3>${benefit}</div></section>`;
+    const featureBlock = feature.tier ? `<div class="vf-divine-feature"><h3>${escapeHtml(feature.tier)}</h3>${benefit}</div>` : "";
+    const description = `<section class="vf-religiao"><p><strong>${escapeHtml(deity.eligibility)}</strong></p><p><strong>${escapeHtml(deity.initial)}</strong></p>${dogmas}${featureBlock}</section>`;
     const item = {
       name: displayName, type: "feat", img: `modules/veritas-features/assets/religioes/${slug}.svg`,
       system: {
@@ -168,7 +171,7 @@ for ( const [deityIndex, deity] of deities.entries() ) {
         activities: {}, enchantment: null, identifier: slug
       },
       effects: [], folder: deityFolderId,
-      flags: { "veritas-features": { category: "religiao", pantheon: deity.pantheon, deity: deity.name, tier: feature.tier } },
+      flags: { "veritas-features": { category: "religiao", pantheon: deity.pantheon, deity: deity.name, tier: feature.tier ?? "Divindade" } },
       _stats: { coreVersion: "13.351", systemId: "dnd5e", systemVersion: "5.3.3", createdTime: 0, modifiedTime: 0, lastModifiedBy: null },
       ownership: { default: 0 }, _id: itemId, sort, _key: `!items!${itemId}`
     };
@@ -177,4 +180,4 @@ for ( const [deityIndex, deity] of deities.entries() ) {
   }
 }
 
-console.log(`Geradas ${deities.length * 3} features para ${deities.length} divindades em 4 panteões.`);
+console.log(`Geradas ${deities.length * 4} features para ${deities.length} divindades em 4 panteões.`);

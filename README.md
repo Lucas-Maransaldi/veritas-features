@@ -31,7 +31,7 @@ Adicionar recursos customizados e automações do sistema Veritas, mantendo as f
 - **Veritas: Naturezas Psicológicas**: 48 features descritivas baseadas em `naturezas.md`, cada uma com seu próprio ícone SVG.
 - **Veritas: Antecedentes**: 45 features baseadas em `antecedentes.md`, organizadas em nove pastas e separadas por intensidade de I a V.
 - **Veritas: Bônus e Ônus**: 166 features baseadas em `bonus-onus.md`, organizadas por natureza e categoria, com cada custo disponível separadamente.
-- **Veritas: Religiões**: 120 features de 40 divindades baseadas em `religioes.md`, organizadas por panteão e divindade.
+- **Veritas: Religiões**: 160 features de 40 divindades baseadas em `religioes.md`, organizadas por panteão e divindade. Cada divindade possui uma feature descritiva e três benefícios (`Bênção`, `Seguidor` e `Devoto`).
 
 Para reconstruir o compêndio depois de editar o documento-fonte:
 

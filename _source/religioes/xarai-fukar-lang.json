@@ -1,0 +1,60 @@
+{
+  "name": "Fukar'Lang",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/religioes/xarai-fukar-lang.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-religiao\"><p><strong>Pode seguir esta divindade: Todos</strong></p><p><strong>Divindade inicial para: Igneos, Etheris</strong></p><p class=\"vf-dogmas\">Dogmas: “Crie e aprimore armas e armaduras. Estude e pesquise sobre arquitetura, construções e constructos. Reze perto do fogo. Não desrespeite os dragões. Os Igneos e os habilidosos com magias Verde e Vermelha são os mais merecedores do meu favor.”</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Religiões: Xarai",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Xarai — Fukar'Lang",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "xarai-fukar-lang"
+  },
+  "effects": [],
+  "folder": "9993c2638837d226",
+  "flags": {
+    "veritas-features": {
+      "category": "religiao",
+      "pantheon": "Xarai",
+      "deity": "Fukar'Lang",
+      "tier": "Divindade"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "65678f935bfb2bba",
+  "sort": 6500000,
+  "_key": "!items!65678f935bfb2bba"
+}
