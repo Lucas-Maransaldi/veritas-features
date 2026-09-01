@@ -1,0 +1,78 @@
+{
+  "name": "Arco Médio",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/arco-medio.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>30po</dd><dt>Dano</dt><dd>1d6</dd><dt>Alcance</dt><dd>30/115m</dd><dt>Crítico</dt><dd>2.5x</dd><dt>Peso</dt><dd>1Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Man 1, Int 1</p><p>Este arco é a média entre o arco curto e o longo composto, apresentando movimentos de mobilidade e também combate corpo a corpo.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Pode bater com o arco a inimigos corpo a corpo sem penalidades.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Desengajar ou Disparada podem ser usados com ação Bônus(1pa).</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Flechas especiais tem eficiência maior de 50%.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Acrobacias com o arco tem vantagens e logo em seguida causam 1d6 de dano adicional.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arco-medio"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Arco Médio",
+      "subtype": null,
+      "weapon": {
+        "cost": "30po",
+        "damage": "1d6",
+        "range": "30/115m",
+        "critical": "2.5x",
+        "weight": "1Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "01e87f8390ffc7b3",
+  "sort": 3200000,
+  "_key": "!items!01e87f8390ffc7b3"
+}

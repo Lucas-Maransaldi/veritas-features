@@ -1,0 +1,78 @@
+{
+  "name": "Leque da Tempestade",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/leque-da-tempestade.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>75po</dd><dt>Dano</dt><dd>Nível</dd><dt>Alcance</dt><dd>4.5m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>0.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Car 1, Sab 1</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Ao abanar o leque na direção de seu inimigo desfere uma rajada de vento rápida que o empurra 1.5M na direção oposta a sua causando dano cortante igual ao seu nível.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> você adiciona 1D6 de dano de vento a cada nível de aprimoramento.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> cada rolagem máxima de dano ou critico conjura um raio no alvo que adiciona mais 6D6 dano elétrico em uma área de 3m.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "leque-da-tempestade"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Leque da Tempestade",
+      "subtype": null,
+      "weapon": {
+        "cost": "75po",
+        "damage": "Nível",
+        "range": "4.5m",
+        "critical": "2x",
+        "weight": "0.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "1"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6bba76bd0252b9cc",
+  "sort": 1300000,
+  "_key": "!items!6bba76bd0252b9cc"
+}

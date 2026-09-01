@@ -1,0 +1,78 @@
+{
+  "name": "Flauta",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/flauta.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>15po</dd><dt>Dano</dt><dd>1d4</dd><dt>Alcance</dt><dd>1.5m</dd><dt>Crítico</dt><dd>4x</dd><dt>Peso</dt><dd>0.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Car 1, Int 1</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Você consegue tocar a Melodia do _Incomodo_ que da um dano sónico em uma área de 3M a sua volta, 1D4 por Maestria.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Suas magias que envolvem palavras como único componente podem ser conjurada enquanto toca uma melodia.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> toca melodia _Elevação_ que aumenta todos os status positivos provenientes de suas musicas.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Aprende a melodia _Final_ que consistem em quem estiver sobe efeito negativos de sua música pararem jogarem quaisquer coisas que estiverem às mãos e aplaudirem durante 1D4 rodadas.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "flauta"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Flauta",
+      "subtype": null,
+      "weapon": {
+        "cost": "15po",
+        "damage": "1d4",
+        "range": "1.5m",
+        "critical": "4x",
+        "weight": "0.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "eedb92db90f18d18",
+  "sort": 1000000,
+  "_key": "!items!eedb92db90f18d18"
+}

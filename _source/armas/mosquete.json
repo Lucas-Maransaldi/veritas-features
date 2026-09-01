@@ -1,0 +1,78 @@
+{
+  "name": "Mosquete",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/mosquete.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>500po</dd><dt>Dano</dt><dd>1d12</dd><dt>Alcance</dt><dd>6/36m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>2Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Car 1, Int 1</p><p>Esse rifle de precisão consegue desferir tiros potentes quanto maior a distância entre o atirador e o alvo além de na sua ponta ter uma lâmina para caso algum avo chegue a distância curta.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Ataque corpo a corpo causa 1d6 de dano cortante sem penalidades.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> O dano do tiro causa de 1d6 a 1d12 a cada 3 metros em diante.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Ter vantagem no ataque causa dano extra igual a metade do nível.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Consegue atirar até duas vezes antes de recarregar.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "mosquete"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Mosquete",
+      "subtype": null,
+      "weapon": {
+        "cost": "500po",
+        "damage": "1d12",
+        "range": "6/36m",
+        "critical": "2x",
+        "weight": "2Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6f14bb05d73f0608",
+  "sort": 3900000,
+  "_key": "!items!6f14bb05d73f0608"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Armaduras e Acessórios",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": "#28485a",
+  "description": "Encantamentos para armaduras e acessórios.",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "194836d922fc3ab4",
+  "_key": "!folders!194836d922fc3ab4"
+}

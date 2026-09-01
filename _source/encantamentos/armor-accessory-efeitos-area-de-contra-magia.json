@@ -1,0 +1,60 @@
+{
+  "name": "Área de Contra Magia",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/armor-accessory-efeitos-area-de-contra-magia.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 2</p><p>Remove a resistência mágica, ou concede vulnerabilidade a magia em inimigos adjascentes.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armaduras e Acessórios — Efeitos</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armaduras e Acessórios",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 2",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "armor-accessory-efeitos-area-de-contra-magia"
+  },
+  "effects": [],
+  "folder": "2287f306d8bc591c",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Efeitos",
+      "enchantmentLevel": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b1c9111e9e6453d5",
+  "sort": 5600000,
+  "_key": "!items!b1c9111e9e6453d5"
+}

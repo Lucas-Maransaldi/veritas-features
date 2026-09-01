@@ -1,0 +1,78 @@
+{
+  "name": "Bumerangue — Concussão",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/bumerangue-concussao.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>12po</dd><dt>Dano</dt><dd>1d4</dd><dt>Alcance</dt><dd>18/32m</dd><dt>Crítico</dt><dd>4x</dd><dt>Peso</dt><dd>2Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Car 1, Sab 1</p><p>Bumerangue de Concussão, com propriedade de retorno. Ao final do seu turno, a arma estará de volta em sua mão, a menos que algo a impeça.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Consegue ser utilizados como arma corpo a corpo.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> A cada ataque pode acertar até 3 vezes o mesmo alvo ou 3 diferentes na área.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Bumerangue de Concussão pode ser arremessado em linha reta emburrando todos os alvos e os unindo no final da linha.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Críticos de Concussão atordoam o alvo.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Após acertar pelo menos um alvo recebe vantagem em rolagens de acrobacia.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Dano de Concussão ignora resistência.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bumerangue-concussao"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Bumerangue",
+      "subtype": "Concussão",
+      "weapon": {
+        "cost": "12po",
+        "damage": "1d4",
+        "range": "18/32m",
+        "critical": "4x",
+        "weight": "2Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "1"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e4b2c3234a8908f1",
+  "sort": 3600000,
+  "_key": "!items!e4b2c3234a8908f1"
+}

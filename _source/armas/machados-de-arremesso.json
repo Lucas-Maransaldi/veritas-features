@@ -1,0 +1,78 @@
+{
+  "name": "Machados de Arremesso",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/machados-de-arremesso.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>40po</dd><dt>Dano</dt><dd>1d6/6</dd><dt>Alcance</dt><dd>6/18m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>2/2Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> For 1, Man 1, Rac 1</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "machados-de-arremesso"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Machados de Arremesso",
+      "subtype": null,
+      "weapon": {
+        "cost": "40po",
+        "damage": "1d6/6",
+        "range": "6/18m",
+        "critical": "2x",
+        "weight": "2/2Kg",
+        "attributes": {
+          "For": "1",
+          "Des": "-",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a0f2374ee221bc29",
+  "sort": 3800000,
+  "_key": "!items!a0f2374ee221bc29"
+}

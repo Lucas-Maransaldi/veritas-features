@@ -1,0 +1,78 @@
+{
+  "name": "Chicote de Cavalos",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/chicote-de-cavalos.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>30po</dd><dt>Dano</dt><dd>2d6</dd><dt>Alcance</dt><dd>1.5m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>0.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Man 1, Int 1</p><p>Cada vez que o portador deste chicote disfere um acerto critico em seu oponente ele o coloca sob seu controle Durante uma rodada o forçando a realizar certas ações de acordo com o nível de Maestria:</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Ações simples que não ponha a vida do alvo em risco, correr, sentar, pular…</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Ações envolvendo combate, largar armas, atacar aliados…</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Qualquer tipo de ação que o alvo possa realizar durante sua rodada.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "chicote-de-cavalos"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Chicote de Cavalos",
+      "subtype": null,
+      "weapon": {
+        "cost": "30po",
+        "damage": "2d6",
+        "range": "1.5m",
+        "critical": "2x",
+        "weight": "0.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7ab04115fa4864e6",
+  "sort": 600000,
+  "_key": "!items!7ab04115fa4864e6"
+}

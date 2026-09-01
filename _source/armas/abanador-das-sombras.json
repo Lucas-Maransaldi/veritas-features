@@ -1,0 +1,78 @@
+{
+  "name": "Abanador das Sombras",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/abanador-das-sombras.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>75po</dd><dt>Dano</dt><dd>2d6</dd><dt>Alcance</dt><dd>6m</dd><dt>Crítico</dt><dd>3x</dd><dt>Peso</dt><dd>2.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Car 1, Int 1</p><p>Abanadores especiais usados pelos mestres das sombras.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Ao desferir um abano em linha reta de até 6m causa dano em todos que estejam projetando sombra na área afetada, causando 2D6 dano Necrótico.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Tem a capacidade de sugar toda a luz num raio de 6 metros como ação bônus.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Consegue viajar nas sombras que possa ver ate 18 metros.</p><table class=\"vf-weapon-recipes\"><tbody><tr><td>APRIMORAMENTO</td><td>RECEITA</td><td>ITEM ESPECIAL</td></tr><tr><td>0</td><td>Madeira(C) × 7, Metal(I) × 3</td><td>Sombra – (C, Transcendental, Necrótico) ND (1) × 1</td></tr><tr><td>+1</td><td>Metal(C) × 3, Metal(I) × 5, Gema(I) × 2</td><td>Sombra – (I, Transcendental, Necrótico) ND (5) × 3</td></tr><tr><td>+2</td><td>Metal(R) × 8, Gema(R) × 2</td><td>Sombra – (R, Transcendental, Necrótico) ND (10) × 4</td></tr><tr><td>+3</td><td>Metal(R) × 2, Metal(MR) × 4, Gema(MR) × 4</td><td>Sombra – (MR, Transcendental, Necrótico) ND (15) × 1</td></tr><tr><td>+4</td><td>Metal(MR) × 2, Metal(L) × 3, Gema(L) × 5</td><td>Sombra – (L, Transcendental, Necrótico) ND (20) × 6</td></tr><tr><td>+5</td><td>Metal(A) × 1, Gema(L) × 6</td><td>Sombra – (A, Transcendental, Necrótico) ND (25) × 8</td></tr></tbody></table></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "abanador-das-sombras"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Abanador das Sombras",
+      "subtype": null,
+      "weapon": {
+        "cost": "75po",
+        "damage": "2d6",
+        "range": "6m",
+        "critical": "3x",
+        "weight": "2.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a09686b2a73c92d3",
+  "sort": 100000,
+  "_key": "!items!a09686b2a73c92d3"
+}

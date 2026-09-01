@@ -1,0 +1,78 @@
+{
+  "name": "Cajado Xamãnico",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/cajado-xamanico.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>20po</dd><dt>Dano</dt><dd>2d6</dd><dt>Alcance</dt><dd>6m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>1Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Man 1, Sab 1</p><p>Um cajado simples para o auxílio de magias da natureza. Ao possuir o mesmo passivamente adquire +1 nos teste de afinidade de Animais e Plantas.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Suas curas são fortalecidas aumentando a cura em 2/Aprimoramento.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Ganha a habilidade de saber sempre a direção certa para se achar comida ou água e com uma ação purifica-la.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Magias de Proteção suportam 50% a mais de dano.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Pode usar toda sua ação para subir em seu cajado e deslizar até 9m de distancia bem rápido sem levar ataque de oportunidade.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Consegue conjurar uma planta ou um animal adicional.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "cajado-xamanico"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Cajado Xamãnico",
+      "subtype": null,
+      "weapon": {
+        "cost": "20po",
+        "damage": "2d6",
+        "range": "6m",
+        "critical": "2x",
+        "weight": "1Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "1"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "15d0553729053f89",
+  "sort": 400000,
+  "_key": "!items!15d0553729053f89"
+}

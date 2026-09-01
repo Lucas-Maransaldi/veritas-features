@@ -1,0 +1,26 @@
+{
+  "name": "Drenar",
+  "type": "Item",
+  "folder": "68f40d4196212d3f",
+  "sorting": "a",
+  "sort": 400000,
+  "color": "#5a2929",
+  "description": "Drenar — Armas.",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "weapon",
+      "enchantmentCategory": "Drenar"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "90abb4cf3ffa243f",
+  "_key": "!folders!90abb4cf3ffa243f"
+}

@@ -44,3 +44,46 @@
 .vf-religiao .vf-dogmas {
   font-style: italic;
 }
+
+.vf-weapon-stats {
+  display: grid;
+  grid-template-columns: repeat(5, auto 1fr);
+  gap: 0.25rem 0.5rem;
+  margin: 0 0 0.75rem;
+}
+
+.vf-weapon-stats dt,
+.vf-weapon-stats dd {
+  margin: 0;
+}
+
+.vf-weapon-stats dt {
+  font-weight: 700;
+}
+
+.vf-weapon-attributes {
+  margin-block: 0 0.75rem;
+}
+
+.vf-weapon-mastery .vf-mastery {
+  padding: 0.4rem 0.6rem;
+  border-inline-start: 3px solid var(--vf-color-primary);
+  background: color-mix(in srgb, var(--vf-color-primary) 9%, transparent);
+}
+
+.vf-weapon-recipes {
+  width: 100%;
+}
+
+.vf-enchantment .vf-enchantment-level {
+  margin-block: 0 0.75rem;
+  padding: 0.5rem 0.7rem;
+  border-inline-start: 3px solid var(--vf-color-accent);
+  background: color-mix(in srgb, var(--vf-color-accent) 10%, transparent);
+}
+
+.vf-enchantment .vf-enchantment-target {
+  margin-block-start: 0.75rem;
+  font-size: 0.9em;
+  opacity: 0.8;
+}

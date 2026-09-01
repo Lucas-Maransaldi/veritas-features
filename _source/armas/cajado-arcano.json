@@ -1,0 +1,78 @@
+{
+  "name": "Cajado Arcano",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/cajado-arcano.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>20po</dd><dt>Dano</dt><dd>1d6</dd><dt>Alcance</dt><dd>4.5m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>2Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Con 1, Man 1, Int 1</p><p>Este cajado serve de foco para suas magias dispensando o uso de componentes mágicos de raridade até comum.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> cada vez que acertar um ataque pode adicionar um pouco de sua essência através do cajado para ampliar seu poder aumentando o dano em 1D6 a cada 3 níveis, e o transformando em dano de Força.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> sempre que um inimigo o for acertar com um golpe ou magia, você pode gastar essência para criar um escudo esférico de força a sua voltar e negar o ataque.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> é possível usar sua ação para com uma jogada de ataque arremessar o cajado em um determinado ponto num raio de 9M, logo após usar sua ação bônus para lançar uma magia que sairá dele. Nas rodadas seguintes suas magias podem ser lançadas dele se ainda estiverem a uma distancia de até 9M.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> queimando 3+ pontos de essência você ganhar telecinese de 20KG/por pontos usados, com duração de 5 minutos/Modificador de Raciocínio.</p><table class=\"vf-weapon-recipes\"><tbody><tr><td>APRIMORAMENTO</td><td>RECEITA</td><td>ITEM ESPECIAL</td></tr><tr><td>0</td><td>Madeira(C) × 7, Metal(I) × 3</td><td>Sombra – (C, Transcendental, Necrótico) ND (1) × 1</td></tr><tr><td>+1</td><td>Metal(C) × 3, Metal(I) × 5, Gema(I) × 2</td><td>Sombra – (I, Transcendental, Necrótico) ND (5) × 3</td></tr><tr><td>+2</td><td>Metal(R) × 8, Gema(R) × 2</td><td>Sombra – (R, Transcendental, Necrótico) ND (10) × 4</td></tr><tr><td>+3</td><td>Metal(R) × 2, Metal(MR) × 4, Gema(MR) × 4</td><td>Sombra – (MR, Transcendental, Necrótico) ND (15) × 1</td></tr><tr><td>+4</td><td>Metal(MR) × 2, Metal(L) × 3, Gema(L) × 5</td><td>Sombra – (L, Transcendental, Necrótico) ND (20) × 6</td></tr><tr><td>+5</td><td>Metal(A) × 1, Gema(L) × 6</td><td>Sombra – (A, Transcendental, Necrótico) ND (25) × 8</td></tr></tbody></table></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "cajado-arcano"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Cajado Arcano",
+      "subtype": null,
+      "weapon": {
+        "cost": "20po",
+        "damage": "1d6",
+        "range": "4.5m",
+        "critical": "2x",
+        "weight": "2Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "-",
+          "Con": "1",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3d3c38e83b85f8f2",
+  "sort": 200000,
+  "_key": "!items!3d3c38e83b85f8f2"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Fogo",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/weapon-dano-elemental-fogo.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 1</p><p>Causa 1d6 adicional por aprimoramento de dano do elemento.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armas — Dano Elemental</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 1",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "weapon-dano-elemental-fogo"
+  },
+  "effects": [],
+  "folder": "c2dff0a87af1aa58",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "weapon",
+      "enchantmentCategory": "Dano Elemental",
+      "enchantmentLevel": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cff76f8025ab1ae4",
+  "sort": 10800000,
+  "_key": "!items!cff76f8025ab1ae4"
+}

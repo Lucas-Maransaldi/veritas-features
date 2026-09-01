@@ -1,0 +1,60 @@
+{
+  "name": "Deteriorar",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/armor-accessory-efeitos-deteriorar.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 5</p><p>Criaturas vivas adjascente ao portador recebem 4-8-16-32-40 de dano ácido por turno.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armaduras e Acessórios — Efeitos</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armaduras e Acessórios",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 5",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "armor-accessory-efeitos-deteriorar"
+  },
+  "effects": [],
+  "folder": "2287f306d8bc591c",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Efeitos",
+      "enchantmentLevel": 5
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "41ed319f3d40a023",
+  "sort": 6300000,
+  "_key": "!items!41ed319f3d40a023"
+}

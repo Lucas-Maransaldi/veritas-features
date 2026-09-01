@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Comando">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#5a2929" stroke="#e39a77" stroke-width="3"/>
+  <path d="M17 48l30-32M15 18l31 31M12 39l13 13M39 12l13 13" fill="none" stroke="#e39a77" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/>
+  <circle cx="31" cy="32" r="14" fill="#5a2929" stroke="#e39a77" stroke-width="2"/>
+  <text x="31" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#e39a77">C</text>
+  <path d="M48 8h9v14h-9z" fill="#211c25" stroke="#e39a77"/>
+  <text x="52.5" y="19" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#e39a77">3</text>
+</svg>

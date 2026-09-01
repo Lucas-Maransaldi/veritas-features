@@ -1,0 +1,78 @@
+{
+  "name": "Canhão de Mão",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/canhao-de-mao.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>280po</dd><dt>Dano</dt><dd>2d10</dd><dt>Alcance</dt><dd>30/100m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>6Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> For 1, Man 1, Int 1</p><p>Essa arma é pesada porem desfere dano e empurra alvos além de também ter poder de causar dano em área. Recarregar.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Empurra alvos em 3 metros da direção oposta se a criatura estiver de 1,5-3 metros de você.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Ao descer uma criatura a 0 pontos de vida causa 2d10+Atributo a alvos a 3m da criatura.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Causa sempre crítico em objetos ou estruturas.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "canhao-de-mao"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Canhão de Mão",
+      "subtype": null,
+      "weapon": {
+        "cost": "280po",
+        "damage": "2d10",
+        "range": "30/100m",
+        "critical": "2x",
+        "weight": "6Kg",
+        "attributes": {
+          "For": "1",
+          "Des": "-",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "69238264cf93edfe",
+  "sort": 3700000,
+  "_key": "!items!69238264cf93edfe"
+}

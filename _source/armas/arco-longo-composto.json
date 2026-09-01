@@ -1,0 +1,78 @@
+{
+  "name": "Arco Longo Composto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/arco-longo-composto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>50po</dd><dt>Dano</dt><dd>1d8</dd><dt>Alcance</dt><dd>45/180m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>1.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Man 1, Rac 1</p><p>Este arco tanto serve para atirar quanto para derrubar oponentes quando necessário.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Desfere um ataque corpo a corpo nas pernas do alvo que além de dar dano o deixa caído.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Ao acertar um alvo a menos de 6m o empurra 1.5m na direção oposta, críticos empurram 6m.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Atirar mais de uma flecha ao mesmo tempo garante bônus de +1 nos ataques.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Atirar flechas únicas podem criar um ataque em linha que transpassa tosos os alvos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arco-longo-composto"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Arco Longo Composto",
+      "subtype": null,
+      "weapon": {
+        "cost": "50po",
+        "damage": "1d8",
+        "range": "45/180m",
+        "critical": "2x",
+        "weight": "1.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a92e2ab741430bfc",
+  "sort": 3100000,
+  "_key": "!items!a92e2ab741430bfc"
+}

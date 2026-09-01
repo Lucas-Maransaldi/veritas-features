@@ -1,0 +1,78 @@
+{
+  "name": "Orbes Opostos",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/orbes-opostos.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>150po</dd><dt>Dano</dt><dd>2d10</dd><dt>Alcance</dt><dd>3m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>-</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Con 1, Car 1, Sab 1</p><p>Estes orbes pairam a sua volta com energias negativas e positivas.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Adiciona 1d4/Maestria dano Necrótico e Radiante em seu dano, um em cada orbe.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Ao acertar ambos os ataques as energias se convertem e disparam um choque que causa 1d6 a mais de dano Força.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Pode usar sua ação inteira para atingir todos os inimigos na área de 3m ao seu redor os atingindo 6 vezes 3 com cada orbe.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "orbes-opostos"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Orbes Opostos",
+      "subtype": null,
+      "weapon": {
+        "cost": "150po",
+        "damage": "2d10",
+        "range": "3m",
+        "critical": "2x",
+        "weight": "-",
+        "attributes": {
+          "For": "-",
+          "Des": "-",
+          "Con": "1",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "1"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "dfeb0d0c93df23d1",
+  "sort": 1700000,
+  "_key": "!items!dfeb0d0c93df23d1"
+}

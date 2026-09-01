@@ -1,0 +1,78 @@
+{
+  "name": "Besta",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/besta.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>25po</dd><dt>Dano</dt><dd>1d8</dd><dt>Alcance</dt><dd>24/96m</dd><dt>Crítico</dt><dd>3x</dd><dt>Peso</dt><dd>2.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Rac 1</p><p>As bestas ao contrário dos arcos elas precisam ser recarregadas e de uma maneira demorada, o que impede de dar mais de um tiro por ação. Em contra partida ela tem maior dano crítico.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Sua margem de crítico é 19-20, ou -1 se já for 19-20.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Os virotes causam 1d6 a mais de dano caso o alvo não esteja amadurado.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Ganha 3m de movimento em direção a inimigos, ataques ignoram armaduras leves e médias e funcionam como se estivessem desarmadurados.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "besta"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Besta",
+      "subtype": null,
+      "weapon": {
+        "cost": "25po",
+        "damage": "1d8",
+        "range": "24/96m",
+        "critical": "3x",
+        "weight": "2.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "181211f7df2abcb1",
+  "sort": 3300000,
+  "_key": "!items!181211f7df2abcb1"
+}

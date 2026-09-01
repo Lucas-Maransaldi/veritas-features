@@ -1,0 +1,78 @@
+{
+  "name": "Leque do Crepúsculo",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/leque-do-crepusculo.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>50po</dd><dt>Dano</dt><dd>2d4</dd><dt>Alcance</dt><dd>1.5m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>1Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Man 1, Int 1</p><p>Um leque que carrega o poder da noite e escuridão. Possui ainda habilidade de retorno se arremessado.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Suas penas são imbuídas com o limiar da noite e causam 1d4/Aprimoramento de dano Necrótico.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Se estiver sob uma iluminação pobre se cobre com o manto da noite ganhando invisibilidade.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Dispara raios negros em 3 direções a sua frente, causando 1D10 dano necrótico cada um, se os alvos estiverem pouco iluminados você ganha vantagem nos ataque.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "leque-do-crepusculo"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Leque do Crepúsculo",
+      "subtype": null,
+      "weapon": {
+        "cost": "50po",
+        "damage": "2d4",
+        "range": "1.5m",
+        "critical": "2x",
+        "weight": "1Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "91ce1c03d202e7d2",
+  "sort": 1400000,
+  "_key": "!items!91ce1c03d202e7d2"
+}

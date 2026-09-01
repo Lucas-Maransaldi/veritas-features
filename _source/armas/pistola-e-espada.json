@@ -1,0 +1,78 @@
+{
+  "name": "Pistola e Espada",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/pistola-e-espada.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>200po</dd><dt>Dano</dt><dd>1d8\\d6</dd><dt>Alcance</dt><dd>18m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>1/1Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Car 1, Int 1</p><p>Apesar de só poder atirar uma vez por ataque o limite não se aplica a espada.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Consegue atirar com a pistola a distância corpo a corpo sem penalidade.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Atirar no mesmo alvo com a pistola depois de o cortar com a espada causa 1d6 de dano adicional.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Cortar com a espada após atirar com a pistola causa 1d8 de dano de sangramento durante 1d4 rodadas.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Ao ser atacado pode abster de um ataque e usar uma reação(1pa) para reduzir o dano que receberia em 1d10.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Atacar com a pistola estando ao lado de um inimigo não causa ataque de oportunidade.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "pistola-e-espada"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Pistola e Espada",
+      "subtype": null,
+      "weapon": {
+        "cost": "200po",
+        "damage": "1d8\\d6",
+        "range": "18m",
+        "critical": "2x",
+        "weight": "1/1Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "356784b9933e3401",
+  "sort": 4100000,
+  "_key": "!items!356784b9933e3401"
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pergaminho de Bamboo">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#4e2947" stroke="#d2a7ca" stroke-width="3"/>
+  <path d="M19 49l26-34M16 18l30 30M13 37l14 14M37 13l14 14" fill="none" stroke="#d2a7ca" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+  <circle cx="32" cy="32" r="15" fill="#4e2947" stroke="#d2a7ca" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#d2a7ca">PD</text>
+</svg>

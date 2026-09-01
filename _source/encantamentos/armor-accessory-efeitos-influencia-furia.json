@@ -1,0 +1,60 @@
+{
+  "name": "Influência: Fúria",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/armor-accessory-efeitos-influencia-furia.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 4</p><p>Seres em 3m por nível tem 30% de chance de atacarem qualquer coisa que verem primeiro.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armaduras e Acessórios — Efeitos</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armaduras e Acessórios",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 4",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "armor-accessory-efeitos-influencia-furia"
+  },
+  "effects": [],
+  "folder": "2287f306d8bc591c",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Efeitos",
+      "enchantmentLevel": 4
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8e93f35f911d479f",
+  "sort": 7500000,
+  "_key": "!items!8e93f35f911d479f"
+}

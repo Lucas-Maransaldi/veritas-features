@@ -1,0 +1,25 @@
+{
+  "name": "Especiais",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": "#4e2947",
+  "description": "Armas do grupo Especiais.",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "4d943bc7f7f6e81b",
+  "_key": "!folders!4d943bc7f7f6e81b"
+}

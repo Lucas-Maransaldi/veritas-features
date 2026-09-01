@@ -1,0 +1,60 @@
+{
+  "name": "Philosopher's Stone",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/armor-accessory-efeitos-philosopher-s-stone.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 5</p><p>Uma vez ao dia tem 25% de chance de conceder *100PO, Poção Cura Completa,* ou 50% de nada.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armaduras e Acessórios — Efeitos</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armaduras e Acessórios",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 5",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "armor-accessory-efeitos-philosopher-s-stone"
+  },
+  "effects": [],
+  "folder": "2287f306d8bc591c",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Efeitos",
+      "enchantmentLevel": 5
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "71cbb431e41374c9",
+  "sort": 9200000,
+  "_key": "!items!71cbb431e41374c9"
+}

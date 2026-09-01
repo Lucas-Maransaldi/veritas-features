@@ -1,0 +1,60 @@
+{
+  "name": "Empatia com Animais",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/armor-accessory-fortificar-empatia-com-animais.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 1</p><p>Aumenta em 1 por nível a perícia específica.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armaduras e Acessórios — Fortificar</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armaduras e Acessórios",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 1",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "armor-accessory-fortificar-empatia-com-animais"
+  },
+  "effects": [],
+  "folder": "01efafb322fd1d09",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Fortificar",
+      "enchantmentLevel": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "61efc1aafdbe50d3",
+  "sort": 1100000,
+  "_key": "!items!61efc1aafdbe50d3"
+}

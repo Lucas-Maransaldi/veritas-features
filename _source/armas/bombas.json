@@ -1,0 +1,78 @@
+{
+  "name": "Bombas",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/bombas.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>10po</dd><dt>Dano</dt><dd>3d4</dd><dt>Alcance</dt><dd>18m/3m²</dd><dt>Crítico</dt><dd>3x</dd><dt>Peso</dt><dd>1.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Con 1, Car 1, Rac 1</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "bombas"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Bombas",
+      "subtype": null,
+      "weapon": {
+        "cost": "10po",
+        "damage": "3d4",
+        "range": "18m/3m²",
+        "critical": "3x",
+        "weight": "1.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "-",
+          "Con": "1",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d40a2abe7484d36e",
+  "sort": 3400000,
+  "_key": "!items!d40a2abe7484d36e"
+}

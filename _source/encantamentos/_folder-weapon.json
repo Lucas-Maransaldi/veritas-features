@@ -1,0 +1,25 @@
+{
+  "name": "Armas",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 200000,
+  "color": "#5a2929",
+  "description": "Encantamentos para armas.",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "weapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "68f40d4196212d3f",
+  "_key": "!folders!68f40d4196212d3f"
+}

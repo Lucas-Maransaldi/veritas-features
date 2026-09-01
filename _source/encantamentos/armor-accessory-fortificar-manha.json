@@ -1,0 +1,60 @@
+{
+  "name": "Manha",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/armor-accessory-fortificar-manha.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 2</p><p>Aumenta em 1 por nível a aptidão específica.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armaduras e Acessórios — Fortificar</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armaduras e Acessórios",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 2",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "armor-accessory-fortificar-manha"
+  },
+  "effects": [],
+  "folder": "01efafb322fd1d09",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Fortificar",
+      "enchantmentLevel": 2
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "fb6b9d76516106c2",
+  "sort": 900000,
+  "_key": "!items!fb6b9d76516106c2"
+}

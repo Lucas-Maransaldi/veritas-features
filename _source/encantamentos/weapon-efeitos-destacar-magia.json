@@ -1,0 +1,60 @@
+{
+  "name": "Destacar Magia",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/weapon-efeitos-destacar-magia.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 3</p><p>Alvo perde resistência mágica, ou recebe vulnerabilidade a magia.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armas — Efeitos</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 3",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "weapon-efeitos-destacar-magia"
+  },
+  "effects": [],
+  "folder": "2d0a81383915ef87",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "weapon",
+      "enchantmentCategory": "Efeitos",
+      "enchantmentLevel": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b397d53f0c9d970c",
+  "sort": 13100000,
+  "_key": "!items!b397d53f0c9d970c"
+}

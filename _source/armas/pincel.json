@@ -1,0 +1,78 @@
+{
+  "name": "Pincel",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/pincel.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>35po</dd><dt>Dano</dt><dd>1d4</dd><dt>Alcance</dt><dd>1.5m</dd><dt>Crítico</dt><dd>3x</dd><dt>Peso</dt><dd>2Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Apa 1, Sab 1</p><p>Uma vez que você tenha um frasco de tinta de lula azul em seu inventário você pode usar esta arma para desenhar certos selos no ar para causarem efeitos distintos. Cada frasco consegue desenhar 5 selos, e custam em torno de 60-70 de Ouro</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> é possível desenhar o selo de _PARE_, que cria uma barreia de 1,5m de altura e largura na direção desejada bloqueando criaturas de avançarem até a próxima rodada.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Cria o selo _FLECHA_ e cria uma flecha na direção de um alvo que causa 1D12 dano de Força.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Cria o selo _DOR_ que causa 3D6 de dano de força a criatura no local do selo, um teste de CON para metade do dano.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Cria o selo “EXPLOSAO” que causa um estouro num raio de 1,5m a partir de você e que causa 6D6 de dano a todos que estão a sua volta, um teste de DEX para metade do dano.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Cria o selo _RESTAURAÇÃO_ que regenera a cada rodada 1D4 pontos de vida de todos a sua volta dentro de 1,5M. Duração igual ao seu Raciocínio min.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Cria o selo “Invocação” que conjura um um Puma de tinta sob o seu comando.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "pincel"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Pincel",
+      "subtype": null,
+      "weapon": {
+        "cost": "35po",
+        "damage": "1d4",
+        "range": "1.5m",
+        "critical": "3x",
+        "weight": "2Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "-",
+          "Apa": "1",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "1"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e332f0a39da97b14",
+  "sort": 2000000,
+  "_key": "!items!e332f0a39da97b14"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Relicário Arcano — Orbe",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/relicario-arcano-orbe.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>90po</dd><dt>Dano</dt><dd>*</dd><dt>Alcance</dt><dd>*</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>0.5kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> —</p><p>Os relicários podem ser diversas coisas, eles nada mais são do que objetos, assessórios ou armas genéricas e encantadas que detém um núcleo arcano, porém que funcionam como uma arma mas não possuem ataques próprios. Apesar de não haver neles nenhuma habilidade ativa específica e ou especial como manobras, os relicários tem passivas que ajudam e aumentam certos aspectos do conjurador dependendo do tipo de relicário que ele possui. Relicário Arcano do tipo Orbe.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> O alcance de suas magias é reduzido pela metade, mas ignoram qualquer tipo de cobertura contanto que você ou o orbe estejam no campo de visão do alvo.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Suas magias são mais fáceis de se ler, todavia mais difíceis de se contra atacar recebe +2 em teste de duelo arcano.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Suas magias recebem bônus de +1 em acerto dano e CD.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Magias que você conjura são mais difíceis de dissipar dando uma penalidade de -2 nos testes conta seus efeitos de magia ativas.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Magias e rituais com tempo de conjuração maior que 1 ação padrão (2pa) até 1 dia tem seu tempo de conjuração reduzido em uma categoria. 1 dia ~&gt; 1h ~&gt; 10min ~&gt; 1min ~&gt; 1 rodada (6s) ~&gt; 1 ação padrão.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "relicario-arcano-orbe"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Relicário",
+      "subtype": "Arcano: Orbe",
+      "weapon": {
+        "cost": "90po",
+        "damage": "*",
+        "range": "*",
+        "critical": "2x",
+        "weight": "0.5kg",
+        "attributes": {
+          "For": "-",
+          "Des": "-",
+          "Con": "-",
+          "Car": "-",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5ddd0f9523d39de4",
+  "sort": 2400000,
+  "_key": "!items!5ddd0f9523d39de4"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Corrente Foice",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/corrente-foice.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>20po</dd><dt>Dano</dt><dd>1d6\\d4</dd><dt>Alcance</dt><dd>3m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>2.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> For 1, Des 1, Rac 1</p><p>Esta arma pode ser usava como arma dupla com dois ataques corpo a corpo, ou como arma a distancia usando uma das extremidades.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Ao ser usada a distancia com a ponta de foice, pode se escolher trocar o dano por desarmar o inimigo. Sempre que acertar o máximo em seu dado de dano ou tirar um acerto critico sempre desarmará o oponente e o causará dano.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> você pode optar por puxar o oponente 1,5 ou 3m para perto de você.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> pode dar um golpe em giro de 3m de raio em volta de você e aplicar os efeitos a todos.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "corrente-foice"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Corrente Foice",
+      "subtype": null,
+      "weapon": {
+        "cost": "20po",
+        "damage": "1d6\\d4",
+        "range": "3m",
+        "critical": "2x",
+        "weight": "2.5Kg",
+        "attributes": {
+          "For": "1",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c2c43a6a7edca540",
+  "sort": 800000,
+  "_key": "!items!c2c43a6a7edca540"
+}

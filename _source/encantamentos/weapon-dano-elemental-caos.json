@@ -1,0 +1,60 @@
+{
+  "name": "Caos",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/weapon-dano-elemental-caos.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 3</p><p>Causa 2d6 adicional por aprimoramento de dano elemental aleatório.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armas — Dano Elemental</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 3",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "weapon-dano-elemental-caos"
+  },
+  "effects": [],
+  "folder": "c2dff0a87af1aa58",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "weapon",
+      "enchantmentCategory": "Dano Elemental",
+      "enchantmentLevel": 3
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "55a3c5e9e58bb37f",
+  "sort": 11900000,
+  "_key": "!items!55a3c5e9e58bb37f"
+}

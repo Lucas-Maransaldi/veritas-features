@@ -1,0 +1,78 @@
+{
+  "name": "Leques Gêmeos",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/leques-gemeos.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>80po</dd><dt>Dano</dt><dd>1d6\\d6</dd><dt>Alcance</dt><dd>7.5m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>3Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Apa 1, Rac 1</p><p>Esses leques de tamanho médio podem ser usado para causar dano enquanto dança, não podem ser encantados com elementos.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> cada vez que os arremessa eles retornam para sua mão.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Pode imbuir seus ataques com 1D6 dano cortante(V).</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Gira e da 2D6 dano cortante(V) a todos os inimigos a 3m em sua volta.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Joga os dois leques até uma distancia de 9m que causa 1D6 de dano cortante, e se manter a concentração durante 3 rodadas cria um ciclone de 1,5m que da 6D6 dano cortante(V) e puxa as criaturas a 3m para o centro.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "leques-gemeos"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Leques Gêmeos",
+      "subtype": null,
+      "weapon": {
+        "cost": "80po",
+        "damage": "1d6\\d6",
+        "range": "7.5m",
+        "critical": "2x",
+        "weight": "3Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "-",
+          "Apa": "1",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "95e768ffb5512922",
+  "sort": 1500000,
+  "_key": "!items!95e768ffb5512922"
+}

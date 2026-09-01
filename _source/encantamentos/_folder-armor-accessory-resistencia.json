@@ -1,0 +1,26 @@
+{
+  "name": "Resistência",
+  "type": "Item",
+  "folder": "194836d922fc3ab4",
+  "sorting": "a",
+  "sort": 200000,
+  "color": "#28485a",
+  "description": "Resistência — Armaduras e Acessórios.",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Resistência"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "221cf459b8081a75",
+  "_key": "!folders!221cf459b8081a75"
+}

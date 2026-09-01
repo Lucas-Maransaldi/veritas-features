@@ -1,0 +1,78 @@
+{
+  "name": "Pistolas Duplas",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/pistolas-duplas.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>250po</dd><dt>Dano</dt><dd>2d8</dd><dt>Alcance</dt><dd>9/18m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>1/1Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Rac 1</p><p>Cada pistola pode atirar até 6 vezes antes de recarregar e o recarregamento dessa arma custa uma ação padrão(2pa)</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Acertar mais de 3 tiros em um único alvo causa lentidão de 3m por 1d4 turnos.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Consegue atirar em todos a sua volta em um raio de até 3m com uma ação padrão(2pa) usando todas as balas disponíveis.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Acertar um tiro garante 1,5m de movimento extra que deve ser</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "pistolas-duplas"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Pistolas Duplas",
+      "subtype": null,
+      "weapon": {
+        "cost": "250po",
+        "damage": "2d8",
+        "range": "9/18m",
+        "critical": "2x",
+        "weight": "1/1Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "79788a8cd803cefd",
+  "sort": 4000000,
+  "_key": "!items!79788a8cd803cefd"
+}

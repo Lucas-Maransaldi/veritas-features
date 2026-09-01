@@ -1,0 +1,60 @@
+{
+  "name": "Drenar Essência",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/weapon-drenar-drenar-essencia.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 4</p><p>A cada acerto restaura essência do portador em 1.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armas — Drenar</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armas",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 4",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "weapon-drenar-drenar-essencia"
+  },
+  "effects": [],
+  "folder": "90abb4cf3ffa243f",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "weapon",
+      "enchantmentCategory": "Drenar",
+      "enchantmentLevel": 4
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8bc73793c0b42899",
+  "sort": 10500000,
+  "_key": "!items!8bc73793c0b42899"
+}

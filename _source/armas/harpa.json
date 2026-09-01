@@ -1,0 +1,78 @@
+{
+  "name": "Harpa",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/harpa.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>20po</dd><dt>Dano</dt><dd>1d6</dd><dt>Alcance</dt><dd>4.5m</dd><dt>Crítico</dt><dd>4x</dd><dt>Peso</dt><dd>1Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Car 1, Sab 1</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Ao tocar sua arpa você amplia o poder sónico em um cone com 4,5M a sua frente causando 1D6 de dano por Maestria. Um teste de Constituição bem sucedido ignora metade do dano. CD = 8+Proficiencia+Aprimoramento.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "harpa"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Harpa",
+      "subtype": null,
+      "weapon": {
+        "cost": "20po",
+        "damage": "1d6",
+        "range": "4.5m",
+        "critical": "4x",
+        "weight": "1Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "1"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e70699bd191aa26e",
+  "sort": 1100000,
+  "_key": "!items!e70699bd191aa26e"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Relicário — Elemental",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/relicario-elemental.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>90po</dd><dt>Dano</dt><dd>*</dd><dt>Alcance</dt><dd>*</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>0.5kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> —</p><p>Os relicários podem ser diversas coisas, eles nada mais são do que objetos, assessórios ou armas genéricas e encantadas que detém um núcleo arcano, porém que funcionam como uma arma mas não possuem ataques próprios. Apesar de não haver neles nenhuma habilidade ativa específica e ou especial como manobras, os relicários tem passivas que ajudam e aumentam certos aspectos do conjurador dependendo do tipo de relicário que ele possui. Relicários Elementais: Tocha de Fogo, Perola de Água, Ramo de Árvore...</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> As magias de ataque do elemento do relicário recebem bônus de +1.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> A dificuldade para resistir as magias do elemento são aumentadas em +1.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> As condições do elemento são aplicadas duas vezes ou suas reações tem efeito dobrado.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Recebe Absorção de Elemento d10.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Suas magias do elemento são elevadas ignorando resistências.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "relicario-elemental"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Relicário",
+      "subtype": "Elemental",
+      "weapon": {
+        "cost": "90po",
+        "damage": "*",
+        "range": "*",
+        "critical": "2x",
+        "weight": "0.5kg",
+        "attributes": {
+          "For": "-",
+          "Des": "-",
+          "Con": "-",
+          "Car": "-",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d3c9c32e249b34b1",
+  "sort": 2100000,
+  "_key": "!items!d3c9c32e249b34b1"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Pergaminho de Bamboo",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/pergaminho-de-bamboo.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>200po</dd><dt>Dano</dt><dd>*</dd><dt>Alcance</dt><dd>9m</dd><dt>Crítico</dt><dd>*</dd><dt>Peso</dt><dd>0.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Con 1, Car 1, Int 1</p><p>Este pergaminho invoca um espirito adjacente a você que dispara um ataque com seus status usando uma arma aleatória de acordo com a escolha de grupos.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Espadas</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Clavas</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Lanças</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Projéteis</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Especiais.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "pergaminho-de-bamboo"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Pergaminho de Bamboo",
+      "subtype": null,
+      "weapon": {
+        "cost": "200po",
+        "damage": "*",
+        "range": "9m",
+        "critical": "*",
+        "weight": "0.5Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "-",
+          "Con": "1",
+          "Car": "1",
+          "Man": "-",
+          "Apa": "-",
+          "Int": "1",
+          "Rac": "-",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "111e2fa6a59e4691",
+  "sort": 1800000,
+  "_key": "!items!111e2fa6a59e4691"
+}

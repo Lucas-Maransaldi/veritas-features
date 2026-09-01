@@ -1,0 +1,60 @@
+{
+  "name": "Magnetismo",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/encantamentos/armor-accessory-efeitos-magnetismo.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-enchantment\"><p class=\"vf-enchantment-level\"><strong>Nível mínimo.</strong> 1</p><p>Proficiência vezes por combate puxa todos os inimigos em 3m por nível para cima de sí.</p><p class=\"vf-enchantment-target\"><strong>Aplicação.</strong> Armaduras e Acessórios — Efeitos</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Encantamentos: Armaduras e Acessórios",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Encantamento nível 1",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "armor-accessory-efeitos-magnetismo"
+  },
+  "effects": [],
+  "folder": "2287f306d8bc591c",
+  "flags": {
+    "veritas-features": {
+      "category": "encantamento",
+      "enchantmentTarget": "armor-accessory",
+      "enchantmentCategory": "Efeitos",
+      "enchantmentLevel": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e3ab8a5ac1ab12ab",
+  "sort": 8500000,
+  "_key": "!items!e3ab8a5ac1ab12ab"
+}

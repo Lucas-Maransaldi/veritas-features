@@ -1,0 +1,25 @@
+{
+  "name": "Projétil",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 200000,
+  "color": "#263e56",
+  "description": "Armas do grupo Projétil.",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "_id": "66cc97dbe17d9852",
+  "_key": "!folders!66cc97dbe17d9852"
+}

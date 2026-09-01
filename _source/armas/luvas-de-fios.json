@@ -1,0 +1,78 @@
+{
+  "name": "Luvas de Fios",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/luvas-de-fios.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>70po</dd><dt>Dano</dt><dd>1d4\\d4</dd><dt>Alcance</dt><dd>6m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>3.5Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> For 1, Man 1, Rac 1</p><p>Essas luvas carregam consigo uma gama de 4 fios cada. Esses fios podem ser utilizados para chicotear, prender ou puxar seres ou objetos.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> golpe cortante de 1D4.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> uma vez por rodada usando sua ação de movimento, muda a posição de um aliado para um lugar entre a posição inicial dele e você, Teste de força CD = Peso do aliado total dividido por 3.</p><p class=\"vf-mastery\" data-mastery=\"2\"><strong>M2.</strong> Lança seus fios para encapsular, prender algo por até 1d4 rodadas, Teste de Força nega/quebra, CD = 10 + Maestria.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Consegue mover um inimigo, similar ao aliados, porem um teste de foça entre os dois será necessário.</p><p class=\"vf-mastery\" data-mastery=\"4\"><strong>M4.</strong> Consegue usar as duas manoplas pra fazer ações extras durante sua ação de movimento.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> A ação cortante do fio de aumenta o dano para 4D4.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "luvas-de-fios"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Luvas de Fios",
+      "subtype": null,
+      "weapon": {
+        "cost": "70po",
+        "damage": "1d4\\d4",
+        "range": "6m",
+        "critical": "2x",
+        "weight": "3.5Kg",
+        "attributes": {
+          "For": "1",
+          "Des": "-",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8dee0137e52d5cd4",
+  "sort": 1600000,
+  "_key": "!items!8dee0137e52d5cd4"
+}

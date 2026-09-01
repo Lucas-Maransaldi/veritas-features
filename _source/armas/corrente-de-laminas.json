@@ -1,0 +1,78 @@
+{
+  "name": "Corrente de Lâminas",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/corrente-de-laminas.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>10po</dd><dt>Dano</dt><dd>1d4</dd><dt>Alcance</dt><dd>3m</dd><dt>Crítico</dt><dd>18\\4x</dd><dt>Peso</dt><dd>3Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Man 1, Rac 1</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Cada vez que atingir um acerto critico, você envolve seu oponente com todas as laminas e as deixam todas fincadas em carne, você pode o deixar preso ou puxar como ação bônus causando mais 2D4 de dano adicional.</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Crítico 18+</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Dano adicional 6d6 e crítico 17+</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Especiais)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Especiais)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "corrente-de-laminas"
+  },
+  "effects": [],
+  "folder": "4d943bc7f7f6e81b",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Especiais",
+      "baseWeapon": "Corrente de Lâminas",
+      "subtype": null,
+      "weapon": {
+        "cost": "10po",
+        "damage": "1d4",
+        "range": "3m",
+        "critical": "18\\4x",
+        "weight": "3Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "1",
+          "Sab": "-"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "af6f5ef97224ec22",
+  "sort": 700000,
+  "_key": "!items!af6f5ef97224ec22"
+}

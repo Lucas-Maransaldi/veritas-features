@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sónico">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#28485a" stroke="#8cc6d8" stroke-width="3"/>
+  <path d="M32 11l17 7v12c0 11-6 19-17 24-11-5-17-13-17-24V18zM24 31l6 6 11-13" fill="none" stroke="#8cc6d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/>
+  <circle cx="31" cy="32" r="14" fill="#28485a" stroke="#8cc6d8" stroke-width="2"/>
+  <text x="31" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#8cc6d8">S</text>
+  <path d="M48 8h9v14h-9z" fill="#211c25" stroke="#8cc6d8"/>
+  <text x="52.5" y="19" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#8cc6d8">2</text>
+</svg>

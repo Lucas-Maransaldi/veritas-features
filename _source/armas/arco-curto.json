@@ -1,0 +1,78 @@
+{
+  "name": "Arco Curto",
+  "type": "feat",
+  "img": "modules/veritas-features/assets/armas/arco-curto.svg",
+  "system": {
+    "description": {
+      "value": "<section class=\"vf-weapon-mastery\"><dl class=\"vf-weapon-stats\"><dt>Custo</dt><dd>25po</dd><dt>Dano</dt><dd>1d6</dd><dt>Alcance</dt><dd>24/96m</dd><dt>Crítico</dt><dd>2x</dd><dt>Peso</dt><dd>1Kg</dd></dl><p class=\"vf-weapon-attributes\"><strong>Atributos:</strong> Des 1, Man 1, Sab 1</p><p>Este arco é o mais simples dos arcos.</p><p class=\"vf-mastery\" data-mastery=\"0\"><strong>M0.</strong> Consegue equipar e desequipar como ação livre.</p><p class=\"vf-mastery\" data-mastery=\"1\"><strong>M1.</strong> Consegue atirar corpo a corpo sem penalidades</p><p class=\"vf-mastery\" data-mastery=\"3\"><strong>M3.</strong> Cada vez que atirar ganha 1,5m de movimento.</p><p class=\"vf-mastery\" data-mastery=\"5\"><strong>M5.</strong> Ao atirar a segunda vez com uma única flecha e mesmo com desvantagem acertar causa 1d6 de dano adicional.</p></section>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Veritas — Armas (Projétil)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": null,
+      "recovery": [],
+      "spent": 0
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "prerequisites": {
+      "level": null
+    },
+    "properties": [],
+    "requirements": "Arma (Projétil)",
+    "activities": {},
+    "enchantment": null,
+    "identifier": "arco-curto"
+  },
+  "effects": [],
+  "folder": "66cc97dbe17d9852",
+  "flags": {
+    "veritas-features": {
+      "category": "arma-maestria",
+      "weaponGroup": "Projétil",
+      "baseWeapon": "Arco Curto",
+      "subtype": null,
+      "weapon": {
+        "cost": "25po",
+        "damage": "1d6",
+        "range": "24/96m",
+        "critical": "2x",
+        "weight": "1Kg",
+        "attributes": {
+          "For": "-",
+          "Des": "1",
+          "Con": "-",
+          "Car": "-",
+          "Man": "1",
+          "Apa": "-",
+          "Int": "-",
+          "Rac": "-",
+          "Sab": "1"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "eece1fcd6fe2df93",
+  "sort": 3000000,
+  "_key": "!items!eece1fcd6fe2df93"
+}

@@ -32,6 +32,8 @@ Adicionar recursos customizados e automações do sistema Veritas, mantendo as f
 - **Veritas: Antecedentes**: 45 features baseadas em `antecedentes.md`, organizadas em nove pastas e separadas por intensidade de I a V.
 - **Veritas: Bônus e Ônus**: 166 features baseadas em `bonus-onus.md`, organizadas por natureza e categoria, com cada custo disponível separadamente.
 - **Veritas: Religiões**: 160 features de 40 divindades baseadas em `religioes.md`, organizadas por panteão e divindade. Cada divindade possui uma feature descritiva e três benefícios (`Bênção`, `Seguidor` e `Devoto`).
+- **Veritas: Armas (Maestria)**: 41 feats baseados em `armas`, organizados em Especiais e Projétil para serem arrastados à aba de armas do `magias-e-skills`. Armas com escolhas incompatíveis, como Relicários e Bumerangues, são separadas por subtipo.
+- **Veritas: Encantamentos**: feats baseados em `encantamentos.md`, organizados por aplicação e categoria, com nível mínimo e efeito descritos individualmente.
 
 Para reconstruir o compêndio depois de editar o documento-fonte:
 
@@ -59,6 +61,20 @@ Para reconstruir as religiões:
 ```powershell
 node tools/build-religioes.mjs
 npx --yes --package @foundryvtt/foundryvtt-cli@3.0.4 fvtt package pack -n religioes --inputDirectory _source/religioes --outputDirectory packs
+```
+
+Para reconstruir as armas:
+
+```powershell
+node tools/build-armas.mjs
+npx --yes --package @foundryvtt/foundryvtt-cli@3.0.4 fvtt package pack -n armas --inputDirectory _source/armas --outputDirectory packs
+```
+
+Para reconstruir os encantamentos:
+
+```powershell
+node tools/build-encantamentos.mjs
+npx.cmd --yes --package @foundryvtt/foundryvtt-cli@3.0.4 fvtt package pack -n encantamentos --inputDirectory _source/encantamentos --outputDirectory packs
 ```
 
 ## API
