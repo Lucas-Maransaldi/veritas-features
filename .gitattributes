@@ -1,0 +1,2 @@
+# LevelDB CURRENT files require LF endings to resolve the manifest filename.
+packs/**/CURRENT -text
