@@ -2,10 +2,10 @@
   "id": "veritas-features",
   "title": "Veritas Features",
   "description": "Recursos customizados e automações para o sistema Veritas em D&D5e.",
-  "version": "0.6.3",
+  "version": "0.6.4",
   "url": "https://github.com/Lucas-Maransaldi/veritas-features",
   "manifest": "https://raw.githubusercontent.com/Lucas-Maransaldi/veritas-features/main/module.json",
-  "download": "https://github.com/Lucas-Maransaldi/veritas-features/releases/download/v0.6.3/veritas-features-v0.6.3.zip",
+  "download": "https://github.com/Lucas-Maransaldi/veritas-features/releases/download/v0.6.4/veritas-features-v0.6.4.zip",
   "authors": [
     {
       "name": "Lucas",
