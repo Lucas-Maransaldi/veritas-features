@@ -1,6 +1,6 @@
 # Veritas Features
 
-Módulo para Foundry VTT 13.351–14 e D&D5e 5.2.4–6.0.6.
+Módulo para Foundry VTT 13.351–14 e D&D5e 5.2.4–6.
 
 ## Instalação
 
